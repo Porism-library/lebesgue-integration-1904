@@ -1,7 +1,209 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="contents" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Table des matières</title>
+    <!-- page 137 (PDF 151) -->
+    <!-- The original sets Préface, Index, Chapitre and Note in small capitals, the chapter -->
+    <!-- titles in italic, and the section lines in bold, with leaders to the page numbers. -->
+    <!-- The page numbers of the chapters and of the Préface link to those entries; the page -->
+    <!-- numbers of the sections are written as printed, with the section each one means. -->
+    <tabular halign="left">
+        <col/>
+        <col halign="right"/>
+        <row header="yes">
+            <cell/>
+            <cell>Pages.</cell>
+        </row>
+        <row>
+            <cell>Préface</cell>
+            <cell><xref ref="preface" text="custom">v</xref></cell>
+        </row>
+        <row bottom="minor">
+            <cell>Index</cell>
+            <!-- XREF: page [viii] (PDF 14), the Index (a list of chapters), not transcribed as an entry of this book -->
+            <cell>viii</cell>
+        </row>
+        <row>
+            <cell>Chapitre I. <mdash/> <em>L'intégrale avant Riemann</em></cell>
+            <cell><xref ref="ch1" text="custom">1</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> L'intégration des fonctions continues</cell>
+            <!-- XREF: page 1 (PDF 15), Ch. I, section I (printed '1.'), L'intégration des fonctions continues -->
+            <cell>1</cell>
+        </row>
+        <row bottom="minor">
+            <cell>II. <mdash/> L'intégration des fonctions discontinues</cell>
+            <!-- XREF: page 7 (PDF 21), Ch. I, section II, L'intégration des fonctions discontinues -->
+            <cell>7</cell>
+        </row>
+        <row>
+            <cell>Chapitre II. <mdash/> <em>La définition de l'intégrale donnée par Riemann</em></cell>
+            <cell><xref ref="ch2" text="custom">15</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> Propriétés relatives aux fonctions</cell>
+            <!-- XREF: page 15 (PDF 29), ch2-section-proprietes-fonctions -->
+            <cell>15</cell>
+        </row>
+        <row>
+            <cell>II. <mdash/> Conditions d'intégrabilité</cell>
+            <!-- XREF: page 23 (PDF 37), ch2-section-conditions-integrabilite.  As printed: the table gives 22; the heading is on p. 23. -->
+            <cell>22</cell>
+        </row>
+        <row>
+            <cell>III. <mdash/> Propriétés de l'intégrale</cell>
+            <!-- XREF: page 30 (PDF 44), ch2-section-proprietes-integrale -->
+            <cell>30</cell>
+        </row>
+        <row bottom="minor">
+            <cell>IV. <mdash/> Intégrales par défaut et par excès</cell>
+            <!-- XREF: page 33 (PDF 47), ch2-section-integrales-defaut-exces -->
+            <cell>33</cell>
+        </row>
+        <row>
+            <cell>Chapitre III. <mdash/> <em>Définition géométrique de l'intégrale</em></cell>
+            <cell><xref ref="ch3" text="custom">36</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> La mesure des ensembles</cell>
+            <!-- XREF: page 36 (PDF 50), ch3-section-mesure-ensembles -->
+            <cell>36</cell>
+        </row>
+        <row bottom="minor">
+            <cell>II. <mdash/> Définition de l'intégrale</cell>
+            <!-- XREF: page 45 (PDF 59), ch3-section-definition-integrale -->
+            <cell>45</cell>
+        </row>
+        <row>
+            <cell>Chapitre IV. <mdash/> <em>Les fonctions à variation bornée</em></cell>
+            <cell><xref ref="ch4" text="custom">49</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> Les fonctions à variation bornée</cell>
+            <!-- XREF: page 49 (PDF 63), ch4-section-fonctions-variation-bornee -->
+            <cell>49</cell>
+        </row>
+        <row bottom="minor">
+            <cell>II. <mdash/> Les courbes rectifiables</cell>
+            <!-- XREF: page 59 (PDF 73), ch4-section-courbes-rectifiables -->
+            <cell>59</cell>
+        </row>
+        <row>
+            <cell>Chapitre V. <mdash/> <em>La recherche des fonctions primitives</em></cell>
+            <cell><xref ref="ch5" text="custom">64</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> L'intégrale indéfinie</cell>
+            <!-- XREF: page 64 (PDF 78), ch5-section-integrale-indefinie -->
+            <cell>64</cell>
+        </row>
+        <row>
+            <cell>II. <mdash/> Les nombres dérivés</cell>
+            <!-- XREF: page 67 (PDF 81), ch5-section-nombres-derives -->
+            <cell>67</cell>
+        </row>
+        <row>
+            <cell>III. <mdash/> Fonctions déterminées par un de leurs nombres dérivés</cell>
+            <!-- XREF: page 74 (PDF 88), ch5-section-fonctions-determinees -->
+            <cell>74</cell>
+        </row>
+        <row>
+            <cell>IV. <mdash/> Recherche de la fonction dont un nombre dérivé est connu</cell>
+            <!-- XREF: page 80 (PDF 94), ch5-section-recherche-fonction -->
+            <cell>80</cell>
+        </row>
+        <row bottom="minor">
+            <cell>V. <mdash/> L'intégration riemannienne considérée comme l'opération inverse de la dérivation</cell>
+            <!-- XREF: page 82 (PDF 96), ch5-section-integration-riemannienne -->
+            <cell>82</cell>
+        </row>
+        <row>
+            <!-- As printed: the chapter heading (p. 85) and the Index read 'L'intégrale définie'. -->
+            <cell>Chapitre VI. <mdash/> <em>L'intégration définie à l'aide des fonctions primitives</em></cell>
+            <cell><xref ref="ch6" text="custom">85</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> Recherche directe des fonctions primitives</cell>
+            <!-- XREF: page 85 (PDF 99), ch6-section-recherche-directe -->
+            <cell>85</cell>
+        </row>
+        <row>
+            <cell>II. <mdash/> Propriétés des fonctions dérivées</cell>
+            <!-- XREF: page 89 (PDF 103), ch6-section-proprietes-derivees -->
+            <cell>89</cell>
+        </row>
+        <row bottom="minor">
+            <cell>III. <mdash/> L'intégrale déduite des fonctions primitives</cell>
+            <!-- XREF: page 92 (PDF 106), ch6-section-integrale-deduite -->
+            <cell>92</cell>
+        </row>
+        <row>
+            <cell>Chapitre VII. <mdash/> <em>Les fonctions sommables</em></cell>
+            <cell><xref ref="ch7" text="custom">98</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> Le problème d'intégration</cell>
+            <!-- XREF: page 98 (PDF 112), ch7-section-probleme-integration -->
+            <cell>98</cell>
+        </row>
+        <row>
+            <cell>II. <mdash/> La mesure des ensembles</cell>
+            <!-- XREF: page 102 (PDF 116), ch7-section-mesure-ensembles -->
+            <cell>102</cell>
+        </row>
+        <row>
+            <cell>III. <mdash/> Les fonctions mesurables</cell>
+            <!-- XREF: page 110 (PDF 124), ch7-section-fonctions-mesurables -->
+            <cell>110</cell>
+        </row>
+        <row>
+            <cell>IV. <mdash/> Définition analytique de l'intégrale</cell>
+            <!-- XREF: page 112 (PDF 126), ch7-section-definition-analytique -->
+            <cell>112</cell>
+        </row>
+        <!-- page 138 (PDF 152) -->
+        <!-- The column head 'Pages.' is printed again at the top of this page. -->
+        <row>
+            <cell>V. <mdash/> Définition géométrique de l'intégrale</cell>
+            <!-- XREF: page 116 (PDF 130), ch7-section-definition-geometrique -->
+            <cell>116</cell>
+        </row>
+        <row>
+            <cell>VI. <mdash/> La recherche des fonctions primitives</cell>
+            <!-- XREF: page 120 (PDF 134), ch7-section-recherche-primitives -->
+            <cell>120</cell>
+        </row>
+        <row bottom="minor">
+            <cell>VII. <mdash/> La rectification des courbes</cell>
+            <!-- XREF: page 125 (PDF 139), ch7-section-rectification-courbes -->
+            <cell>125</cell>
+        </row>
+        <row>
+            <cell>Note. <mdash/> <em>Sur les ensembles de nombres</em></cell>
+            <cell><xref ref="note" text="custom">130</xref></cell>
+        </row>
+        <row>
+            <cell>I. <mdash/> Les ensembles dérivés</cell>
+            <!-- XREF: page 130 (PDF 144), Note, section I, Les ensembles dérivés -->
+            <cell>130</cell>
+        </row>
+        <row>
+            <cell>II. <mdash/> Les nombres transfinis</cell>
+            <!-- XREF: page 133 (PDF 147), Note, section II, Les nombres transfinis -->
+            <cell>133</cell>
+        </row>
+        <row>
+            <cell>III. <mdash/> Les ensembles réductibles et les ensembles parfaits</cell>
+            <!-- XREF: page 134 (PDF 148), Note, section III, Les ensembles réductibles et les ensembles parfaits -->
+            <cell>134</cell>
+        </row>
+    </tabular>
+    <!-- Original: centred, in small capitals -->
     <p>
-        Not yet transcribed (printed pages 137-138).
+        Fin de la table des matières.
+    </p>
+    <!-- Original: the printer's colophon, below a rule at the foot of the page, in small type. -->
+    <p>
+        34043 Paris. <mdash/> Imprimerie Gauthier-Villars, quai des Grands-Augustins, 55.
     </p>
 </preface>
