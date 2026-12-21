@@ -1,0 +1,3 @@
+entry: ch3
+decisions: []
+summary: "The one reviewer (claude) reported no findings for PDF pages 50-62 and there was no findings-checks.yml, so there was nothing to settle. A spot check of the opening pages against the scan text found no unreported errors, and the transcription is unchanged."
