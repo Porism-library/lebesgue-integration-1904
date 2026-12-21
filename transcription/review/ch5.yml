@@ -1,0 +1,25 @@
+entry: ch5
+decisions:
+  - pdf_page: 79
+    where: "footnote 2 of p. 65 (Weierstrass), after '2e édition'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "Zoomed at 300 dpi: the page prints a period after 'édition' at the line end ('2e édition. t. I, p. 316.'); the comma was changed to a period."
+  - pdf_page: 79
+    pdf_pages: [79, 84, 86]
+    where: "footnotes 2 of p. 65, 1 of p. 70, 1 of p. 72: paragraph breaks inside the footnotes"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "A PreTeXt fn holds inline content only, so the new lines/paragraphs inside these footnotes cannot be kept; the text is complete and the p. 70 formula already carries a comment saying it stands on its own line."
+  - pdf_page: 80
+    where: "§ I, 'A la notion d'intégrale indéfinie se rattache...'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints a capital A with no grave accent, as in the entry's other sentence-initial 'A ces questions', 'A cette remarque'; the added accent was removed."
+summary: "One reviewer's three findings were checked on the scan: the period after 'édition' (PDF 79) and the unaccented capital A (PDF 80) were real and are fixed; the paragraph breaks inside footnotes cannot be expressed in a PreTeXt fn and are rejected."
