@@ -1,0 +1,17 @@
+entry: note
+decisions:
+  - pdf_page: 149
+    where: "§ III, proof of VI, 'suivant que δ₂ est entre A et δ₁ ou entre δ₁ et B'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints δ_i (dotted i, no flag) for the second δ, a misprint for δ₁; the transcription had silently corrected it. Now kept as printed, δ_i, with an 'As printed' comment."
+  - pdf_page: 150
+    where: "§ III, 'dans tout iutervalle contigu à E^Ω'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page really prints 'iutervalle' (turned n); the file already keeps it as printed with a comment."
+summary: "One fix: the misprint δ_i on PDF 149, which had been silently corrected to δ₁, is now kept as printed with a comment. The 'iutervalle' flag was rejected because the page prints it that way."
