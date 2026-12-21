@@ -2,7 +2,755 @@
 <!-- Original: V. La recherche des fonctions primitives -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>La recherche des fonctions primitives</title>
-    <p>
-        Not yet transcribed (printed pages 64-84).
-    </p>
+
+    <!-- page 64 (PDF 78) -->
+    <!-- Original: I. — L'intégrale indéfinie. (Section I, p. 64) -->
+    <section xml:id="ch5-section-integrale-indefinie">
+        <title>L'intégrale indéfinie</title>
+
+        <p>
+            Soit <m>f(x)</m> une fonction bornée intégrable définie dans <m>(a, b)</m>; la fonction
+            <md>
+                <mrow>F(x) = \int_a^x f(x)\,dx + K</mrow>
+            </md>
+            est <em>l'intégrale indéfinie</em> de <m>f(x)</m>.
+        </p>
+
+        <p>
+            En appliquant le théorème de la moyenne on voit que <em>l'intégrale indéfinie de <m>f(x)</m> est une fonction continue, à variation bornée</em><!-- Original: footnote 1, p. 64 --><fn>Je laisse au lecteur le soin de démontrer que la variation totale de <m>F(x)</m> dans <m>(a, b)</m> est exactement égale à <m>\left|\int_a^b |f(x)|\,dx\right|</m></fn>, <em>et qu'elle admet <m>f(x)</m> pour dérivée en tous les points où <m>f(x)</m> est continue.</em>
+        </p>
+
+        <p>
+            Que se passe-t-il si <m>f(x)</m> n'est pas continue en <m>\alpha</m>? Alors il se peut qu'il y ait une dérivée égale à <m>f(\alpha)</m>, c'est le cas pour <m>\alpha = 0</m> si <m>f(x)</m> est nulle pour <m>x</m> quelconque, et égale à <m>1</m> quand <m>x</m> est l'inverse d'un entier; il se peut qu'il y ait une dérivée différente de <m>f(\alpha)</m>, c'est le cas pour <m>\alpha = 0</m> quand <m>f(x)</m> est partout nulle sauf pour <m>x = 0</m>, il se peut qu'il n'y ait pas de dérivée, c'est le cas pour <m>\alpha = 0</m> quand <m>f(x) = \cos\mathcal{L}|x|</m> pour <m>x \neq 0</m> et <m>f(0) = 0</m><!-- Original: footnote 2, p. 64 --><fn>L'intégrale indéfinie est alors <m>\frac{x}{2}(\sin\mathcal{L}|x| + \cos\mathcal{L}|x|)</m>.</fn>.
+        </p>
+
+        <p>
+            Ainsi l'intégration peut conduire à des fonctions n'ayant pas partout une dérivée. Cette conséquence a été signalée par Riemann
+            <!-- page 65 (PDF 79) -->
+            qui a appelé l'attention sur l'intégrale indéfinie de la fonction
+            <md>
+                <!-- The footnote mark (1) is printed inside the display, after the formula; a display holds no footnote, so the note hangs just after it. -->
+                <mrow>f(x) = \sum\frac{(nx)}{n^2}</mrow>
+            </md>
+            <!-- Original: footnote 1, p. 65 --><fn><em>Voir</em> p. 15<!-- XREF: page 15 (PDF 29), the excess (x) and Riemann's function f(x) = Σ(nx)/n², ch2-section-proprietes-fonctions -->. L'intégrale indéfinie s'obtient en intégrant terme à terme.</fn>.
+        </p>
+
+        <p>
+            Cette intégrale indéfinie <m>F(x)</m> admet <m>f(x)</m> pour dérivée quand <m>x</m> n'est pas de la forme <m>\frac{2p + 1}{2n}</m>.
+        </p>
+
+        <p xml:id="ch5-p-riemann-derivees">
+            Supposons <m>\alpha = \frac{2p + 1}{2n}</m> et faisons tendre <m>\beta</m> vers <m>\alpha</m> par valeurs croissantes, on a vu que <m>f(\beta)</m> tend vers <m>f(\alpha) + \frac{\pi^2}{16n^2}</m>; donc, d'après le théorème de la moyenne, il en est aussi de même de <m>\frac{F(\beta) - F(\alpha)}{\beta - \alpha}</m>.
+        </p>
+
+        <p>
+            Au contraire ce rapport tendra vers <m>f(\alpha) - \frac{\pi^2}{16n^2}</m> si l'on fait tendre <m>\beta</m> vers <m>\alpha</m> par valeurs décroissantes; donc <m>F(x)</m> n'a pas de dérivée pour les valeurs de la forme <m>\frac{2p + 1}{2n}</m>.
+        </p>
+
+        <p>
+            C'est le premier exemple que l'on ait connu d'une fonction n'admettant pas, <em>en général</em>, une dérivée. On connaissait bien des fonctions, celle de Cauchy, par exemple, <m>+\sqrt{x^2}</m>, qui, en certains points, n'avaient pas de dérivée; mais ces points étaient exceptionnels, ils ne formaient jamais un ensemble partout dense; dans l'exemple de Riemann, au contraire, il y a des points sans dérivée dans tout intervalle. Le principe de condensation des singularités nous donnera autant d'exemples que nous le voudrons de fonctions analogues à celles de Riemann; si les <m>a_p</m> sont tous les nombres rationnels, <m>\int\sum\frac{\cos\mathcal{L}|x - a_p|}{p^2}\,dx</m> est une de ces fonctions.
+        </p>
+
+        <p>
+            L'intégration fournit des fonctions qui n'ont pas toujours une dérivée. Par une méthode toute différente, Weierstrass a construit une fonction n'ayant jamais de dérivée<!-- Original: footnote 2, p. 65 --><fn>Voir <pubtitle>Journal de Crelle</pubtitle>, vol. 79, ou Jordan, <pubtitle>Cours d'analyse</pubtitle>, 2e édition, t. I, p. 316. La fonction de Weierstrass est à variation non bornée dans tout intervalle.</fn>; il est évident que l'intégration ne peut pas donner de telles fonctions&#xa0;: <em>Les points en lesquels une intégrale indéfinie n'admet pas de dérivée forment un ensemble de mesure nulle,</em> puisque ces points appartiennent
+            <!-- page 66 (PDF 80) -->
+            à l'ensemble des points de discontinuité de la fonction intégrée <m>f(x)</m>.
+        </p>
+
+        <p>
+            Lorsqu'une fonction <m>f(x)</m> est bornée, mais non intégrable, on peut lui attacher <em>les deux intégrales indéfinies par excès et par défaut</em>
+            <md>
+                <!-- The bar runs over the whole of F(x) on the left, and under the whole of F(x) in the second formula. -->
+                <mrow>\overline{F}(x) = \overline{\int_a^x} f(x)\,dx + K, \qquad \underline{F}(x) = \underline{\int_a^x} f(x)\,dx + K.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Ces deux fonctions sont continues, à variation bornée, et admettent <m>f</m> pour dérivée en tous les points où <m>f</m> est continue<!-- Original: footnote 1, p. 66 --><fn>La propriété relative à l'ensemble des points sans dérivée est vraie aussi pour les intégrales par excès et par défaut; nous verrons d'ailleurs plus tard qu'elle appartient à toutes les fonctions à variation bornée.</fn>.
+        </p>
+
+        <p>
+            À la notion d'intégrale indéfinie se rattache une généralisation importante de l'intégrale définie.
+        </p>
+
+        <p xml:id="ch5-p-generalisation">
+            Si une fonction <m>f(x)</m> définie dans <m>(a, b)</m> est non intégrable dans <m>(a, b)</m> mais intégrable dans tout intervalle <m>(\alpha, \beta)</m> intérieur à <m>(a, b)</m>, on peut espérer définir une intégrale dans <m>(a, b)</m> en posant en principe la continuité de l'intégrale indéfinie et en appliquant les méthodes de Cauchy.
+        </p>
+
+        <p>
+            On voit facilement que les conditions supposées ne sont jamais réalisées si <m>f(x)</m> est bornée. Mais, si <m>f(x)</m> n'est pas bornée, on peut être conduit par la méthode de Cauchy à un nombre déterminé; il en sera ainsi en particulier si, autour de <m>a</m> et <m>b</m>, <m>|f(x)|</m> est inférieure à une fonction d'ordre d'infinitude déterminé, inférieur à <m>1</m><!-- Original: footnote 2, p. 66 --><fn>D'une manière plus générale, on peut appliquer tous les théorèmes que l'on donne ordinairement relativement à l'existence d'une intégrale quand la quantité placée sous le signe d'intégration devient infinie en un point.</fn>.
+        </p>
+
+        <p>
+            On peut refaire au sujet de l'intégrale de Riemann tous les raisonnements faits au sujet de l'intégrale de Cauchy et des procédés de Cauchy-Dirichlet; je n'insiste pas sur ce point<!-- Original: footnote 3, pp. 66-67 --><fn>A ces questions se rattache une généralisation de l'intégrale exposée par M. Jordan dans le Tome II de la deuxième édition de son <pubtitle>Cours d'Analyse</pubtitle>. Si les généralisations du texte permettent de définir l'intégrale de <m>f(x)</m> dans tout intervalle contigu à un ensemble fermé <m>E</m>, M. Jordan appelle <em>intégrale de <m>f(x)</m></em> la somme des intégrales dans les intervalles contigus à <m>E</m>. Pour que l'intégrale d'une somme soit la somme des intégrales, il faut ajouter que l'étendue extérieure de <m>E</m> doit être nulle. A ces questions se rattachent des travaux de Harnack (<pubtitle>Math. Ann.</pubtitle>, Bd. XXI, XXIV), Hölder (<pubtitle>Math. Ann.</pubtitle>, Bd. XXIV), de la Vallée-Poussin (<pubtitle>J. de Liouville</pubtitle>, série 4, vol. VIII), Stolz (<pubtitle>Wiener Berichte</pubtitle><!-- The mark after "Berichte" is small and reads as a period, where the other references have a comma (PDF 81). -->. Bd. CVII), Moore (<pubtitle>Trans. Amer. Math. Soc.</pubtitle>, vol. II).</fn>.
+        </p>
+    </section>
+
+    <!-- page 67 (PDF 81) -->
+    <!-- Original: II. — Les nombres dérivés. (Section II, p. 67) -->
+    <section xml:id="ch5-section-nombres-derives">
+        <title>Les nombres dérivés</title>
+
+        <p>
+            L'intégration s'applique à des fonctions qui ne sont pas des fonctions dérivées. Une fonction nulle partout, sauf pour <m>x = 0</m>, n'est pas une fonction dérivée, puisque sa fonction primitive, si elle existait, devrait être continue, constante pour <m>x</m> positif, et pour <m>x</m> négatif, donc toujours constante et cependant sa dérivée ne serait pas nulle pour <m>x = 0</m>. Ceci montre que les notions d'intégrale indéfinie et de fonction primitive sont différentes.
+        </p>
+
+        <p>
+            Il semble que l'on ait admis pendant longtemps que la première de ces notions comprend la seconde et que, par suite, l'intégration permet toujours de résoudre le problème de la recherche des fonctions primitives. En tout cas, au lieu de s'occuper de ce problème, on a étudié quels services pouvait rendre l'intégration dans la résolution de problèmes, généralisations, en des sens divers, du problème des fonctions primitives.
+        </p>
+
+        <p>
+            Pour l'étude de ces problèmes il nous sera utile de connaître quelques propriétés des nombres dérivés.
+        </p>
+
+        <p>
+            Soit <m>f(x)</m> une fonction continue<!-- Original: footnote 1, p. 67 --><fn><!-- As printed: "défi-tions", hyphenated at the line end, with the syllable "ni" missing (zoomed, PDF 81). -->On peut aussi considérer le cas des fonctions discontinues, mais les défitions du texte nous suffiront.</fn>, prenons le rapport
+            <md>
+                <!-- The separator after f(x) is small and reads as a period or a comma (600 dpi, PDF 81); read as a comma, as in the other places where r[...] is written. -->
+                <mrow>r[f(x), x_0, x_0 + h] = \frac{f(x_0 + h) - f(x_0)}{h};</mrow>
+            </md>
+            et faisons tendre <m>h</m> vers zéro. Si nous assujettissons <m>h</m> à ne prendre que des valeurs négatives, la plus petite et la plus grande des limites du rapport sont les deux <em>nombres dérivés à gauche</em> au point <m>x_0</m>. Ces deux nombres, qui ont été définis et étudiés par P. du Bois-Reymond et Dini, sont encore appelés les <em>extrêmes oscillatoires antérieurs</em>. La plus petite limite est le <em>nombre dérivé inférieur à gauche,</em> la plus grande limite est le <em>nombre dérivé supérieur à gauche.</em>
+        </p>
+
+        <!-- page 68 (PDF 82) -->
+        <p>
+            En donnant à <m>h</m> des valeurs positives on définit les <em>deux nombres dérivés à droite</em> ou <em>extrêmes oscillatoires postérieurs</em>.
+        </p>
+
+        <p>
+            Ces quatre nombres, qui ne sont pas nécessairement finis, se notent
+            <md>
+                <!-- The mark after λ_d is small and reads as a period (PDF 82); read as a comma, as between the others. -->
+                <mrow>\lambda_g, \quad \Lambda_g, \quad \lambda_d, \quad \Lambda_d;</mrow>
+            </md>
+            si l'on veut rappeler la fonction <m>f</m> et la valeur <m>x_0</m> dont il s'agit on écrit <m>\lambda_g f(x_0)</m>, <m>\Lambda_g f(x_0)</m><!-- Original: footnote 1, p. 68 --><fn>On emploie aussi quelquefois les notations <m>D_-</m>, <m>D^-</m>, <m>D_+</m>, <m>D^+</m> ou <m>d_-</m>, <m>D_-</m>, <m>d_+</m>, <m>D_+</m>.</fn>.
+        </p>
+
+        <p>
+            La signification géométrique de ces nombres est simple. Soit la courbe <m>y = f(x)</m>, considérons l'arc <m>AB</m> de cette courbe correspondant à l'intervalle <m>(x_0, x_0 + h)</m>; supposons-le positif. Toutes les droites joignant <m>A</m> à un point quelconque de <m>AB</m> sont toutes les droites d'un certain angle <m>XAY</m>. Faisons tendre <m>h</m> vers zéro, l'angle <m>XAY</m> varie de telle manière que, pour la valeur <m>h</m>, il contient tous les angles correspondant aux valeurs inférieures à <m>h</m>.
+        </p>
+
+        <p>
+            Ceci suffit pour qu'on en conclut l'existence de droites limites <m>\xi A</m>, <m>\eta A</m> pour <m>XA</m> et <m>YA</m>. Les coefficients angulaires de ces deux droites limites sont les nombres dérivés à droite.
+        </p>
+
+        <p>
+            On pourra faire la figure pour la courbe <m>y = x\sin\frac{1}{x}</m>; pour <m>x = 0</m> les deux nombres dérivés inférieurs sont égaux à <m>-1</m> et les deux nombres dérivés supérieurs sont égaux à <m>+1</m>. Pour cette courbe l'angle <m>XAY</m> est fixe. Au contraire, il varie pour la fonction
+            <md>
+                <mrow>y = x\sin\frac{1}{x} + x^2\sin\frac{1}{x}</mrow>
+            </md>
+            qui admet les mêmes nombres dérivés que la précédente pour <m>x = 0</m>.
+        </p>
+
+        <p>
+            Les nombres dérivés peuvent remplacer dans certaines études les dérivées ordinaires. Dans l'étude de la variation d'une fonction par exemple&#xa0;: si les nombres dérivés sont tous quatre positifs, la fonction est croissante; si les deux nombres dérivés postérieurs sont positifs, la fonction est croissante à droite; si les deux dérivés postérieurs sont positifs et les deux antérieurs négatifs, la fonction admet un minimum pour <m>x = x_0</m>; si les deux nombres dérivés à droite sont de signes contraires la fonction n'est ni crois-
+            <!-- page 69 (PDF 83) -->
+            sante ni décroissante à droite de <m>x = x_0</m>, mais si l'un des deux est nul on ne peut plus rien dire.
+        </p>
+
+        <p>
+            Lorsque <m>\Lambda_d = \lambda_d</m> on dit que la fonction admet une <em>dérivée à droite</em> égale à <m>\Lambda_d</m>; si <m>\Lambda_g = \lambda_g</m>, la valeur de <m>\Lambda_g</m> est <em>dérivée à gauche</em>.
+        </p>
+
+        <p>
+            Si <m>\Lambda_d = \lambda_d = \Lambda_g = \lambda_g</m>, la fonction a une dérivée égale à <m>\Lambda_d</m>. Cette définition est identique à la définition classique sauf le cas où <m>\Lambda_d = \pm\infty</m><!-- Original: footnote 1, p. 69 --><fn>Avec cette définition <m>\sqrt[3]{x}</m> admet une dérivée déterminée, <m>+\infty</m>, pour <m>x = 0</m>.</fn>.
+        </p>
+
+        <p>
+            Faisons une application de ces définitions à l'intégrale. Le théorème de la moyenne donne
+            <md>
+                <mrow>l \leqq r[F(x), \alpha, \beta] \leqq L,</mrow>
+            </md>
+            si <m>F</m> est l'une quelconque des trois intégrales indéfinies et si <m>l</m> et <m>L</m> sont les limites inférieure et supérieure de <m>f</m> dans <m>(\alpha, \beta)</m>; on peut même supposer que <m>\alpha</m> est exclu de l'intervalle <m>(\alpha, \beta)</m>.
+        </p>
+
+        <p>
+            <!-- As printed: "le nombre dérivé inférieur de f(x) à gauche" (zoomed, PDF 83), where the sense is the derivate of the integral. -->
+            Si nous faisons tendre <m>\beta</m> vers <m>\alpha</m> par valeurs plus petites que <m>\alpha</m>, nous voyons que <em>le nombre dérivé supérieur à gauche pour <m>x = \alpha</m> d'une des intégrales indéfinies d'une fonction bornée <m>f(x)</m>, est au plus égal à la limite supérieure de <m>f(x)</m> à gauche de <m>\alpha</m> et le nombre dérivé inférieur de <m>f(x)</m> à gauche est au moins égal à la limite inférieure de <m>f(x)</m>, à gauche de <m>\alpha</m>.</em>
+        </p>
+
+        <p>
+            Supposons que <m>f(\alpha - 0)</m> existe, alors les deux limites de <m>f(x)</m> à gauche de <m>\alpha</m> sont <m>f(\alpha - 0)</m>, donc&#xa0;: <em>quand <m>f(\alpha - 0)</m> existe, l'une quelconque des intégrales indéfinies de la fonction bornée <m>f(x)</m> admet, pour <m>x = \alpha</m>, une dérivée à gauche égale à <m>f(\alpha - 0)</m>.</em>
+        </p>
+
+        <p>
+            On raisonne de même pour les nombres dérivés et la dérivée à droite.
+        </p>
+
+        <p>
+            La fonction de Riemann <m>\sum\frac{(nx)}{n^2}</m>, n'admettant que des points de discontinuité de première espèce, conduit à une intégrale indéfinie qui a, en tout point, une dérivée à droite et une dérivée à gauche déterminée. C'est en somme l'existence de ces dérivées à droite et à gauche qui a été démontrée à la <xref ref="ch5-p-riemann-derivees" text="custom">page 65</xref>.
+        </p>
+
+        <p>
+            Si <m>f(\alpha - 0)</m> et <m>f(\alpha + 0)</m> existent et sont égales, l'intégrale de <m>f(x)</m> admet la valeur commune de <m>f(\alpha - 0)</m> et <m>f(\alpha + 0)</m> pour dérivée, quand <m>x = \alpha</m>, quel que soit le nombre <m>f(\alpha)</m>.
+        </p>
+
+        <!-- page 70 (PDF 84) -->
+        <p>
+            Il existe pour les nombres dérivés une proposition analogue au théorème des accroissements finis<!-- Original: footnote 1, p. 70 --><fn>On sait que ce théorème s'énonce ainsi&#xa0;: Si une fonction <m>f(x)</m> est continue dans l'intervalle <m>(a, b)</m>, et admet une dérivée bien déterminée pour chaque valeur de <m>x</m> intérieure à <m>(a, b)</m>, il existe un nombre <m>\xi</m> de cet intervalle tel que <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display. --><!-- As printed: "f'(ξ) b - a", with no parentheses round b - a (zoomed, PDF 84). --><m>f(b) - f(a) = f'(\xi) b - a</m>. Cet énoncé ne suppose pas que <m>f'(x)</m> soit bornée ou même finie, mais si <m>f'(x)</m> est infinie, ce doit être <m>+\infty</m>, ou <m>-\infty</m>, et non pas <m>\pm\infty</m>.</fn>&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 70 (PDF 84) -->
+        <theorem xml:id="ch5-theorem-accroissements-finis">
+            <statement>
+                <p>
+                    Si <m>L</m> et <m>l</m> sont les limites supérieure et inférieure de l'un quelconque des quatre nombres dérivés de la fonction <m>f(x)</m> dans <m>(a, b)</m>, on a
+                    <md>
+                        <mrow>l \leqq r[f(x), a, b] \leqq L.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Je suppose que <m>l</m> et <m>L</m> soient relatifs à <m>\Lambda_d</m> et je vais démontrer seulement qu'il existe des valeurs de <m>\Lambda_d</m> au moins égales à
+            <md>
+                <mrow>r[f(x), a, b].</mrow>
+            </md>
+        </p>
+
+        <p>
+            J'adopte pour cela le langage géométrique parce qu'il me paraît plus expressif; on le traduira facilement si l'on veut en langage analytique.
+        </p>
+
+        <p>
+            La propriété est évidente si la courbe <m>C</m> qui représente <m>f(x)</m> se réduit à la corde <m>AB</m> joignant ses extrémités (<xref ref="ch5-figure-2" text="custom"><em>fig.</em> 2</xref>).
+        </p>
+
+        <p>
+            S'il n'en est pas ainsi et s'il existe des points de la courbe <m>C</m> au-dessus de <m>AB</m> (c'est-à-dire du côté de <m>y = +\infty</m>), je déplace la
+            <!-- page 71 (PDF 85) -->
+            droite <m>AB</m> parallèlement à elle-même en <m>A'B'</m> de manière qu'elle coupe <m>C</m>.
+        </p>
+
+        <!-- Original: Fig. 2., p. 70 (PDF 84); no caption beyond the label. -->
+        <figure xml:id="ch5-figure-2">
+            <caption/>
+            <image source="ch5-figure-2" width="45%">
+                <description><p>Axes O x et O y. Une courbe C va du point A, d'abscisse a, au point B, d'abscisse b, en passant au-dessus de la corde AB. Une droite A'B', parallèle à AB et plus haute, coupe la courbe; l'arc PQ de la courbe est au-dessus de A'B', P étant sur A'B'.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Au-dessus de <m>A'B'</m> il y a des arcs de <m>C</m>, soit <m>PQ</m> l'un d'eux. Au point <m>P</m> de <m>A'B'</m>, <m>\Lambda_d</m> et <m>\lambda_d</m> sont évidemment supérieurs ou au moins égaux au coefficient angulaire de <m>PQ</m>, c'est-à-dire à <m>r[f(x), a, b]</m> et la propriété est démontrée dans ce cas.
+        </p>
+
+        <p>
+            Enfin si <m>C</m> n'a pas de point au-dessus de <m>AB</m> (<xref ref="ch5-figure-3" text="custom"><em>fig.</em> 3</xref>), je déplace <m>AB</m> parallèlement à elle-même vers <m>y = -\infty</m>, et soit <m>A'B'</m> la dernière position dans laquelle elle ait des points communs avec <m>C</m>. Si <m>P</m> est l'un quelconque de ces points, en ce point <m>\Lambda_d</m> et <m>\lambda_d</m> sont au moins égaux à <m>r[f(x), a, b]</m>; la propriété est démontrée dans tous les cas.
+        </p>
+
+        <!-- Original: Fig. 3., p. 71 (PDF 85); no caption beyond the label. -->
+        <figure xml:id="ch5-figure-3">
+            <caption/>
+            <image source="ch5-figure-3" width="45%">
+                <description><p>Axes O x et O y. Une courbe C va du point A, d'abscisse a, au point B, d'abscisse b, en restant au-dessous de la corde AB. Une droite A'B', parallèle à AB et plus basse, touche la courbe au point P.</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Du théorème précédent il résulte que <em>les quatre nombres dérivés ont la même limite supérieure et la même limite inférieure dans tout intervalle.</em>
+        </p>
+
+        <p>
+            Comparons les limites supérieures <m>L</m> et <m>L'</m> de <m>\Lambda_d</m> et <m>\lambda_g</m>. Puisque <m>\Lambda_d</m> a pour limite <m>L</m> et que <m>\Lambda_d</m> est la limite de rapports <m>r[f(x), \alpha, \beta]</m>, où <m>\alpha</m> et <m>\beta</m> appartiennent à l'intervalle considéré <m>(a, b)</m>, on peut trouver <m>\alpha</m> et <m>\beta</m> dans <m>(a, b)</m> tels que <m>r[f(x), \alpha, \beta]</m> soit supérieur à <m>L - \varepsilon</m>. Le maximum de <m>\lambda_g</m> dans <m>(\alpha, \beta)</m>, donc dans <m>(a, b)</m>, est par suite au moins égal à <m>L - \varepsilon</m>. Ceci suffit pour démontrer que <m>L</m> et <m>L'</m> sont égaux.
+        </p>
+
+        <p>
+            La valeur commune de <m>L</m> et <m>L'</m> est en même temps la limite supérieure du rapport <m>r[f(x), \alpha, \beta]</m>.
+        </p>
+
+        <p>
+            La propriété énoncée pour les limites supérieure et inférieure dans un intervalle entraîne la même propriété pour les limites
+            <!-- page 72 (PDF 86) -->
+            supérieure et inférieure en un point; en particulier, si pour l'un des nombres dérivés ces deux limites sont égales, il en est de même pour les autres, ce qui s'énonce&#xa0;: <em>Si en un point <m>x_0</m> l'un des nombres dérivés est continu, il en est de même des trois autres nombres dérivés et de plus la fonction admet une dérivée pour <m>x = x_0</m>.</em>
+        </p>
+
+        <p>
+            <!-- The second i of "inférieure" is broken in the print (PDF 86). -->
+            Voici une autre conséquence évidente&#xa0;: <em>si les quatre nombres dérivés sont bornés, ils admettent la même intégrale supérieure et la même intégrale inférieure; si l'un d'eux est intégrable, tous le sont et ils ont même intégrale.</em>
+        </p>
+
+        <p>
+            Dans le cas des dérivées le théorème de Rolle<!-- Original: footnote 1, p. 72 --><fn>Ce théorème s'énonce ainsi&#xa0;: Si une fonction continue <m>f(x)</m> s'annule pour <m>a</m> et <m>b</m>, et admet pour les points intérieurs à <m>(a, b)</m> une dérivée déterminée de grandeur et de signe, finie ou non, cette dérivée s'annule dans <m>(a, b)</m>.</fn> est un cas particulier du théorème des accroissements finis; dans le cas des nombres dérivés le théorème analogue au théorème de Rolle peut s'énoncer ainsi&#xa0;: <em>Si la fonction continue <m>f(x)</m> s'annule pour <m>a</m> et <m>b</m>, les limites des nombres dérivés dans <m>(a, b)</m> sont, ou toutes deux nulles, ou toutes deux différentes de zéro et de signes contraires.</em>
+        </p>
+
+        <p>
+            Cet énoncé se justifie en remarquant que si <m>f(x)</m> n'est pas constant, <m>r[f(x), \alpha, \beta]</m> prend des valeurs positives et des valeurs négatives.
+        </p>
+
+        <p>
+            On peut aussi dire&#xa0;: <em>si la fonction continue <m>f(x)</m>, non constante dans <m>(a, b)</m>, s'annule pour <m>a</m> et <m>b</m>, il existe des points de <m>(a, b)</m> pour lesquels les deux nombres dérivés à droite (ou à gauche) sont positifs et non nuls et d'autres points où ils sont négatifs et non nuls.</em>
+        </p>
+
+        <p>
+            La réciproque peut s'énoncer sous la forme suivante&#xa0;: <em>si l'on sait que les deux nombres dérivés à droite (ou à gauche) de <m>f(x)</m> ne sont jamais tous deux de même signe, <m>f(x)</m> est une constante</em><!-- Original: footnote 2, p. 72 --><fn>Cette propriété correspond à la suivante&#xa0;: Si la dérivée d'une fonction continue est nulle quel que soit <m>x</m> dans <m>(a, b)</m>, la fonction est constante.</fn>.
+        </p>
+
+        <p>
+            Parmi les fonctions continues il faut remarquer les <em>fonctions à nombres dérivés bornés</em> qui possèdent beaucoup des propriétés des fonctions dérivables. Cette classe de fonctions comprend les
+            <!-- page 73 (PDF 87) -->
+            intégrales indéfinies. Les fonctions à nombres dérivés bornés sont celles pour lesquelles on a toujours
+            <md>
+                <mrow>|r[f(x), \alpha, \beta]| \lt M,</mrow>
+            </md>
+            où <m>M</m> est un nombre fixe. Cette inégalité, connue sous le nom de <em>condition de Lipschitz</em>, intervient dans presque tous les raisonnements sur l'existence des solutions des équations différentielles. Ceci montre l'importance pratique des fonctions à nombres dérivés bornés.
+        </p>
+
+        <p>
+            Nous reviendrons au <xref ref="ch7" text="custom">Chapitre VII</xref> sur l'étude de ces fonctions; pour le moment il suffira d'en signaler une propriété immédiate&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 73 (PDF 87) -->
+        <theorem xml:id="ch5-theorem-variation-bornee">
+            <statement>
+                <p>
+                    Une fonction à nombres dérivés bornés et inférieurs en valeur absolue à <m>M</m> est à variation bornée, sa variation totale étant au plus <m>M\delta</m> dans un intervalle d'étendue <m>\delta</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Soit maintenant une courbe rectifiable
+            <md>
+                <mrow>x = x(t), \qquad y = y(t), \qquad z = z(t),</mrow>
+            </md>
+            définie dans <m>(a, b)</m>, et soit <m>s(t)</m> son arc de <m>a</m> à <m>t</m>.
+        </p>
+
+        <p>
+            L'équation <m>s(t) = s</m> peut être résolue en <m>t</m> quand <m>s</m> est dans l'intervalle <m>[0, s(b)]</m> et n'admet qu'une solution, sauf le cas où <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> seraient constantes à la fois dans un intervalle. Sauf dans ce cas, <m>t(s)</m> est une fonction croissante bien déterminée.
+            <md>
+                <mrow>x = x[t(s)], \qquad y = y[t(s)], \qquad z = z[t(s)]</mrow>
+            </md>
+            représentent la courbe donnée et les fonctions de <m>s</m> sont des fonctions continues à nombres dérivés au plus égaux à <m>1</m>.
+        </p>
+
+        <p>
+            L'étude des courbes rectifiables, et par suite celle des fonctions à variation bornée, est donc intimement liée à l'étude des fonctions à nombres dérivés bornés. Nous aurons l'occasion de nous servir de cette remarque.
+        </p>
+
+        <p>
+            Il existe d'ailleurs des fonctions continues à variation bornée et à nombres dérivés non bornés, la fonction <m>x^2\sin\frac{1}{x}</m> en est un exemple.
+        </p>
+    </section>
+
+    <!-- page 74 (PDF 88) -->
+    <!-- Original: III. — Fonctions déterminées par un de leurs nombres dérivés. (Section III, p. 74) -->
+    <section xml:id="ch5-section-fonctions-determinees">
+        <title>Fonctions déterminées par un de leurs nombres dérivés</title>
+
+        <p>
+            Revenons à la recherche des fonctions primitives. Le problème&#xa0;:
+            <!-- The problems are labelled A, B, C, A', B', C' (and D, D' below) and cited by their labels: a narrow dl titled with the labels. -->
+            <dl width="narrow">
+                <li xml:id="ch5-problem-A">
+                    <title>A</title>
+                    <p>
+                        <em>Trouver une fonction dont la dérivée soit une fonction donnée,</em>
+                    </p>
+                </li>
+            </dl>
+            n'admet pas en général de solution. Aussi le remplace-t-on par deux autres&#xa0;:
+            <dl width="narrow">
+                <li xml:id="ch5-problem-B">
+                    <title>B</title>
+                    <p>
+                        <em>Reconnaître si une fonction donnée est une fonction dérivée.</em>
+                    </p>
+                </li>
+                <li xml:id="ch5-problem-C">
+                    <title>C</title>
+                    <p>
+                        <em>Trouver une fonction connaissant sa dérivée.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            A ces problèmes correspondent les suivants&#xa0;:
+            <dl width="narrow">
+                <li xml:id="ch5-problem-A-prime">
+                    <title>A'</title>
+                    <p>
+                        <em>Trouver une fonction dont le nombre dérivé supérieur à droite (ou l'un des autres nombres dérivés) est donné.</em>
+                    </p>
+                </li>
+                <li xml:id="ch5-problem-B-prime">
+                    <title>B'</title>
+                    <p>
+                        <em>Reconnaître si une fonction donnée est le nombre dérivé supérieur à droite d'une fonction inconnue.</em>
+                    </p>
+                </li>
+                <li xml:id="ch5-problem-C-prime">
+                    <title>C'</title>
+                    <p>
+                        <em>Trouver une fonction connaissant son nombre dérivé supérieur à droite.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Nous allons d'abord préciser l'indétermination de la solution du problème <xref ref="ch5-problem-C-prime" text="title"/> en démontrant qu'<em>une fonction est déterminée, à une constante additive près, quand on connaît la valeur finie de l'un des nombres dérivés pour chaque valeur finie de la variable.</em>
+        </p>
+
+        <p xml:id="ch5-p-inegalite-milieu">
+            Soient en effet deux fonctions <m>f_1(x)</m> et <m>f_2(x)</m> ayant en chaque point le même nombre dérivé supérieur à droite. Nous avons, par hypothèse,
+            <md>
+                <mrow>\Lambda_d f_1(x) = \Lambda_d f_2(x)</mrow>
+            </md>
+            et aussi
+            <md>
+                <mrow>\lambda_d[-f_2(x)] = -\Lambda_d f_2(x),</mrow>
+            </md>
+            comme on le voit en se reportant à la définition géométrique ou analytique des nombres dérivés. Cette définition fournit aussi l'inégalité
+            <md>
+                <!-- As printed: the last term is "Λ_d[f_1(x) - f_1(x)]", with f_1 twice (900 dpi, PDF 88). -->
+                <mrow>\lambda_d[f_1(x) - f_2(x)] \leqq \Lambda_d f_1(x) + \lambda_d[-f_2(x)] \leqq \Lambda_d[f_1(x) - f_1(x)],</mrow>
+            </md>
+            dans laquelle le terme du milieu est nul.
+        </p>
+
+        <!-- page 75 (PDF 89) -->
+        <p>
+            La fonction <m>f_1(x) - f_2(x)</m> n'a donc jamais ses deux nombres dérivés à droite différents de zéro et de même signe, elle est constante.
+        </p>
+
+        <p>
+            Notre proposition est démontrée. La démonstration ne suppose pas que la fonction soit à nombres dérivés bornés, mais elle suppose que le nombre dérivé donné est fini, sans quoi le terme du milieu, dans l'inégalité qui nous a servi, n'aurait aucun sens.
+        </p>
+
+        <p>
+            Il serait très intéressant de savoir si, dans tous les cas, une fonction est déterminée, à une constante additive près, par l'un de ses nombres dérivés; cette question n'a pas encore été résolue. Il faut remarquer que la question n'est pas tranchée, même dans le cas de la dérivée ordinaire, si l'on admet qu'une dérivée peut être infinie&#xa0;: on sait que deux fonctions, qui ont toujours la même dérivée, ne diffèrent que par une constante lorsque cette dérivée est finie; pour le cas général on ne sait rien.
+        </p>
+
+        <p>
+            On peut cependant étendre le résultat précédent à certains nombres dérivés non toujours finis, quand l'ensemble des points où le nombre dérivé est infini est assez simple. Par exemple, si le nombre fini <m>\Lambda_d f(x)</m> est donné pour toute valeur de la variable, sauf pour les points d'un ensemble <m>E</m>, la fonction <em>continue</em> <m>f(x)</m> est déterminée à une constante additive près dans tout intervalle contigu à <m>E</m>; donc il en est aussi de même dans tout intervalle si <m>E</m> est réductible, comme on le voit en reprenant les raisonnements employés au <xref ref="ch1" text="custom">Chapitre I</xref>, à l'occasion des recherches de Cauchy et Dirichlet.
+        </p>
+
+        <p>
+            Nous aurons un résultat analogue toutes les fois que nous connaîtrons un ensemble solution de l'un des problèmes suivants&#xa0;:
+            <dl width="narrow">
+                <li xml:id="ch5-problem-D">
+                    <title>D</title>
+                    <p>
+                        <em>En quel ensemble de points suffit-il de connaître la dérivée finie d'une fonction pour que cette fonction soit déterminée à une constante additive près?</em>
+                    </p>
+                </li>
+                <li xml:id="ch5-problem-D-prime">
+                    <title>D'</title>
+                    <p>
+                        <em>En quel ensemble de points suffit-il de connaître la valeur finie du nombre dérivé supérieur à droite d'une fonction pour que cette fonction soit déterminée à une constante additive près?</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Nous venons de citer une famille d'ensembles répondant à la question&#xa0;: les ensembles réductibles; on doit à Ludwig Scheeffer une solution plus générale&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, pp. 75-76 (PDF 89-90) -->
+        <theorem xml:id="ch5-theorem-scheeffer">
+            <statement>
+                <p>
+                    Une fonction est déterminée, à une constante additive près,
+                    <!-- page 76 (PDF 90) -->
+                    quand on connaît pour chaque valeur de <m>x</m>, sauf peut-être pour celles d'un ensemble dénombrable <m>E</m>, la valeur finie du nombre dérivé supérieur à droite de cette fonction.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Soient <m>f_1(x)</m> et <m>f_2(x)</m> les deux fonctions ayant en général le même nombre dérivé supérieur à droite fini; nous allons démontrer que l'on a toujours
+            <md>
+                <mrow>f_1(x) - f_2(x) = f_1(a) - f_2(a),</mrow>
+            </md>
+            et pour cela nous démontrerons que l'égalité
+            <md>
+                <!-- Original: equation (1), p. 76 -->
+                <mrow xml:id="ch5-eq-1" number="yes">f_1(b) - f_2(b) = f_1(a) - f_2(a) - H</mrow>
+            </md>
+            où <m>H</m> est différent de zéro est impossible. Il suffit de considérer le cas où <m>H</m> est positif, puisque l'autre cas se réduit à celui-là par le changement de <m>f_1</m> et <m>f_2</m>; de même on peut supposer <m>b \gt a</m>.
+        </p>
+
+        <p>
+            Considérons la fonction
+            <md>
+                <mrow>\varphi_c(x) = c(x - a) + f_1(x) - f_2(x) - f_1(a) + f_2(a) + \frac{H}{2},</mrow>
+            </md>
+            dans laquelle <m>c</m> est une constante telle que
+            <md>
+                <mrow>0 \lt c \lt \frac{H}{2(b - a)}.</mrow>
+            </md>
+            Alors
+            <md>
+                <mrow>\varphi_c(a) = \frac{H}{2} \gt 0, \qquad \varphi_c(b) = c(b - a) - \frac{H}{2} \lt 0;</mrow>
+            </md>
+            la fonction <m>\varphi_c</m> étant continue s'annule entre <m>a</m> et <m>b</m>; soit <m>x_c</m> la plus grande des valeurs comprises entre <m>a</m> et <m>b</m> qui annule <m>\varphi_c</m>. On a évidemment
+            <md>
+                <mrow>\Lambda_d\varphi_c(x_c) \leqq 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On peut conclure de là que <m>x_c</m> est en un point de <m>E</m>.
+        </p>
+
+        <p>
+            En effet, nous avons démontré, <xref ref="ch5-p-inegalite-milieu" text="custom">page 74</xref>, que pour tout point n'appartenant pas à <m>E</m>, on a
+            <md>
+                <mrow>\Lambda_d[f_1(x) - f_2(x)] \geqq 0;</mrow>
+            </md>
+            donc pour ces points on a&#xa0;:
+            <md>
+                <mrow>\Lambda_d\varphi_c(x) \geqq c \gt 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A chaque valeur <m>c</m> de l'intervalle <m>\left[0, \frac{H}{2(b - a)}\right]</m> correspond ainsi
+            <!-- page 77 (PDF 91) -->
+            un point <m>x_c</m> de <m>E</m>. Mais, si <m>c</m> et <m>c_1</m> sont différents, <m>x_c</m> et <m>x_{c_1}</m> le sont, car l'égalité
+            <md>
+                <mrow>\varphi_c(x_c) = \varphi_{c_1}(x_{c_1}) = 0</mrow>
+            </md>
+            entraîne
+            <md>
+                <mrow>c(x_c - a) = c_1(x_{c_1} - a)</mrow>
+            </md>
+            et <m>x_c</m> est différent de <m>a</m>.
+        </p>
+
+        <p>
+            Donc, pour que l'égalité <xref ref="ch5-eq-1"/> soit possible, il faut que <m>E</m> ait la puissance du continu<!-- Original: footnote 1, p. 77 --><fn>La démonstration précédente est, à très peu près, celle de L. Scheeffer. J'ai respecté aussi son énoncé, mais il est bon de remarquer que la démonstration suppose seulement que <m>E</m> n'a pas la puissance du continu, ce qui ne signifie peut-être pas que <m>E</m> est dénombrable.</fn>.
+        </p>
+
+        <p>
+            Une conséquence de cette propriété, signalée par Ludwig Scheeffer, est qu'une fonction est déterminée quand on connaît sa dérivée pour toutes les valeurs irrationnelles. Mais une fonction n'est pas déterminée quand on connaît, pour chaque valeur rationnelle de <m>x</m>, la valeur finie de sa dérivée. Pour le prouver, soient <m>x_1</m>, <m>x_2</m>, <m>\dots</m> les nombres rationnels positifs. Traçons un intervalle <m>\delta_1</m> de longueur incommensurable, ayant <m>x_1</m> comme milieu. Soit <m>x_{\alpha_2}</m> le premier des <m>x_i</m> ne faisant pas partie de <m>\delta_1</m>&#xa0;: traçons un intervalle <m>\delta_2</m> de longueur incommensurable, de milieu <m>x_{\alpha_2}</m> et n'empiétant pas sur <m>\delta_1</m>. Si <m>x_{\alpha_3}</m> est le premier des <m>x_i</m> qui ne fait partie ni de <m>\delta_1</m>, ni de <m>\delta_2</m>, <m>x_{\alpha_3}</m> est le milieu d'un intervalle incommensurable n'empiétant ni sur <m>\delta_1</m>, ni sur <m>\delta_2</m>, et ainsi de suite.
+        </p>
+
+        <p>
+            La fonction <m>f(x)</m>, égale à la somme des longueurs des intervalles <m>\delta</m> et des parties d'intervalles <m>\delta</m>, compris entre <m>0</m> et <m>x</m>, est une fonction continue croissante de <m>x</m>, qui admet <m>+1</m> comme dérivée pour toutes les valeurs rationnelles de <m>x</m>. Et cependant cette fonction n'est pas nécessairement de la forme <m>x + \text{const.}</m>, puisque <m>f(+\infty) - f(0)</m> est la somme des longueurs des <m>\delta</m>, somme qui a telle valeur positive que l'on veut.
+        </p>
+
+        <p>
+            La fonction continue <m>f(x) - 1</m> n'est pas constante et dans tout intervalle il existe des points où sa dérivée est nulle.
+        </p>
+
+        <p>
+            C'est à l'occasion d'une fonction dont la dérivée s'annule dans tout intervalle que Ludwig Scheeffer a entrepris ses recherches sur la détermination d'une fonction par ses dérivées.
+        </p>
+
+        <p>
+            Comme fonctions dont la dérivée s'annule dans tout intervalle
+            <!-- page 78 (PDF 92) -->
+            nous pouvons encore citer la fonction <m>\varphi(x)</m>, page 13<!-- XREF: page 13 (PDF 27), the function φ(x), constant in each interval contiguous to a perfect set, in ch1 -->, la fonction <m>\xi(x)</m>, <xref ref="ch4-p-fonction-xi" text="custom">page 55</xref>.
+        </p>
+
+        <p>
+            La démonstration précédente est assez artificielle, en voici une autre&#xa0;:
+        </p>
+
+        <p>
+            Les deux fonctions <m>f_1</m> et <m>f_2</m> ayant même <m>\Lambda_d</m> en tout point, sauf peut-être aux points de <m>E</m>, la fonction <m>f(x) = f_1 - f_2</m> a, en tout point n'appartenant pas à <m>E</m>, un <m>\Lambda_d</m> positif ou nul et un <m>\lambda_d</m> négatif ou nul. Si <m>\alpha</m> est un tel point, faisons-lui correspondre le plus grand intervalle <m>(\alpha, \alpha + h)</m> tel que l'on ait
+            <md>
+                <mrow>f(\alpha + h) - f(\alpha) \lt \varepsilon h.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Supposons les points de <m>E</m> rangés en suite simplement infinie, <m>x_1</m>, <m>x_2</m>, <m>\dots</m>. A <m>x_n</m> faisons correspondre le plus grand intervalle <m>(x_n, x'_n)</m> tel que l'on ait
+            <md>
+                <mrow>f(x'_n) - f(x_n) \lt \frac{\varepsilon}{2^n}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Chaque point de <m>(a, b)</m> est maintenant l'origine d'un intervalle <m>\delta</m> attaché à ce point; nous pouvons couvrir <m>(a, b)</m>, à partir de <m>a</m>, à l'aide d'une chaîne d'intervalles <m>\delta</m>, <xref ref="ch4-p-chaine-intervalles" text="custom">page 63</xref>. Servons-nous de ces intervalles pour calculer <m>f(b) - f(a)</m>, nous trouvons que cette quantité est au plus égale à
+            <md>
+                <mrow>\varepsilon\Sigma h + \varepsilon\Sigma\frac{1}{2^n} \leqq \varepsilon(b - a + 1);</mrow>
+            </md>
+            or <m>\varepsilon</m> est quelconque, donc <m>f(b) = f(a)</m>; et, puisque ce raisonnement pourrait être employé pour une partie quelconque de <m>(a, b)</m>, la fonction <m>f(x)</m> est constante.
+        </p>
+
+        <p>
+            Ce mode de démonstration conduit à un autre résultat. Supposons que <m>E</m> soit, non plus nécessairement dénombrable, mais seulement de mesure nulle. Cela veut dire que les points de <m>E</m> peuvent être recouverts à l'aide d'une infinité dénombrable d'intervalles <m>d</m> dont la somme des longueurs est aussi petite que l'on veut.
+        </p>
+
+        <p>
+            L'intervalle <m>\delta</m> attaché à un point ne faisant pas partie de <m>E</m> a été défini. A un point <m>P</m> de <m>E</m> nous faisons maintenant correspondre, comme intervalle <m>\delta</m>, l'intervalle <m>\delta_1</m> dont l'origine est <m>P</m> et dont l'extrémité est l'extrémité de l'intervalle <m>d</m> contenant <m>P</m>.
+        </p>
+
+        <p>
+            Nous recouvrons <m>(a, b)</m> à partir de <m>a</m> à l'aide d'une chaîne d'intervalles <m>\delta</m> et <m>\delta_1</m>; cette chaîne donne, comme limite supérieure de
+            <!-- page 79 (PDF 93) -->
+            l'accroissement <m>f(b) - f(a)</m> de <m>f(x)</m> dans <m>(a, b)</m>, le nombre <m>\varepsilon\Sigma h</m> augmenté de la somme des accroissements de <m>f(x)</m> dans les intervalles <m>\delta_1</m>. La somme <m>\lambda</m> des longueurs des <m>\delta_1</m> est plus petite que la somme relative aux <m>d</m>, donc elle est aussi petite que l'on veut. Cela ne permet pas d'en conclure en général que la somme correspondante des accroissements de <m>f(x)</m> est aussi petite que l'on veut; mais si <m>f_1(x)</m> et <m>f_2(x)</m> ont des nombres dérivés inférieurs en valeur absolue à <m>M</m>, cette somme est inférieure à <m>2M\lambda</m>. Ainsi&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 79 (PDF 93) -->
+        <theorem xml:id="ch5-theorem-mesure-nulle">
+            <statement>
+                <p>
+                    Une fonction <m>f(x)</m>, à nombres dérivés bornés, est déterminée, à une constante additive près, quand on connaît son nombre dérivé supérieur à droite, pour toute valeur de <m>x</m> sauf pour celles d'un ensemble de mesure nulle.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Cet énoncé ne nous fournit aucun renseignement relativement à l'indétermination du problème <xref ref="ch5-problem-C-prime" text="title"/> quand le nombre dérivé donné n'est pas borné, puisque <m>f(x)</m> est supposée à nombres dérivés bornés. Cette restriction est d'ailleurs nécessaire&#xa0;: la fonction <m>\xi(x)</m>, <xref ref="ch4-p-fonction-xi" text="custom">page 55</xref>, n'est pas une constante, elle a sa dérivée nulle partout, sauf peut-être aux points de <m>Z</m> qui est de mesure nulle.
+        </p>
+
+        <p>
+            Les théorèmes précédents peuvent être avantageusement transformés; pour ces transformations j'utiliserai une généralisation heureuse de la notion de limite inférieure et supérieure qui est due à M. Baire<!-- Original: footnote 1, p. 79 --><fn>Thèse&#xa0;: <pubtitle>Sur les fonctions de variables réelles</pubtitle> (<pubtitle>Annali di Matematica</pubtitle>, 1900).</fn>.
+        </p>
+
+        <p>
+            Soit une fonction <m>f(x)</m>; la limite supérieure de <m>f(x)</m>, dans un intervalle <m>(a, b)</m>, est un nombre <m>L</m> tel que l'ensemble <m>E(f \gt m)</m> des points <m>x</m> de <m>(a, b)</m>, tels que <m>f(x)</m> soit supérieure à <m>m</m>, existe dès que <m>m</m> est inférieur à <m>L</m>, tandis qu'il ne contient aucun point pour <m>m \gt L</m>; la limite inférieure de <m>f(x)</m> dans l'intervalle <m>(a, b)</m> peut se définir de même.
+        </p>
+
+        <p>
+            Il existe de même un nombre <m>L_1</m> tel que l'ensemble <m>E(f \gt m)</m> est dénombrable pour <m>m \gt L_1</m> et ne l'est pas pour <m>m \lt L_1</m>. Ce nombre <m>L_1</m> est appelé par M. Baire <em>la limite supérieure de <m>f(x)</m> dans <m>(a, b)</m>, quand on néglige les ensembles dénombrables</em>.
+        </p>
+
+        <p>
+            Cet exemple suffira pour faire comprendre ce qu'il faudra entendre par la limite supérieure ou inférieure, dans un inter-
+            <!-- page 80 (PDF 94) -->
+            valle ou en un point, d'une fonction quand on néglige les ensembles dénombrables, ou les ensembles non denses, ou les ensembles de mesure nulle. Si, en négligeant certains ensembles, on obtient des limites inférieure et supérieure égales, on pourra dire, qu'à ces ensembles près, la fonction est continue.
+        </p>
+
+        <p>
+            Ces définitions posées, voici les deux propositions que j'avais en vue&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 80 (PDF 94); it follows the colon on the same line in the original. -->
+        <theorem xml:id="ch5-theorem-denombrables">
+            <statement>
+                <p>
+                    Les limites inférieure et supérieure d'un nombre dérivé sont les mêmes, que l'on néglige ou non les ensembles dénombrables.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered italic statement, p. 80 (PDF 94) -->
+        <theorem xml:id="ch5-theorem-mesure-nulle-borne">
+            <statement>
+                <p>
+                    Les limites inférieure et supérieure d'un nombre dérivé borné sont les mêmes, que l'on néglige ou non les ensembles de mesure nulle.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Je démontre par exemple la première de ces deux propositions. Si les limites supérieures <m>L</m> et <m>L_1</m> d'un nombre dérivé <m>\Lambda_d\varphi(x)</m>, obtenues en tenant compte puis sans tenir compte des ensembles dénombrables, sont inégales, et si <m>K</m> est un nombre fini compris entre <m>L</m> et <m>L_1</m>, le nombre dérivé <m>\Lambda_d[\varphi(x) - K]</m> est négatif sauf pour les points d'un ensemble dénombrable pour lesquels il est positif. Or il suffit de reprendre, en le modifiant légèrement, l'un ou l'autre des deux raisonnements qui nous ont conduits au théorème de Scheeffer, pour voir que cela est impossible.
+        </p>
+    </section>
+
+    <!-- Original: IV. — Recherche de la fonction dont un nombre dérivé est connu. (Section IV, p. 80) -->
+    <section xml:id="ch5-section-recherche-fonction">
+        <title>Recherche de la fonction dont un nombre dérivé est connu</title>
+
+        <p>
+            Nous allons essayer de résoudre les problèmes <xref ref="ch5-problem-B-prime" text="title"/> et <xref ref="ch5-problem-C-prime" text="title"/> dans le cas où la fonction <m>f(x)</m>, donnée comme <m>\Lambda_d</m>, est bornée.
+        </p>
+
+        <p>
+            Divisons l'intervalle positif <m>(a, b)</m> en intervalles partiels. Dans <m>(\alpha, \beta)</m> les limites inférieure et supérieure de <m>f(x)</m> sont <m>l</m> et <m>L</m>, donc on a, si <m>F</m> est la fonction cherchée telle que
+            <md>
+                <mrow>\Lambda_d F(x) = f(x),</mrow>
+                <mrow>(\beta - \alpha) l \leqq F(\beta) - F(\alpha) \leqq (\beta - \alpha) L.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si nous faisons la somme des inégalités analogues, relatives aux intervalles partiels, nous avons, en faisant tendre ces intervalles
+            <!-- page 81 (PDF 95) -->
+            vers zéro,
+            <md>
+                <mrow>\underline{\int_a^b} \Lambda_d f(x)\,dx \leqq F(b) - F(a) \leqq \overline{\int_a^b} \Lambda_d f(x)\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            De cette inégalité il résulte en particulier que&#xa0;: <em>si l'un des nombres dérivés d'une fonction <m>f(x)</m> est intégrable, auquel cas les trois autres le sont aussi et ont même intégrale, son intégrale indéfinie est de la forme <m>f(x) + \text{const.}</m>;</em> et cet énoncé, plus particulier encore&#xa0;: <em>lorsqu'une dérivée est intégrable, il y a identité entre ses fonctions primitives et ses intégrales indéfinies.</em>
+        </p>
+
+        <p>
+            <!-- As printed: "page 96" (zoomed, PDF 95). The generalization of the integral to functions infinite near a reducible set is on p. 66 (PDF 80), where the link leads; p. 96 is in Chapter VI. -->
+            Ces énoncés s'appliqueraient évidemment au cas où la fonction donnée deviendrait infinie au voisinage des points d'un ensemble réductible, à condition d'employer la généralisation de l'intégrale qui a été indiquée <xref ref="ch5-p-generalisation" text="custom">page 96</xref>.
+        </p>
+
+        <p>
+            Si nous tenons compte des théorèmes énoncés à la fin du <xref ref="ch5-section-fonctions-determinees" text="custom">Paragraphe précédent</xref>, nous voyons que si l'on connaît partout le nombre dérivé, sauf pour les valeurs d'un ensemble dénombrable, <mdash/> ou si on le connaît partout, sauf pour les valeurs d'un ensemble de mesure nulle, et si l'on sait de plus qu'il est borné, <mdash/> on peut encore appliquer les théorèmes précédents, à condition d'étendre les intégrales qui y figurent à l'ensemble dans lequel on connaît le nombre dérivé.
+        </p>
+
+        <p>
+            A cette remarque s'en rattache une autre plus importante. Le cas dans lequel nous savons résoudre le problème <xref ref="ch5-problem-C-prime" text="title"/> est celui où le nombre dérivé donné est intégrable. Ce nombre dérivé a alors des points de continuité; en ces points il y a une dérivée égale au nombre dérivé donné, et l'on connaît partout la dérivée de la fonction inconnue, sauf aux points de discontinuité, c'est-à-dire sauf aux points d'un ensemble de mesure nulle. Il suffirait de se servir des valeurs connues de la dérivée pour avoir la fonction. Le cas résolu du problème <xref ref="ch5-problem-C-prime" text="title"/> se ramène donc en réalité au problème <xref ref="ch5-problem-C" text="title"/>.
+        </p>
+
+        <p>
+            Les raisonnements qui précèdent nous permettent de répondre aux questions <xref ref="ch5-problem-B" text="title"/> et <xref ref="ch5-problem-B-prime" text="title"/> dans un cas important, celui où la fonction donnée est intégrable. Pour reconnaître, par exemple, si une fonction intégrable donnée <m>f(x)</m> est une dérivée exacte, on formera son intégrale indéfinie <m>F(x)</m>, puis on recherchera si
+            <!-- page 82 (PDF 96) -->
+            l'on a
+            <md>
+                <mrow>f(x) = \lim_{h=0}\frac{F(x + h) - F(x)}{h}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- As printed: "problable" (zoomed, PDF 96). -->
+            On a donc un procédé régulier de calcul permettant de reconnaître si <m>f</m> est ou non une dérivée exacte. Il est vrai qu'il faut rechercher si une certaine expression a ou non la limite connue <m>f(x)</m>; mais une dérivée étant par définition une limite, il est peu problable qu'on puisse remplacer le procédé de calcul indiqué par un autre dans lequel on n'emploierait pas les limites.
+        </p>
+
+        <p>
+            Nous avons trouvé une condition nécessaire et suffisante pour qu'une fonction intégrable soit une dérivée; elle ne se présente pas sous la forme que l'on donne habituellement à de telles conditions. Le plus souvent on énonce, comme condition nécessaire et suffisante pour l'existence d'un fait <m>A</m>, l'existence d'une propriété <m>B</m> qui accompagne toujours le fait <m>A</m> et est toujours accompagnée par lui; mais, pour que l'on ait autre chose qu'une tautologie, il faut que l'on connaisse un procédé régulier de calcul permettant de savoir si l'on a ou non la propriété <m>B</m>. C'est ce procédé qui a été directement donné pour le cas qui nous occupe.
+        </p>
+
+        <p>
+            Si l'on tient à énoncer la condition nécessaire et suffisante trouvée sous la forme habituelle, on pourra, comme le fait M. Darboux, appeler valeur moyenne dans <m>(a, b)</m> d'une fonction intégrable <m>f(x)</m> la quantité <m>\frac{1}{b - a}\int_a^b f(x)\,dx</m>; puis on appellera valeur moyenne au point <m>x_0</m> la limite, si elle existe, de la valeur moyenne dans <m>(x_0 - h, x_0 + k)</m>, quand les nombres positifs <m>h</m> et <m>k</m> tendent vers zéro; et l'on a l'énoncé suivant&#xa0;:
+        </p>
+
+        <!-- The statement is set in roman as a paragraph of its own (PDF 96), not in italics: kept as a paragraph. -->
+        <p>
+            Pour qu'une fonction intégrable soit une fonction dérivée, il faut et il suffit qu'elle ait en tout point une valeur moyenne déterminée et qu'elle soit partout égale à sa valeur moyenne.
+        </p>
+    </section>
+
+    <!-- Original: V. — L'intégration riemannienne considérée comme l'opération inverse de la dérivation. (Section V, p. 82) -->
+    <section xml:id="ch5-section-integration-riemannienne">
+        <title>L'intégration riemannienne considérée comme l'opération inverse de la dérivation</title>
+
+        <p>
+            Nous avons vu que l'on a généralisé de différentes manières le problème des fonctions primitives; recherchons maintenant si l'une
+            <!-- page 83 (PDF 97) -->
+            de ces généralisations permet de considérer l'intégration au sens de Riemann comme le problème inverse de la dérivation.
+        </p>
+
+        <p>
+            Si nous nous rappelons qu'une intégrale indéfinie admet comme dérivée la fonction intégrée en tous les points où celle-ci est continue, nous sommes conduits à nous poser, avec M. Volterra, le problème suivant&#xa0;: Rechercher une fonction continue qui admette une fonction bornée donnée <m>f(x)</m> pour dérivée en tous les points où <m>f(x)</m> est continue<!-- Original: footnote 1, p. 83 --><fn>En réalité M. Volterra recherche les fonctions qui admettent <m>f(x)</m> pour dérivée en tous les points qui ne sont ni des points de discontinuité de <m>f(x)</m>, ni des points limites de discontinuités. De plus M. Volterra suppose implicitement que les fonctions dont il s'occupe ont des nombres dérivés bornés. Pour ces deux raisons les résultats qu'il obtient ne sont pas ceux du texte; d'ailleurs toute fonction est évidemment solution du problème de M. Volterra, si les points de discontinuité de <m>f(x)</m> forment un ensemble partout dense, tandis qu'il n'y a que des fonctions très particulières qui satisfont à l'énoncé du texte.</fn>.
+        </p>
+
+        <p>
+            Ce problème est toujours possible, car les deux intégrales par défaut et par excès de <m>f(x)</m> répondent à la question. Mais il est en général indéterminé, c'est-à-dire que toutes ses solutions ne sont pas comprises dans une formule de la forme <m>F(x) + \text{const.}</m> Lorsque <m>f(x)</m> n'est pas intégrable, le problème est toujours indéterminé. Si <m>f(x)</m> est intégrable, il se peut que le problème soit déterminé; c'est le cas quand l'ensemble des points de discontinuité est réductible, mais il se peut aussi qu'il soit indéterminé. Il en est ainsi lorsque l'ensemble des points de discontinuité contient un ensemble parfait <m>E</m>; nous avons appris, page 13<!-- XREF: page 13 (PDF 27), the construction of a continuous function, not everywhere constant, constant in each interval contiguous to a perfect set, in ch1 -->, à former une fonction continue non partout constante, mais constante dans tout intervalle contigu à <m>E</m>; cette fonction, ajoutée à une fonction solution du problème proposé, donne une nouvelle solution de ce problème.
+        </p>
+
+        <p>
+            Ainsi notre problème comprend comme cas particulier le problème de l'intégration indéfinie riemannienne, mais il est plus vaste que ce dernier problème.
+        </p>
+
+        <p>
+            Proposons-nous maintenant de <em>trouver une fonction à nombres dérivés bornés qui admette une fonction bornée donnée <m>f(x)</m> comme dérivée en tous les points où <m>f(x)</m> est continue</em>.
+        </p>
+
+        <p>
+            Ce nouveau problème est toujours possible et admet encore pour solutions les deux intégrales de <m>f(x)</m>; mais, si <m>f(x)</m> est intégrable,
+            <!-- page 84 (PDF 98) -->
+            il est déterminé, car la dérivée de la fonction à nombres dérivés bornés cherchée est connue partout, sauf aux points d'un ensemble de mesure nulle. Ce problème n'est donc déterminé que pour les fonctions intégrables; lorsqu'il est déterminé, sa solution est l'intégrale indéfinie de <m>f(x)</m>.
+        </p>
+
+        <p>
+            Nous pouvons ainsi, en un certain sens, considérer l'intégration riemannienne comme l'opération inverse de la dérivation.
+        </p>
+    </section>
 </chapter>
