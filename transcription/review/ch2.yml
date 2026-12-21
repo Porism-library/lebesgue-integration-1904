@@ -1,0 +1,21 @@
+entry: ch2
+decisions:
+  - pdf_page: 33
+    where: "every \\geqq in the entry (checked at the footnote of p. 19, 'x ≧ x₀')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    note: "new rule: zoomed, the page shows greater-than over a double bar (≧), the mirror of the ≦ the conventions already name; \\geqq is right. Added a '> / ≧' rule to conventions.md (Write: \\gt, \\geqq; see PDF 33). The transcription is unchanged."
+  - pdf_page: 38
+    where: "§ II, 'il faut d'abord que S̄ − S̲ tende vers zéro' (p. 24)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed at 300 dpi: the second S has a short underbar, set low between the lines. \\underline{S} matches the page."
+  - pdf_page: 41
+    where: "footnote 1 of p. 27, 'Enfermer est pris ici au sens large.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "'Enfermer' is printed upright like the rest of the footnote. Removed the <em>."
+summary: "One fix: an italic in the PDF 41 footnote that the page doesn't have. The S̲ on PDF 38 is printed as transcribed. The ≧ sign is confirmed and added to conventions.md as a new rule."
