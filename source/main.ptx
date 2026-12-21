@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Henri Lebesgue, Leçons sur l'intégration et la recherche des fonctions primitives, Paris, Gauthier-Villars, 1904. -->
+<!-- Catalog record: books/lebesgue-integration-1904.yml.  Scan: internet-archive leonssurlint00lebeuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-lebesgue-integration-1904">
+        <title>Leçons sur l'intégration et la recherche des fonctions primitives</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Henri Lebesgue</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Préface, printed pages [v]-vii -->
+            <xi:include href="entries/preface.ptx"/>
+            <!-- index: Index, made by PreTeXt -->
+            <!-- Original: Table des matières, printed pages 137-138 -->
+            <xi:include href="entries/contents.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. L'intégrale avant Riemann, printed pages 1-7 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. La définition de l'intégrale donnée par Riemann, printed pages 15-35 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Définition géométrique de l'intégrale, printed pages 36-48 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Les fonctions à variation bornée, printed pages 49-63 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. La recherche des fonctions primitives, printed pages 64-84 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. L'intégrale définie à l'aide des fonctions primitives, printed pages 85-97 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Les fonctions sommables, printed pages 98-129 -->
+        <xi:include href="entries/ch7.ptx"/>
+
+        <backmatter>
+            <!-- Original: Note. Sur les ensembles de nombres, printed pages 130-136 -->
+            <xi:include href="entries/note.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
