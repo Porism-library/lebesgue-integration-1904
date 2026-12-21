@@ -1,7 +1,270 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: NOTE. / SUR LES ENSEMBLES DE NOMBRES., printed pages 130-136 (PDF 144-150); the whole Note is set in smaller type in the original. -->
 <appendix xml:id="note" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Note. Sur les ensembles de nombres</title>
-    <p>
-        Not yet transcribed (printed pages 130-136).
-    </p>
+
+    <!-- page 130 (PDF 144) -->
+    <!-- Original: I. — Les ensembles dérivés. (Section I, p. 130) -->
+    <section xml:id="note-section-ensembles-derives">
+        <title>Les ensembles dérivés</title>
+
+        <p>
+            Nous avons dû résoudre à la fin du <xref ref="ch1" text="custom">Chapitre I</xref> la question suivante&#xa0;:
+        </p>
+
+        <p>
+            Une fonction continue est connue à une constante additive près, variant d'un intervalle à l'autre, dans tout intervalle ne contenant aucun des points d'un ensemble <m>E</m>; quelle doit être la nature de l'ensemble <m>E</m> pour que la fonction soit complètement déterminée<!-- Original: footnote 1, p. 130 --><fn>On peut toujours supposer que l'ensemble <m>E</m> qui figure dans cet énoncé est fermé; il suffirait donc d'étudier seulement les ensembles fermés, mais il ne résulterait de cette limitation aucune simplification notable.</fn>?
+        </p>
+
+        <p>
+            Ce problème a été résolu par M. G. Cantor, qui l'utilisa dans la théorie des séries trigonométriques. Nous allons étudier les propriétés des ensembles qui ont été employées au <xref ref="ch1" text="custom">Chapitre I</xref> pour la résolution de cette question.
+        </p>
+
+        <p>
+            Considérons un ensemble borné <m>E</m> de points<!-- Original: footnote 2, p. 130 --><fn>Il s'agit de points en ligne droite, donc de nombres; il n'y aurait que peu de changements s'il s'agissait d'ensembles de points dans un espace à plusieurs dimensions; d'ailleurs l'emploi des courbes telles que la courbe de Peano permet de se borner à l'étude du cas de la droite.</fn>. L'ensemble de ses points limites est son <em>premier dérivé,</em> il se note <m>E'</m> ou <m>E^1</m>. Le dérivé de <m>E^1</m> est le <em>second dérivé,</em> il se note <m>E^2</m>; et ainsi de suite.
+        </p>
+
+        <!-- Original: I. (run-in italic statement, p. 130); the parenthesis "(c'est-à-dire comprenant une infinité de points)" is set in roman inside the italic statement, and its closing bracket is faint on the page. The sentence runs on in roman after the statement: "c'est le principe de Balzano-Weierstrass." -->
+        <proposition xml:id="note-proposition-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Pour tout ensemble infini (c'est-à-dire comprenant une infinité de points) <m>E^1</m> existe,
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            <!-- As printed: "Balzano" (for Bolzano). -->
+            c'est le principe de Balzano-Weierstrass. Pour le démontrer, rangeons en une classe <m>A</m> tous les nombres inférieurs à une infinité de nombres de <m>E</m> et dans la classe <m>B</m> les autres nombres. La division <m>A</m>, <m>B</m> définit un nombre qui est évidemment un point limite de <m>E</m> et même le plus petit de ces points limites.
+        </p>
+
+        <p>
+            <m>E^1</m> est évidemment fermé, c'est-à-dire contient ses points limites, donc il contient son dérivé <m>E^2</m>; <m>E^2</m> est fermé, il contient <m>E^3</m>; et ainsi de suite.
+        </p>
+
+        <p>
+            Ces ensembles <m>E^1</m>, <m>E^2</m>, <m>E^3</m>, <m>\dots</m> peuvent exister. Un premier cas où leur existence est évidente est celui où <m>E^1</m> est parfait, car alors <m>E^1</m>, <m>E^2</m>, <m>E^3</m>, <m>\dots</m>
+            <!-- page 131 (PDF 145) -->
+            sont tous identiques. Dans ce cas la définition de <m>E^2</m>, <m>E^3</m>, <m>\dots</m> ne présente pas d'intérêt. Mais ces ensembles peuvent être tous distincts. Voici le procédé de construction que nous emploierons pour le voir&#xa0;:
+        </p>
+
+        <p>
+            Soient des ensembles <m>e_1</m>, <m>e_2</m>, <m>\dots</m>. Divisons <m>(0, 1)</m> en intervalles partiels <m>\left(1, \frac{1}{2}\right)</m>, <m>\left(\frac{1}{2}, \frac{1}{2^2}\right)</m>, <m>\left(\frac{1}{2^2}, \frac{1}{2^3}\right)</m>, <m>\dots</m>. Effectuons sur <m>e_i</m> la transformation homothétique qui remplace le plus petit intervalle contenant <m>e_i</m> par <m>\left(\frac{1}{2^{i-1}}, \frac{1}{2^i}\right)</m>; <m>e_i</m> devient <m>\mathcal{E}_i</m>. La somme de ces ensembles <m>\mathcal{E}_i</m> sera notée <m>A(e_1, e_2, \dots)</m>.
+        </p>
+
+        <p>
+            Si <m>e_1</m>, <m>e_2</m>, <m>\dots</m> contiennent chacun un nombre fini de points,
+            <!-- The subscript of the first e in this display is broken on the page; read as 1. -->
+            <md>
+                <mrow>A_1 = A(e_1, e_2, \dots)</mrow>
+            </md>
+            est un ensemble pour lequel <m>E^1</m> se réduit au point <m>0</m>. Si <m>e_1</m>, <m>e_2</m>, <m>\dots</m> sont identiques à <m>A_1</m> on obtient <m>A_2 = A(A_1, A_1, \dots)</m> pour lequel <m>E^2</m> se réduit au point <m>0</m>. Et ainsi de suite.
+        </p>
+
+        <p>
+            Si <m>e_1 = A_1</m>, <m>e_2 = A_2</m>, <m>\dots</m>, pour <m>A(A_1, A_2, \dots)</m>, les dérivés <m>E^1</m>, <m>E^2</m>, <m>\dots</m> contiennent tous des points.
+        </p>
+
+        <!-- Original: II. (run-in italic statement, p. 131) -->
+        <proposition xml:id="note-proposition-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Lorsque les dérivés <m>E^1</m>, <m>E^2</m>, <m>\dots</m> contiennent tous des points, il existe des points communs à tous ces dérivés.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            Soit, en effet, <m>M_i</m> un point de <m>E^i</m> n'appartenant pas à <m>E^{i+1}</m>; <m>M_i</m> est aussi point de <m>E^{i-1}</m>, <m>E^{i-2}</m>, <m>\dots</m>, <m>E^1</m>. L'ensemble <m>M_1</m>, <m>M_2</m>, <m>\dots</m> a au moins un point limite qui, étant limite des points <m>M_i</m>, <m>M_{i+1}</m>, <m>\dots</m> de <m>E^i</m>, est point de <m>E^{i+1}</m>. Ce point appartient donc à tous les <m>E^i</m>.
+        </p>
+
+        <p>
+            L'ensemble des points dont l'existence est ainsi démontrée est appelé le <em><m>\omega^{\text{ième}}</m> dérivé</em> <m>E^\omega</m>.
+        </p>
+
+        <p>
+            Pour <m>A_\omega = A(A_1, A_2, \dots)</m>, <m>E^\omega</m> contient le seul point <m>0</m>. Le dérivé de <m>E^\omega</m> se note <m>E^{\omega+1}</m>, il se réduit au point <m>0</m> pour <m>A(A_\omega, A_\omega, \dots) = A_{\omega+1}</m>. Les dérivés successifs de <m>E^\omega</m> se notent <m>E^{\omega+1}</m>, <m>E^{\omega+2}</m>, <m>\dots</m>. Il ne faut attacher aucune importance à la forme particulière des indices employés; en fait, on est vite obligé de renoncer à leur donner une forme déterminée à l'avance par une loi précise, on met comme indices des symboles quelconques qui ont pour but de distinguer les différents dérivés d'un même ensemble. Nous appellerons ces symboles <em>les nombres transfinis de la première classe</em> ou, pour abréger, <em>les nombres transfinis</em><!-- Original: footnote 1, p. 131 --><fn>M. Cantor considère d'autres nombres transfinis que ceux dont il est question ici, mais ces nombres ne sont pas utiles dans l'étude des ensembles dérivés.</fn>; mais, avant d'étudier ces symboles, il faut démontrer que ce sont les mêmes qui peuvent servir quel que soit l'ensemble dont on prend les dérivés et pour cela préciser la définition de ces dérivés.
+        </p>
+
+        <p>
+            Nous dirons de deux dérivés d'un même ensemble que l'un d'eux vient <em>après</em> l'autre s'il est contenu dans cet autre. Avec cette convention les mots <em>avant</em> et <em>après</em> peuvent être employés comme dans le langage ordinaire.
+            <!-- page 132 (PDF 146) -->
+            <!-- The first line of p. 132 is not indented: the paragraph runs on from p. 131. -->
+            Lorsqu'un dérivé contient une infinité de points et n'est pas parfait, il y a lieu de considérer son dérivé qui est, par définition, le premier dérivé qui vienne après lui. Une seconde définition est nécessaire; soient <m>E^\alpha</m>, <m>E^\beta</m>, <m>\dots</m> des dérivés en nombre fini ou dénombrable, s'ils contiennent tous des points et s'ils sont différents deux à deux il existe des points qui leur sont communs à tous; pour le voir, il suffit de faire un raisonnement analogue à celui employé pour la proposition <xref ref="note-proposition-II" text="custom">II</xref>. L'ensemble de tous ces points peut être identique à l'un <m>E^\gamma</m> des ensembles donnés, alors <m>E^\gamma</m> vient après tous les autres ensembles donnés, ou bien il n'est identique à aucun des ensembles donnés et il constitue par définition le premier dérivé venant après <m>E^\alpha</m>, <m>E^\beta</m>, <m>\dots</m>. Pour que cette définition soit acceptable, il faut que, sans que le dérivé obtenu change, on puisse remplacer les dérivés donnés par les dérivés <m>E^{\alpha'}</m>, <m>E^{\beta'}</m>, <m>\dots</m> tels que l'un quelconque des <m>E^\alpha</m> fasse partie des <m>E^{\alpha'}</m> ou soit avant l'un d'eux et inversement. On vérifie facilement qu'il en est bien ainsi.
+        </p>
+
+        <p>
+            La seconde de ces définitions ne s'applique que dans le cas où une infinité dénombrable d'ensembles dérivés a été définie, et seulement une infinité dénombrable. La première suppose que dans l'ensemble des dérivés définis il y a un dernier dérivé, de sorte que les dérivés obtenus par l'application de ces deux définitions ont avant eux au plus une infinité dénombrable d'ensembles dérivés.
+        </p>
+
+        <p>
+            Nous pouvons énoncer la proposition&#xa0;:
+        </p>
+
+        <!-- Original: III. (italic statement in a paragraph of its own, p. 132) -->
+        <proposition xml:id="note-proposition-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    Lorsque des dérivés en nombre fini ou dénombrable d'un ensemble <m>E</m> contiennent tous des points, il existe des points communs à tous ces dérivés. Ces points constituent le premier dérivé qui ne vient avant aucun des dérivés donnés.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            <!-- As printed: "En opérant ainsi. on fait", a period before a lowercase word (600 dpi, PDF 146). -->
+            Considérons les dérivés successifs de deux ensembles <m>A</m> et <m>B</m>. Nous n'écrivons que les dérivés différents qui contiennent effectivement des points. Faisons correspondre <m>A^1</m> à <m>B^1</m>, <m>A^2</m> à <m>B^2</m>, <m>\dots</m>, <m>A^\omega</m> à <m>B^\omega</m>, etc. En opérant ainsi. on fait correspondre tous les premiers dérivés de <m>A</m> à tous les premiers dérivés de <m>B</m>, l'ordre étant conservé. Je dis que cette correspondance peut être poursuivie assez loin pour épuiser, soit les dérivés de <m>A</m>, soit ceux de <m>B</m>. En effet, la correspondance peut être établie entre les premiers dérivés entre <m>A^1</m>, <m>A^2</m>, <m>\dots</m> et <!-- As printed: B with subscripts 1, 2 here, where A has superscripts; and "entre" twice in this sentence. --><m>B_1</m>, <m>B_2</m>, <m>\dots</m>. Je suppose écrits tous les dérivés de <m>A</m> pour lesquels cette correspondance peut être établie; alors, ou bien il y a un de ces dérivés après tous les autres, ou bien cela n'est pas et dans les deux cas on sait définir le dérivé de <m>A</m> qui suit tous ceux écrits. Si l'on fait correspondre ce dérivé de <m>A</m> à celui de <m>B</m> qui suit tous ceux écrits, la correspondance est réalisée pour d'autres ensembles dérivés que ceux écrits; il était donc absurde de supposer qu'elle n'était réalisable que pour ceux-là.
+        </p>
+
+        <p>
+            La correspondance peut donc être réalisée jusqu'à complet épuisement des dérivés de <m>A</m> ou de <m>B</m>. Supposons que ce soit les dérivés de <m>A</m> qui soient épuisés. Je dis que cette correspondance n'est possible que d'une manière; en d'autres termes, il n'est pas possible de réaliser les conditions énoncées
+            <!-- page 133 (PDF 147) -->
+            de manière qu'un même dérivé <m>A^{\alpha_0}</m> de <m>A</m> corresponde d'abord à un dérivé de <m>B</m>, puis à un autre dérivé de <m>B</m>. Supposons cela possible et considérons seulement les dérivés <m>A^\alpha</m>, où <m>\alpha</m> est au plus égal à <m>\alpha_0</m>; nous aurons deux <em>applications</em> successives de l'ensemble de ces <m>A^\alpha</m> sur deux parties différentes <m>P</m> et <m>P_1</m> de l'ensemble des <m>B^\beta</m>. <m>P</m> est contenue dans <m>P_1</m> ou <m>P_1</m> dans <m>P</m>. Supposons que <m>P_1</m> soit contenue dans <m>P</m>. Alors dans l'application des <m>A^\alpha</m> sur <m>P</m> on fait correspondre aux <m>B^\beta</m> de <m>P_1</m> les dérivés d'une partie <m>Q</m> de l'ensemble des <m>A^\alpha</m>.
+        </p>
+
+        <p>
+            A un <m>A^\alpha</m> quelconque correspond dans l'application sur <m>P_1</m> un <m>B^\beta</m>, à ce <m>B^\beta</m> correspond dans l'application <m>P</m> un <m>A^\alpha</m>, on pourrait donc réaliser l'application de l'ensemble des <m>A^\alpha</m> sur l'une <m>Q</m> de ses parties<!-- Original: footnote 1, p. 133 --><fn>Il faut remarquer que c'est une partie commençant à <m>A^1</m> et contenant des dérivés consécutifs, c'est-à-dire ce que M. Cantor appelle un <em>segment</em>. S'il s'agissait d'une partie quelconque, il n'y aurait pas impossibilité.</fn>. Or cela est impossible car <m>A^1</m> doit nécessairement correspondre à <m>A^1</m>, <m>A^2</m> à <m>A^2</m>, et ainsi de suite, et l'on démontrerait qu'il n'en peut être ainsi pour une certaine famille de dérivés <m>A^1</m>, <m>A^2</m>, <m>\dots</m>, sans en être aussi de même pour le premier dérivé qui suit ceux écrits.
+        </p>
+
+        <p>
+            Enfin par des raisonnements de même nature on démontrera que si dans la correspondance il est possible d'épuiser les dérivés de <m>A</m>, sans épuiser ceux de <m>B</m>, il est impossible de réaliser la correspondance satisfaisant aux conditions énoncées et telle, de plus, que les dérivés de <m>B</m> soient épuisés avant ceux de <m>A</m>.
+        </p>
+    </section>
+
+    <!-- Original: II. — Les nombres transfinis. (Section II, p. 133) -->
+    <section xml:id="note-section-nombres-transfinis">
+        <title>Les nombres transfinis</title>
+
+        <p>
+            Si, comme il a été dit, on met aux lettres <m>E</m> et <m>F</m> différents indices distinguant les dérivés des ensembles <m>E</m> et <m>F</m>, on pourra convenir d'employer les mêmes indices pour les dérivés de <m>E</m> et de <m>F</m> qui se correspondent dans l'application dont il vient d'être parlé. Les symboles ainsi choisis une fois pour toutes comme indices sont les nombres entiers finis <m>1</m>, <m>2</m>, <m>3</m>, <m>\dots</m> et d'autres signes qu'on appelle les <em>nombres transfinis</em><!-- Original: footnote 2, p. 133; three paragraphs in the original, one here, since a footnote holds no paragraphs. --><fn>Une notation régulière de ces symboles n'a jamais été donnée; il est d'ailleurs évidemment impossible de noter tous ces symboles par des combinaisons en nombre fini quelconque d'un nombre fini de symboles, car, comme nous allons le voir, leur ensemble a une puissance supérieure au dénombrable. Il paraît donc impossible de donner une loi permettant d'écrire effectivement à l'aide d'une notation régulière l'un quelconque d'entre eux. Relativement à la numération des nombres transfinis, on lira avec intérêt ce qui concerne la forme normale des nombres transfinis dans les Mémoires de M. G. Cantor, traduits par M. F. Marotte sous le titre de <pubtitle>Fondements d'une théorie des ensembles transfinis</pubtitle> (Paris, Hermann). Dans le même Ouvrage se trouvent développées les propriétés des ensembles bien ordonnés que j'ai utilisées dans l'étude des ensembles dérivés.</fn>.
+        </p>
+
+        <!-- page 134 (PDF 148) -->
+        <p>
+            Un nombre transfini est dit <em>plus petit</em> qu'un autre lorsqu'il correspond à un dérivé venant avant celui correspondant à l'autre nombre transfini. Nous nous bornons d'ailleurs aux symboles utiles, nous ne continuerons la construction de ces symboles que tant que nous trouverons des dérivés contenant des points et différents de ceux qui les précèdent; chaque nombre transfini n'a donc avant lui qu'un nombre fini ou une infinité dénombrable de nombres transfinis.
+        </p>
+
+        <!-- Original: IV. (run-in italic statement followed by " — ", p. 134) -->
+        <proposition xml:id="note-proposition-IV">
+            <title>IV</title>
+            <statement>
+                <p>
+                    L'ensemble des nombres transfinis n'est pas dénombrable.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            Nous avons attaché des ensembles <m>A_1</m>, <m>A_2</m>, <m>\dots</m> aux nombres finis et des ensembles <m>A_\omega</m>, <m>A_{\omega+1}</m>, aux deux premiers nombres transfinis. Nous compléterons cette correspondance en convenant que si nous avons attaché <m>A_\alpha</m> au nombre <m>\alpha</m>, <m>A_{\alpha+1}</m> sera <m>A(A_\alpha, A_\alpha, \dots)</m>. Les nombres <m>\alpha + 1</m> auxquels s'applique cette définition sont ceux qui ont avant eux un <em>dernier</em> nombre transfini, ce sont ceux qui correspondent aux dérivés donnés par la première définition; M. Cantor les appelle les <em>nombres de la première espèce</em>. Ceux <em>de la deuxième espèce</em> sont ceux qui correspondent à la deuxième définition des dérivés; un tel nombre <m>\alpha</m> est défini par l'ensemble de tous les nombres qui lui sont inférieurs. Rangeons ces nombres, qui forment un ensemble dénombrable, en suite simplement infinie <m>a</m>, <m>b</m>, <m>c</m>, <m>\dots</m>; nous poserons <m>A_\alpha = A(a, b, c, \dots)</m><!-- Original: footnote 1, p. 134 --><fn>Il y a là une difficulté qui provient du fait qu'on ne donne pas la loi de formation de la suite <m>a</m>, <m>b</m>, <m>c</m>, <m>\dots</m>. Si l'on savait donner cette loi les ensembles <m>A^\alpha</m> pourraient servir à noter les nombres transfinis.</fn>.
+        </p>
+
+        <p>
+            <!-- A stray vertical mark stands before "ils" on the page (PDF 148): not transcribed. -->
+            Ces deux procédés de construction sont applicables tant que l'on n'a encore qu'une infinité dénombrable de nombres; ils donnent toujours un ensemble <m>A_\alpha</m> dont le <m>\alpha^{\text{ième}}</m> dérivé ne contient que le point <m>0</m>; il est donc absurde de supposer qu'on épuise la suite des nombres transfinis à l'aide d'une infinité dénombrable d'opérations.
+        </p>
+    </section>
+
+    <!-- Original: III. — Les ensembles réductibles et les ensembles parfaits. (Section III, p. 134) -->
+    <section xml:id="note-section-ensembles-reductibles-parfaits">
+        <title>Les ensembles réductibles et les ensembles parfaits</title>
+
+        <p>
+            Il existe deux grandes classes d'ensembles&#xa0;: les ensembles dénombrables et les ensembles non dénombrables. A la première classe appartiennent les ensembles dont l'un des dérivés ne contient aucun point<!-- Original: footnote 2, p. 134; "correspondre a" (no accent) as printed. --><fn>D'après <xref ref="note-proposition-III" text="custom">III</xref>, le premier dérivé pour lequel il en est ainsi ne peut correspondre a un nombre de la seconde espèce.</fn>; cela résulte immédiatement de la proposition suivante&#xa0;:
+        </p>
+
+        <!-- Original: V. (run-in italic statement followed by " — ", p. 134) -->
+        <proposition xml:id="note-proposition-V">
+            <title>V</title>
+            <statement>
+                <p>
+                    Les points de <m>E^1</m> qui ne font pas partie de <m>E^\alpha</m> <m>(\alpha \gt 1)</m> forment un ensemble dénombrable.
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- The intervals δ are printed with this typeface's curled δ (as in ch4). -->
+        <p>
+            En effet les points de <m>E^1</m> qui n'appartiennent pas à <m>E^2</m> sont isolés dans <m>E^1</m>, donc chacun d'eux peut être enfermé dans un intervalle ne contenant qu'un point de <m>E^1</m>. Sur l'un de ces intervalles <m>\delta</m>, deux autres, au plus, <m>\delta_1</m> et <m>\delta_2</m>, empiètent et ils n'empiètent pas l'un sur
+            <!-- page 135 (PDF 149) -->
+            l'autre. La somme des longueurs des <m>\delta</m> est donc au plus deux fois la longueur d'un intervalle contenant <m>E^1</m>; les intervalles <m>\delta</m> forment un ensemble dénombrable.
+        </p>
+
+        <p>
+            Ainsi les points de <m>E^1</m> qui n'appartiennent pas à <m>E^2</m> forment un ensemble <m>B_1</m> dénombrable, ceux de <m>E^\beta</m> qui n'appartiennent pas à <m>E^{\beta+1}</m> forment un ensemble dénombrable <m>B_\beta</m>. Or l'ensemble considéré dans la propriété <xref ref="note-proposition-V" text="custom">V</xref> est l'ensemble des points de la somme des <m>B_\beta</m> pour <m>\beta \lt \alpha</m>, donc il est dénombrable.
+        </p>
+
+        <p>
+            <!-- As printed: E with subscript 1 (E₁) throughout this paragraph, not E¹. -->
+            Les ensembles dont l'un des dérivés ne contient aucun point sont dits <em>réductibles;</em> ils sont dénombrables, car, d'après <xref ref="note-proposition-V" text="custom">V</xref>, pour un tel ensemble <m>E</m>, <m>E_1</m> est dénombrable; tous les points de <m>E</m> sont des points de <m>E_1</m> ou des intervalles contigus à <m>E_1</m>, lesquels sont en nombre fini ou dénombrable. Dans un intervalle <em>intérieur</em> à un intervalle contigu à <m>E_1</m>, <m>E</m> n'a pas de points limites, donc est fini et par suite il est dénombrable dans tout intervalle contigu à <m>E_1</m>. <m>E</m> est dénombrable.
+        </p>
+
+        <p>
+            A la classe des ensembles non dénombrables appartiennent les ensembles parfaits&#xa0;:
+        </p>
+
+        <!-- Original: VI. (run-in italic statement followed by " — ", p. 135) -->
+        <proposition xml:id="note-proposition-VI">
+            <title>VI</title>
+            <statement>
+                <p>
+                    Tout ensemble parfait a la puissance du continu.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            Cela est évident si l'ensemble contient un intervalle; soit <m>E</m> un ensemble parfait non dense dont les points extrêmes sont <m>A</m> et <m>B</m><!-- Original: footnote 1, p. 135 --><fn>On suppose <m>E</m> borné, sinon on raisonnerait sur une partie bornée de <m>E</m>.</fn>. <m>C_{AB}(E)</m> est un ensemble formé des points intérieurs à l'infinité dénombrable des intervalles contigus à <m>E</m>. Rangeons ces intervalles en suite simplement infinie <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>. A <m>A</m> faisons correspondre le point <m>0</m>, à <m>B</m> le point <m>1</m>, aux deux extrémités de <m>\delta_1</m> le point <!-- The denominator of this fraction is broken on the page; read as 2. --><m>\frac{1}{2}</m>, aux deux extrémités de <m>\delta_2</m> le point <m>\frac{1}{4}</m> ou <m>\frac{3}{4}</m> suivant que <m>\delta_2</m> est entre <m>A</m> et <m>\delta_1</m> ou entre <m>\delta_1</m> et <m>B</m>. On continuera ainsi, faisant correspondre aux deux extrémités de <m>\delta_n</m> le milieu de l'un des intervalles, définis par les points correspondant à <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_{n-1}</m>, ce milieu étant complètement défini par la condition que les points correspondant à <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m> se succèdent dans le même ordre que <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m>.
+        </p>
+
+        <p>
+            Soit <m>M</m> un point de <m>E</m> qui ne soit pas extrémité d'un intervalle contigu à <m>E</m>, il est limite des extrémités d'intervalles <m>\delta_{i_1}</m>, <m>\delta_{i_2}</m>, <m>\dots</m>. Les points correspondant à ces intervalles ont, il est facile de le voir, un point limite <m>\gamma</m>. On fait correspondre <m>\gamma</m> à <m>M</m>. De cette manière à tout point de <m>E</m> correspond un point et un seul de <m>(0, 1)</m>, et à tout point de <m>(0, 1)</m> correspond un ou deux points de <m>E</m>, donc <m>E</m> a la puissance du continu.
+        </p>
+
+        <p>
+            Considérons maintenant l'ensemble <m>E^\Omega</m> commun à tous les dérivés de <m>E</m><!-- Original: footnote 2, p. 135 --><fn>L'indice <m>\Omega</m> n'a pas d'autre but que de distinguer l'ensemble ainsi formé des dérivés. Si, ce qui n'est pas, <m>E^\Omega</m> était différent de tous les dérivés, il y aurait lieu de considérer <m>E^\Omega</m> comme une sorte de nouveau dérivé et par <m>\Omega</m> on représenterait un symbole qui serait le premier venant après tous les nombres transfinis de la première classe. Un tel symbole serait ce que M. Cantor appelle le <em>premier nombre transfini de la seconde classe</em>.</fn>. Il est évidemment fermé, je dis qu'il est <em>parfait</em>. Pour le voir,
+            <!-- page 136 (PDF 150) -->
+            remarquons que si <m>M</m> est un point de <m>E^\Omega</m> et <m>(a, b)</m> un intervalle contenant <m>M</m>, ou bien l'un des dérivés de <m>E</m> est parfait dans <m>(a, b)</m>, ou bien quel que soit le dérivé considéré <m>E^\alpha</m> on peut trouver un point <m>M_\alpha</m> appartenant à <m>E^\alpha</m> sans appartenir à <m>E^{\alpha+1}</m> et cela fait voir que, dans tous les cas, <m>E^1</m> n'est pas dénombrable dans <m>(a, b)</m>. Inversement, si <m>M</m> est tel que dans tout intervalle <m>(a, b)</m> le contenant il y a une infinité <!-- A stray vertical mark stands before "non" on the page: not transcribed. -->non dénombrable de points de <m>E^1</m>, <m>M</m> appartient à <m>E^\Omega</m>; car s'il n'appartenait pas à <m>E^\alpha</m> il y aurait un intervalle <m>(a, b)</m> dans lequel <m>E^\alpha</m> n'aurait pas de points et dans lequel <m>E^1</m> serait dénombrable.
+        </p>
+
+        <p>
+            <!-- "les b_i": the i of the subscript has lost its dot on the page; read as i. -->
+            De cette propriété caractéristique des points de <m>E^\Omega</m> il résulte que <m>E^\Omega</m> ne peut contenir aucun point isolé; si <m>M</m> était un tel point, on pourrait trouver <m>(a, b)</m> contenant <m>M</m> et ne contenant aucun autre point de <m>E^\Omega</m>; marquons les points <m>a \lt a_1 \lt a_2 \dots \lt M \lt \dots \lt b_2 \lt b_1 \lt b</m>, les <m>a_i</m> et les <m>b_i</m> tendant vers <m>M</m>; dans chaque intervalle <m>(a_i, a_{i+1})</m>, <m>(b_{i+1}, b_i)</m>, <m>E^1</m> est dénombrable, il est donc dénombrable dans <m>(a, b)</m>.
+        </p>
+
+        <p>
+            <!-- As printed: "iutervalle" (a turned n), PDF 150. -->
+            <m>E^\Omega</m> est parfait. Mais nous voyons de plus que dans tout iutervalle contigu à <m>E^\Omega</m> il n'y a qu'une infinité dénombrable de points de <m>E^1</m>. A chacun de ces points correspond un nombre fini ou transfini, indice du premier dérivé ne contenant pas ce point. Il y a une infinité dénombrable de ces nombres, soit <m>\alpha</m> le plus grand d'entre eux, s'il y en a un plus grand que tous les autres et, s'il n'en est pas ainsi, soit <m>\alpha</m> le plus petit de ceux qui les surpassent. Le dérivé <m>E^\alpha</m> est identique à <m>E^\Omega</m>, donc&#xa0;:
+        </p>
+
+        <!-- Original: VII. (italic statement, p. 136) -->
+        <proposition xml:id="note-proposition-VII">
+            <title>VII</title>
+            <statement>
+                <p>
+                    Tout ensemble a l'un de ses dérivés parfait.
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- Original: VIII. (italic statement, p. 136) -->
+        <proposition xml:id="note-proposition-VIII">
+            <title>VIII</title>
+            <statement>
+                <p>
+                    Tout ensemble fermé est la somme d'un ensemble dénombrable et d'un ensemble parfait<!-- Original: footnote 1, p. 136; two paragraphs in the original, one here, since a footnote holds no paragraphs. --><fn>On remarquera que la démonstration du théorème <xref ref="note-proposition-VIII" text="custom">VIII</xref> ne suppose connus, ni la notion, ni même le mot de <em>nombre transfini</em>. Au contraire, dans la démonstration du théorème <xref ref="note-proposition-VII" text="custom">VII</xref>, j'emploie les nombres transfinis. Pendant la correction des épreuves, j'ai eu connaissance d'une lettre adressée à M. Borel par M. Ernst Lindelöf, et dans laquelle celui-ci indique une démonstration du théorème <xref ref="note-proposition-VIII" text="custom">VIII</xref> qui me paraît identique à celle du texte.</fn>.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            Les ensembles fermés sont donc dénombrables ou ont la puissance du continu, suivant que leur dérivé parfait ne contient aucun point, ou en contient; c'est-à-dire suivant qu'ils sont réductibles ou non. Mais un ensemble non fermé peut être non réductible et dénombrable; c'est le cas de l'ensemble des valeurs rationnelles.
+        </p>
+
+        <!-- Original: "FIN." centred below the footnotes of p. 136, the end of the book's text. -->
+        <p>
+            FIN.
+        </p>
+    </section>
 </appendix>
