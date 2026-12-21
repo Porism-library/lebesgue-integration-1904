@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: lebesgue-integration-1904
+scan: {provider: internet-archive, provider_id: "leonssurlint00lebeuoft", sha256: e86028200a03dc57fa3897e01a2d2998e26e124e12bac6303f002d3e9197c20d}
