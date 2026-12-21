@@ -2,7 +2,427 @@
 <!-- Original: VI. L'intégrale définie à l'aide des fonctions primitives -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>L'intégrale définie à l'aide des fonctions primitives</title>
-    <p>
-        Not yet transcribed (printed pages 85-97).
-    </p>
+
+    <!-- page 85 (PDF 99) -->
+    <!-- Original: I. — Recherche directe des fonctions primitives. (Section I, p. 85) -->
+    <section xml:id="ch6-section-recherche-directe">
+        <title>Recherche directe des fonctions primitives</title>
+
+        <p>
+            Nous avons obtenu des théorèmes permettant théoriquement, dans des cas étendus, de reconnaître si une fonction donnée est une fonction dérivée et, s'il en est ainsi, de trouver sa fonction primitive. En réalité, un seul de ces théorèmes est employé couramment&#xa0;: toute fonction continue est une fonction dérivée. Quant au calcul effectif des fonctions primitives il ne se fait jamais au moyen de l'intégrale définie<!-- Original: footnote 1, p. 85 --><fn>Cependant il est parfois possible d'effectuer <em>pratiquement</em> la recherche d'une fonction primitive à l'aide d'intégrales définies. On trouvera un exemple d'une telle recherche dans l'<pubtitle>Introduction à l'étude des fonctions d'une variable réelle</pubtitle> de M. J. Tannery, p. 284.</fn>, mais à l'aide des procédés connus sous le nom d'intégration par partie et d'intégration par substitution. Ces deux procédés s'appliquent, qu'il s'agisse de fonctions continues ou non.
+        </p>
+
+        <p>
+            On peut aussi utiliser le théorème suivant&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 85 (PDF 99); it follows the colon on the same line, and its second sentence is a new italic paragraph. A speck after "dérivée." is not a mark of punctuation. -->
+        <theorem xml:id="ch6-theorem-series-uniformes">
+            <statement>
+                <p>
+                    Une série uniformément convergente de fonctions dérivées représente une fonction dérivée.
+                </p>
+                <p>
+                    Sa fonction primitive s'obtient en faisant la somme des fonctions primitives des termes de la série donnée, les constantes étant choisies de manière que la série obtenue soit convergente pour l'une des valeurs de la variable.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Soient
+            <md>
+                <mrow>f = u_1 + u_2 + \dots = u_1 + \dots + u_n + r_n = s_n + r_n,</mrow>
+                <mrow>F = U_1 + U_2 + \dots = U_1 + \dots + U_n + R_n = S_n + R_n</mrow>
+            </md>
+            <!-- page 86 (PDF 100) -->
+            la série donnée et la série des fonctions primitives, laquelle est, par hypothèse, convergente pour une certaine valeur <m>x_0</m>.
+        </p>
+
+        <p>
+            Choisissons <m>n</m> assez grand, pour que l'on ait, quel que soit <m>p</m> positif,
+            <md>
+                <mrow>|s_{n+p}(x) - s_n(x)| \lt \varepsilon;</mrow>
+            </md>
+            le théorème des accroissements finis donne, si <m>(a, b)</m> est l'intervalle considéré,
+            <md>
+                <!-- The minus sign in (b - a) has a speck under it (PDF 100). -->
+                <mrow>|S_{n+p}(x) - S_n(x)| \amp \lt \varepsilon|x - x_0| + |S_{n+p}(x_0) - S_n(x_0)|</mrow>
+                <mrow>\amp \leqq \varepsilon(b - a) + |S_{n+p}(x_0) - S_n(x_0)|.</mrow>
+            </md>
+            Cette inégalité montre que la série <m>F</m> est uniformément convergente dans <m>(a, b)</m>, puisqu'elle est convergente pour <m>x_0</m>.
+        </p>
+
+        <p>
+            Évaluons le rapport
+            <md>
+                <mrow>r[F(x), x, x + h] = \frac{F(x + h) - F(x)}{h} = \Lambda F(x),</mrow>
+                <mrow>\Lambda F = \Lambda S_n + \Lambda R_n = \Lambda S_n + \lim_{p=\infty}\Lambda(S_{n+p} - S_n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            La quantité <m>\Lambda(S_{n+p} - S_n)</m> est inférieure en valeur absolue à <m>\varepsilon</m>, d'après le théorème des accroissements finis, donc, si l'on fait tendre <m>h</m> vers zéro, l'une quelconque des limites de <m>\Lambda F</m> ne diffère que de <m>\varepsilon</m> au plus de la limite <m>s_n(x)</m> de <m>\Lambda S_n</m>. Puisque <m>\varepsilon</m> est quelconque, il est ainsi démontré que <m>F(x)</m> admet <m>f(x)</m> pour dérivée.
+        </p>
+
+        <p>
+            Ce théorème nous permettra d'employer le principe de condensation des singularités à la construction de fonctions dérivées.
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 86 (PDF 100), set off as a paragraph of its own. -->
+        <theorem xml:id="ch6-theorem-series-positives">
+            <statement>
+                <p>
+                    Lorsqu'une fonction dérivée est donnée par une série de fonctions dérivées non négatives on peut prendre les fonctions primitives terme à terme à condition de choisir les constantes de manière que la série obtenue soit convergente.
+                </p>
+            </statement>
+        </theorem>
+
+        <p xml:id="ch6-p-demonstration-series">
+            <!-- The script capital F is written \mathcal{F} throughout. "s'annule par x = a" is as printed (PDF 100). -->
+            Pour le démontrer, je conserve les notations précédentes, et je suppose, pour simplifier le langage, que la série <m>F</m> soit convergente pour l'origine de l'intervalle <m>(a, b)</m> considéré et que <m>U_1, U_2 \dots</m> s'annulent pour <m>x = a</m>. Soit <m>\mathcal{F}</m> celle des fonctions primitives de <m>f</m> qui s'annule par <m>x = a</m>. Il faut démontrer que <m>F = \mathcal{F}</m>.
+        </p>
+
+        <p>
+            <!-- As printed: no period after the last formula, at the foot of p. 86 (PDF 100); p. 87 begins a new indented paragraph. -->
+            Tous les <m>U_i</m> sont positifs, donc <m>S_n</m> croît avec <m>n</m>. Mais, puisque <m>f</m> est au moins égale à <m>s_n</m>, <m>\mathcal{F}(x)</m> est au moins égale à <m>S_n(x)</m>, et <m>S_n(x)</m> tend vers une limite <m>F(x)</m>, au plus égale à <m>\mathcal{F}(x)</m>
+        </p>
+
+        <!-- page 87 (PDF 101) -->
+        <p xml:id="ch6-p-raisonnement">
+            Le même raisonnement appliqué à l'intervalle positif <m>(x, x + h)</m> montre que <m>\mathcal{F}(x + h) - \mathcal{F}(x)</m> est au moins égale à <m>F(x + h) - F(x)</m>, et par suite <m>f(x)</m>, dérivée de <m>\mathcal{F}(x)</m>, est au moins égale à <m>\Lambda_d F(x)</m>.
+        </p>
+
+        <p>
+            D'autre part <m>F(x + h) - F(x)</m> est supérieure à <m>S_n(x + h) - S_n(x)</m>, donc <m>\lambda_d F(x)</m> est au moins égale à la dérivée <m>s_n(x)</m> de <m>S_n(x)</m>, et, puisque <m>n</m> est quelconque, <m>\lambda_d F(x)</m> est au moins égale à <m>f(x)</m>.
+        </p>
+
+        <p>
+            <m>F(x)</m> a donc une dérivée à droite égale à <m>f(x)</m>; en raisonnant de même sur l'intervalle négatif <m>(x, x - h)</m>, on voit que <m>F(x)</m> admet aussi <m>f(x)</m> pour dérivée à gauche; le théorème est démontré.
+        </p>
+
+        <p>
+            Nous pouvons dire aussi&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 87 (PDF 101); it follows the colon on the same line and begins with a lower-case letter. -->
+        <theorem xml:id="ch6-theorem-fonctions-croissantes">
+            <statement>
+                <p>
+                    si des fonctions dérivées <m>f_n</m> tendent en croissant vers une fonction dérivée <m>f</m>, leurs fonctions primitives tendent vers la fonction primitive de <m>f(x)</m> si les constantes sont choisies convenablement.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            On peut écrire en effet
+            <md>
+                <mrow>f = f_1 + (f_2 - f_1) + (f_3 - f_2) + \dots,</mrow>
+            </md>
+            et tous les termes, qui sont des fonctions dérivées, sont positifs, à l'exception peut-être du premier.
+        </p>
+
+        <p>
+            Le théorème est encore vrai si, au lieu de considérer des fonctions <m>f_n(x)</m> croissant avec l'entier <m>n</m>, on considère des fonctions dérivées <m>f(x, \alpha)</m> croissant avec le paramètre <m>\alpha</m>, et tendant vers une fonction dérivée <m>f</m> quand <m>\alpha</m> tend vers <m>\alpha_0</m>.
+        </p>
+
+        <p>
+            Enfin, il faut remarquer qu'il est nécessaire de savoir que la fonction <m>f</m>, limite ou somme, est une fonction dérivée, pour avoir le droit d'appliquer le théorème précédent&#xa0;: la fonction
+            <md>
+                <!-- Misprint kept as printed: the separator in f(x. α) is a period on PDF 101, for the comma of f(x, α) in the text around it. -->
+                <mrow>f(x. \alpha) = -e^{-\alpha x^2}</mrow>
+            </md>
+            tend en croissant, quand <m>\alpha</m> augmente indéfiniment, vers la fonction <m>f(x)</m> partout nulle sauf pour <m>x = 0</m> où elle est égale à <m>-1</m>. Cependant <m>f(x, \alpha)</m> est une fonction dérivée et <m>f(x)</m> n'en est pas une.
+        </p>
+
+        <p>
+            Ces deux propriétés vont nous permettre d'effectuer la recherche des fonctions primitives dans des cas étendus.
+        </p>
+
+        <p>
+            Tout d'abord, quand une fonction est la somme d'une série uniformément convergente de fonctions dérivées, c'est une fonction dérivée dont nous savons trouver les fonctions primitives. Voici une application théorique importante.
+        </p>
+
+        <p>
+            Soit une fonction continue <m>f(x)</m> définie dans <m>(a, b)</m>. Marquons
+            <!-- page 88 (PDF 102) -->
+            les points <m>x_0 = a</m>, <m>x_1</m>, <m>x_2 \dots</m>, <m>x_n = b</m> pris assez rapprochés pour que, dans <m>(x_i, x_{i+1})</m>, l'oscillation de <m>f</m> soit inférieure à <m>\varepsilon</m>.
+        </p>
+
+        <p>
+            Dans la courbe <m>y = f(x)</m> inscrivons la ligne polygonale <m>y = \varphi(x)</m> dont les sommets ont pour abscisses <m>x_0, x_1, \dots, x_n</m>, <m>f(x)</m> et <m>\varphi(x)</m> diffèrent de moins de <m>\varepsilon</m>. C'est dire que <m>\varphi(x)</m> tend uniformément vers <m>f(x)</m>, quand <m>\varepsilon</m> tend vers zéro; il nous suffira donc de démontrer que <m>\varphi(x)</m> est une fonction dérivée pour que nous puissions affirmer qu'il en est de même de <m>f(x)</m>. Mais <m>\varphi(x)</m>, étant dans <m>(x_i, x_{i+1})</m> le polynome du premier degré
+            <md>
+                <mrow>\varphi(x) = f(x_i) + (x - x_i)\frac{f(x_{i+1}) - f(x_i)}{x_{i+1} - x_i},</mrow>
+            </md>
+            est la dérivée de la fonction continue qui, dans <m>(x_i, x_{i+1})</m>, est définie par
+            <md>
+                <mrow>\Phi(x) = \amp \sum_{j=1}^{j=i}(x_j - x_{j-1})\frac{f(x_j) + f(x_{j-1})}{2}</mrow>
+                <mrow>\amp + (x - x_i)f(x_i) + \frac{(x - x_i)^2}{2}\,\frac{f(x_{i+1}) - f(x_i)}{x_{i+1} - x_i}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il est démontré que <em>toute fonction continue est une fonction dérivée</em>, et cela sans avoir recours à l'intégration<!-- Original: footnote 1, p. 88 --><fn>On pourrait être tenté, pour appliquer le théorème sur les séries uniformément convergentes de dérivées, de s'appuyer sur cette proposition, due à Weierstrass: toute fonction continue est représentable par une série uniformément convergente de polynomes. Pour que cette méthode convienne pour le but que nous avions en vue, il faut avoir soin de démontrer le théorème de Weierstrass sans se servir de l'intégration. La démonstration que j'ai donnée dans le <pubtitle>Bulletin des Sciences mathématiques</pubtitle> de 1898, dans une Note <pubtitle>Sur l'approximation des fonctions</pubtitle>, satisfait à cette condition.</fn>.
+        </p>
+
+        <p>
+            Lorsque nous saurons mettre une fonction sous la forme d'une série de fonctions dérivées toutes de même signe, nous aurons un procédé régulier de calcul permettant de reconnaître si <m>f</m> est une dérivée exacte, puisque la fonction primitive de <m>f</m> ne peut être autre que la somme des fonctions primitives des termes de la série donnée (<em>comparez</em> p. 82<!-- XREF: page 82 (PDF 96), the regular procedure for recognizing whether an integrable f is an exact derivative, in ch5-section-recherche-fonction -->).
+        </p>
+
+        <p>
+            Ainsi les deux théorèmes sur les fonctions primitives des séries nous permettent de faire dans certains cas, relativement à la détermination des fonctions primitives, ce que les théorèmes sur l'intégration nous permettent de faire pour les fonctions intégrables.
+        </p>
+
+        <!-- page 89 (PDF 103) -->
+        <p>
+            Je laisse de côté les remarques analogues relatives à la recherche d'une fonction admettant pour nombre dérivé une fonction donnée. Je vais indiquer quelques propriétés des fonctions dérivées qui permettront parfois de reconnaître immédiatement qu'une fonction donnée n'est pas une fonction dérivée.
+        </p>
+    </section>
+
+    <!-- Original: II. — Propriétés des fonctions dérivées. (Section II, p. 89) -->
+    <section xml:id="ch6-section-proprietes-derivees">
+        <title>Propriétés des fonctions dérivées</title>
+
+        <!-- Original: unnumbered italic statement, p. 89 (PDF 103); the proof follows in roman in the same paragraph. -->
+        <theorem xml:id="ch6-theorem-darboux">
+            <statement>
+                <p>
+                    Une fonction dérivée ne peut passer d'une valeur à une autre sans prendre toutes les valeurs intermédiaires.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Supposons, en effet, que l'on ait <m>f'(a) = A</m>, <m>f'(b) = B</m>, et soit <m>C</m> un nombre compris entre <m>A</m> et <m>B</m>. On peut prendre <m>h</m> positif assez petit pour que <m>r[f(x), a, a + h] = \Lambda f(a)</m> soit compris entre <m>A</m> et <m>C</m> et que <m>\Lambda f(b - h)</m> soit compris entre <m>B</m> et <m>C</m>. La fonction <m>\Lambda f(x)</m> est, <m>h</m> étant fixe, une fonction continue de <m>x</m>; quand <m>x</m> varie de <m>a</m> à <m>b - h</m> elle passe d'une valeur comprise entre <m>A</m> et <m>C</m> à une valeur comprise entre <m>B</m> et <m>C</m>, donc pour une certaine valeur <m>x_0</m> de <m>(a, b - h)</m> on a <m>\Lambda f(x_0) = C</m>. Le théorème des accroissements finis montre que dans <m>(x_0, x_0 + h)</m> il existe une valeur <m>c</m> telle que <m>f'(c) = C</m><!-- Original: footnote 1, p. 89 --><fn>Ceci ne suppose pas que <m>f'(x)</m> soit finie, mais seulement que <m>f'(x)</m> soit toujours bien déterminée en grandeur et signe.</fn>.
+        </p>
+
+        <p>
+            Les fonctions dérivées jouissent donc de l'une des propriétés des fonctions continues. M. Darboux, dans son Mémoire <pubtitle>Sur les fonctions discontinues</pubtitle><!-- Original: footnote 2, p. 89 --><fn><pubtitle>Annales de l'École Normale</pubtitle>, 1875.</fn>, a beaucoup insisté sur cette propriété. On avait pris, en France, l'habitude de définir une fonction continue celle qui ne peut passer d'une valeur à une autre sans passer par toutes les valeurs intermédiaires, et l'on considérait cette définition comme équivalente à celle de Cauchy. M. Darboux, qui construisait dans son Mémoire des fonctions dérivées non continues au sens de Cauchy, a pu montrer que les deux définitions de la continuité étaient fort différentes<!-- Original: footnote 3, pp. 89-90 --><fn>On me permettra de signaler qu'en 1903 on enseignait encore dans un lycée de Paris la définition critiquée dès 1875 par M. Darboux. Cela est d'autant plus étonnant que la propriété qui est énoncée dans la définition de Cauchy est celle <!-- footnote continues on p. 90 (PDF 104) -->qui intervient directement dans presque toutes les démonstrations, tandis que la propriété des fonctions continues et dérivées n'est guère employée que dans le théorème des substitutions et ses conséquences.</fn>.
+        </p>
+
+        <p>
+            Il est facile de citer des fonctions discontinues qui ne passent pas
+            <!-- page 90 (PDF 104) -->
+            d'une valeur à une autre sans prendre, une fois au moins, chaque valeur intermédiaire. C'est le cas de la fonction égale à <m>\sin\frac{1}{x}</m> pour <m>x \neq 0</m> et à n'importe quelle valeur de l'intervalle <m>(-1, +1)</m> pour <m>x = 0</m>.
+        </p>
+
+        <p>
+            Il est assez curieux qu'une fonction puisse jouir de cette propriété qui a été prise pour définition de la continuité et être cependant discontinue en tout point. Pour construire une telle fonction, j'écris le nombre <m>x</m>, pris entre <m>0</m> et <m>1</m>, dans un système de numération, le système décimal par exemple&#xa0;:
+            <md>
+                <mrow>x = \frac{a_1}{10} + \frac{a_2}{10^2} + \frac{a_3}{10^3} + \dots.</mrow>
+            </md>
+        </p>
+
+        <p xml:id="ch6-p-fonction-phi">
+            Considérons la suite des chiffres de rang impair <m>a_1</m>, <m>a_3</m>, <m>a_5</m>, <m>\dots</m>. Si elle n'est pas périodique, nous prendrons <m>\varphi(x) = 0</m>; si elle est périodique, et si la première période commence à <m>a_{2n-1}</m>, nous prendrons
+            <md>
+                <mrow>\varphi(x) = \frac{a_{2n}}{10} + \frac{a_{2n+2}}{10^2} + \frac{a_{2n+4}}{10^3} + \frac{a_{2n+6}}{10^4} + \dots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il est évident que la fonction <m>\varphi(x)</m> ainsi définie prend toutes les valeurs de <m>(0, 1)</m> dans un intervalle quelconque si petit qu'il soit, donc <m>\varphi(x)</m> est discontinue en tout point; d'ailleurs <m>\varphi(x)</m> ne prend pas de valeurs extérieures à <m>(0, 1)</m>, donc <m>\varphi(x)</m> ne passe pas d'une valeur <m>a</m> à une autre <m>b</m> sans prendre toutes les valeurs de <m>(0, 1)</m>, et, <em>a fortiori</em>, toutes les valeurs comprises entre <m>a</m> et <m>b</m>.
+        </p>
+
+        <p>
+            Il faut aussi remarquer que, avec la définition critiquée par M. Darboux, la somme de deux fonctions continues n'est plus nécessairement une fonction continue. En effet, si
+            <md>
+                <mrow>f_1(x) = \sin\frac{1}{x} \qquad \text{pour} \qquad x \neq 0 \qquad \text{et} \qquad f_1(0) = 1,</mrow>
+            </md>
+            et si
+            <md>
+                <mrow>f_2(x) = -\sin\frac{1}{x} \qquad \text{pour} \qquad x \neq 0 \qquad \text{et} \qquad f_2(0) = 1,</mrow>
+            </md>
+            les deux fonctions <m>f_1</m> et <m>f_2</m> ne peuvent passer d'une valeur à une
+            <!-- page 91 (PDF 105) -->
+            autre sans prendre toutes les valeurs intermédiaires et il n'en est pas de même de <m>f_1 + f_2</m>, puisque
+            <md>
+                <mrow>f_1 + f_2 = 0 \qquad \text{pour} \qquad x \neq 0 \qquad \text{et} \qquad f_1(0) + f_2(0) = 2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La somme de deux fonctions dérivées étant une fonction dérivée, il y a lieu, d'après la remarque précédente, d'énoncer comme une propriété nouvelle ce fait que la somme de deux fonctions dérivées ne peut passer d'une valeur à une autre sans passer par toutes les valeurs intermédiaires. On peut dire aussi que la différence de deux fonctions dérivées ne peut changer de signe sans s'annuler, ce qui, si l'on songe à la représentation géométrique, peut s'énoncer ainsi&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 91 (PDF 105); it follows the colon on the next line. -->
+        <theorem xml:id="ch6-theorem-traverser">
+            <statement>
+                <p>
+                    Deux fonctions dérivées ne peuvent se traverser sans se rencontrer.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Voici un exemple de l'application de cette propriété. Soit <m>\psi(x)</m> une fonction égale à la fonction <m>\varphi(x)</m>, <xref ref="ch6-p-fonction-phi" text="custom">page 90</xref>, quand <m>\varphi(x)</m> n'est pas égale à <m>x</m>, et égale à <m>0</m> quand <m>\varphi(x) = x</m>. <m>\psi(x)</m>, comme <m>\varphi(x)</m>, ne peut passer d'une valeur à une autre sans passer par toutes les valeurs intermédiaires, le premier théorème ne permet donc pas d'affirmer que <m>\psi(x)</m> n'est pas une fonction dérivée; mais, puisque <m>\psi(x)</m> traverse la fonction continue <m>x</m> dans tout intervalle et ne la rencontre cependant que pour <m>x = 0</m>, la deuxième propriété montre que <m>\psi(x)</m> n'est pas une dérivée.
+        </p>
+
+        <p>
+            Avant de rechercher si la fonction <m>\varphi(x)</m> est une dérivée, je vais montrer comment un cas particulier important du théorème de Scheeffer se déduit immédiatement du théorème de M. Darboux.
+        </p>
+
+        <p>
+            <!-- As printed: "pour lesquelles f(x) est différent de A", with no prime on f (600 dpi, PDF 105). -->
+            Supposons que la dérivée d'une fonction <m>f(x)</m> soit toujours bien déterminée en grandeur et signe (on ne suppose pas qu'elle soit finie), alors si elle n'est pas toujours égale à un nombre donné <m>A</m>, l'ensemble des valeurs de <m>x</m> pour lesquelles <m>f(x)</m> est différent de <m>A</m> a la puissance du continu. En effet, ou bien <m>f'(x)</m> est constante et la propriété est démontrée, ou bien <m>f'(x)</m> prend deux valeurs <m>B</m> et <m>C</m>, et alors elle prend aussi toutes les valeurs comprises entre <m>B</m> et <m>C</m> qui sont toutes, sauf une peut-être, différentes de <m>A</m>. L'ensemble de ces valeurs de <m>f'(x)</m> différentes de <m>A</m> ayant la puissance du continu, il en est de même de l'ensemble des valeurs de <m>x</m> correspondantes.
+        </p>
+
+        <p>
+            Ceci posé, si <m>f(x)</m> a toujours une dérivée, et si cette dérivée est nulle, sauf peut-être pour un ensemble dénombrable de valeurs
+            <!-- page 92 (PDF 106) -->
+            de <m>x</m>, on peut affirmer qu'elle est toujours nulle. C'est le théorème de Scheeffer, dans un cas particulier.
+        </p>
+
+        <p>
+            Revenons à la fonction <m>\varphi(x)</m>. Est-elle une dérivée? Les deux théorèmes précédents ne semblent pas fournir facilement une réponse à cette question. Une première méthode consiste dans l'application d'un théorème démontré précédemment; une fonction dérivée bornée a le même maximum que l'on néglige ou non les ensembles de mesure nulle<!-- Original: footnote 1, p. 92 --><fn>Je rappelle que ce théorème a été obtenu sans l'emploi de l'intégration.</fn>. Il n'est pas difficile de démontrer que <m>\varphi(x)</m> n'est différente de zéro que pour un ensemble de valeurs de <m>x</m> de mesure nulle (<em>voir</em> p. 109<!-- XREF: page 109 (PDF 123), in ch7 -->), <m>\varphi(x)</m> n'est donc pas une fonction dérivée.
+        </p>
+
+        <p>
+            Ce résultat peut être obtenu d'une tout autre manière. <em>Une dérivée ne peut pas être discontinue en tout point,</em> et <m>\varphi(x)</m> est discontinue en tout point.
+        </p>
+
+        <p>
+            Cette propriété des fonctions dérivées résulte d'un théorème dû à M. R. Baire. <m>f'(x)</m> est la limite, pour <m>h = 0</m>, de la fonction <m>r[f(x), x, x + h]</m> continue en <m>x</m> quand <m>h</m> est constant; c'est donc une <em>fonction de première classe,</em> c'est-à-dire une fonction limite de fonctions continues. Or M. Baire a démontré que si l'on considère une fonction de classe <m>1</m> sur un ensemble parfait quelconque, il existe des points où elle est continue sur cet ensemble parfait; en d'autres termes, elle est <em>ponctuellement discontinue sur tout ensemble parfait</em><!-- Original: footnote 2, p. 92 --><fn>Cette condition est nécessaire et suffisante pour qu'une fonction soit de classe <m>1</m>. Pour la démonstration <em>voir</em> la Thèse de M. Baire, citée page 79<!-- XREF: page 79 (PDF 93), footnote 1 citing Baire's thesis, in ch5-section-fonctions-determinees -->.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: III. — L'intégrale déduite des fonctions primitives. (Section III, p. 92) -->
+    <section xml:id="ch6-section-integrale-deduite">
+        <title>L'intégrale déduite des fonctions primitives</title>
+
+        <p>
+            Dans beaucoup de cas nous savons, sans le secours de l'intégration, reconnaître si une fonction donnée est une dérivée et nous pouvons aussi espérer trouver sans intégration la fonction primitive d'une dérivée donnée. Précédemment nous résolvions ces questions en nous servant de l'intégrale définie; on peut se demander si, inversement, nous ne pourrions pas définir l'intégrale à l'aide des fonctions primitives. C'est la méthode de Duhamel et
+            <!-- page 93 (PDF 107) -->
+            Serret<!-- Original: footnote 1, p. 93 --><fn>En réalité Duhamel et Serret ne considéraient guère que des fonctions continues. Pour ces fonctions, d'après ce qui précède, leur définition est équivalente à celle de Cauchy.</fn>. Pour ces auteurs <em>une fonction <m>f(x)</m> a une intégrale dans <m>(a, b)</m> lorsqu'elle admet dans <m>(a, b)</m> une fonction primitive <m>\mathcal{F}(x)</m>. Cette intégrale <m>\mathrm{I}_a^b</m> est, par définition,</em>
+            <md>
+                <mrow>\mathrm{I}_a^b f(x)\,dx = \mathcal{F}(b) - \mathcal{F}(a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Cette définition n'est pas équivalente à la définition de Riemann. D'une part, il existe, nous le savons, des fonctions intégrables, au sens de Riemann, qui ne sont pas des fonctions dérivées; d'autre part, il existe, comme nous allons le voir, des fonctions dérivées non intégrables au sens de Riemann.
+        </p>
+
+        <p>
+            Le premier exemple de telles fonctions est dû à M. Volterra (<pubtitle>Giornale de Battaglini</pubtitle>, 1881); voici comment on l'obtient&#xa0;:
+        </p>
+
+        <p>
+            Soit <m>E</m> un ensemble parfait non dense qui ne soit pas un groupe intégrable, page 43<!-- XREF: page 43 (PDF 57), the definition of a groupe intégrable, in ch3-section-mesure-ensembles -->. Soit <m>(a, b)</m> un intervalle contigu à <m>E</m>, considérons la fonction
+            <md>
+                <mrow>\varphi(x, a) = (x - a)^2\sin\frac{1}{x - a};</mrow>
+            </md>
+            <!-- The comma after (a + b)/2 prints as a raised dot (PDF 107). -->
+            sa dérivée s'annule une infinité de fois entre <m>a</m> et <m>b</m>, soit <m>a + c</m> la plus grande valeur de <m>x</m> non supérieure à <m>\frac{a + b}{2}</m>, qui annule <m>\varphi'</m>. Ceci posé, nous définissons une fonction <m>F(x)</m> par les conditions suivantes&#xa0;: elle est nulle aux points de <m>E</m>; dans tout intervalle <m>(a, b)</m> contigu à <m>E</m>, elle est égale à <m>\varphi(x, a)</m> de <m>a</m> à <m>a + c</m>; de <m>a + c</m> à <m>b - c</m> la fonction <m>F</m> est constante et égale à <m>\varphi(a + c, a)</m>; de <m>b - c</m> à <m>b</m>, <m>F</m> est égale à <m>-\varphi(x, b)</m>.
+        </p>
+
+        <p>
+            Cette fonction <m>F(x)</m> est évidemment continue. Elle a une dérivée; ceci est évident pour les points qui n'appartiennent pas à <m>E</m>; soit <m>x_0</m> un point de <m>E</m>, le rapport <m>r[F(x), x_0, x_0 + h]</m> est nul si <m>x_0 + h</m> est point de <m>E</m>. Si <m>x_0 + h</m> n'est pas point de <m>E</m>, il appartient à un intervalle contigu à <m>E</m>, soit <m>\alpha</m> celle des extrémités de cet intervalle qui est dans <m>(x_0, x_0 + h)</m>; on a évidemment
+            <md>
+                <!-- The first vertical bar is broken in the print (PDF 107). -->
+                <mrow>|r[F(x), x_0, x_0 + h]| = \left|\frac{F(x_0 + h)}{h}\right| \leqq \frac{(x_0 + h - \alpha)^2}{|h|} \leqq |h|,</mrow>
+            </md>
+            <!-- As printed: "F₁(x)", with a subscript 1 (zoomed, PDF 107); the function is F elsewhere. -->
+            donc <m>F_1(x)</m> a une dérivée nulle en tous les points de <m>E</m>.
+        </p>
+
+        <!-- page 94 (PDF 108) -->
+        <p>
+            La dérivée <m>F'</m> de <m>F</m> est bornée, car la dérivée de <m>x^2\sin\frac{1}{x}</m>, qui est nulle pour <m>x = 0</m>, et qui, pour <m>x</m> différent de zéro, est égale à
+            <md>
+                <mrow>2x\sin\frac{1}{x} - \cos\frac{1}{x},</mrow>
+            </md>
+            est bornée. Cependant cette dérivée <m>F'</m> n'est pas intégrable, au sens de Riemann, car en tous les points de <m>E</m> le maximum de <m>F'</m> est <m>+1</m> et son minimum est <m>-1</m>, puisqu'il en est ainsi pour <m>x = a</m> et <m>\varphi'(x, a)</m>; or <m>E</m> par hypothèse n'est pas un groupe intégrable.
+        </p>
+
+        <p>
+            Par une application convenable du principe de la condensation des singularités, on obtient une fonction dérivée qui n'est intégrable dans aucun intervalle si petit qu'il soit<!-- Original: footnote 1, p. 94 --><fn>M. Köpke a construit des fonctions dérivables à dérivées bornées s'annulant dans tout intervalle. Ces dérivées ne sont évidemment pas intégrables.</fn>.
+        </p>
+
+        <p>
+            <!-- The comma after x^2 sin 1/x^2 prints as a raised dot (PDF 108). -->
+            La définition de Duhamel s'applique donc à des fonctions bornées auxquelles ne s'applique pas la définition de Riemann; de plus, la définition de Duhamel s'applique à des fonctions non bornées, car il existe des dérivées non bornées, mais toujours finies, la dérivée de <m>x^2\sin\frac{1}{x^2}</m>, par exemple.
+        </p>
+
+        <p>
+            A la définition de Duhamel et Serret on peut appliquer la généralisation employée par Cauchy et Dirichlet. Je ne m'occuperai pas de cette généralisation ni, pour le moment du moins, de la suivante, qui contient comme cas particulier la définition de Riemann et celle de Duhamel pour les fonctions bornées&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic definition, p. 94 (PDF 108); it follows the colon on the same line, with the defined word "sommable" in roman. -->
+        <definition xml:id="ch6-definition-sommable">
+            <statement>
+                <p>
+                    Une fonction bornée <m>f(x)</m> est dite <term>sommable</term>, s'il existe une fonction à nombres dérivés bornés <m>F(x)</m> telle que <m>F(x)</m> admette <m>f(x)</m> pour dérivée, sauf pour un ensemble de valeurs de <m>x</m> de mesure nulle. L'intégrale dans <m>(a, b)</m> est alors, par définition, <m>F(b) - F(a)</m><!-- Original: footnote 2, p. 94; two paragraphs in the original, one here, since a footnote holds no paragraphs. --><fn><em>Comparez</em> avec la page 83<!-- XREF: page 83 (PDF 97), Volterra's problem and the points where F'(x) = f(x) is required, in ch5-section-integration-riemannienne -->, où, dès que <m>f</m> est donnée, on sait en quels points on n'a pas nécessairement <m>F'(x) = f(x)</m>; ici, au contraire, on ne le sait pas. Les différentes fonctions <m>F(x)</m> correspondant à une même fonction <m>f(x)</m> ne diffèrent que par une constante additive.</fn>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Adoptons sans généralisation la définition de Duhamel et Serret. L'intégrale de Duhamel (intégrale D) jouit de certaines des propriétés de l'intégrale de Riemann.
+        </p>
+
+        <!-- page 95 (PDF 109) -->
+        <p>
+            On a
+            <md>
+                <mrow>\mathrm{I}_a^b + \mathrm{I}_b^c + \mathrm{I}_c^a = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La somme de deux fonctions intégrables D est intégrable D et a pour intégrale la somme des intégrales; mais le produit de deux fonctions intégrables D n'est pas nécessairement intégrable D<!-- Original: footnote 1, p. 95 --><fn>Par exemple le produit <m>x\left(x^2\sin\frac{1}{x}\right)'</m> n'est pas intégrable D.</fn>.
+        </p>
+
+        <p>
+            Une série uniformément convergente de fonctions intégrables D est une fonction intégrable D et l'intégration peut être effectuée terme à terme; c'est la proposition de la <xref ref="ch6-theorem-series-uniformes" text="custom">page 85</xref>. De celle de la <xref ref="ch6-theorem-series-positives" text="custom">page 86</xref> on déduit que si des fonctions intégrables D, <m>f_n(x)</m>, tendent en croissant vers une fonction intégrable D, <m>f(x)</m>, l'intégrale de <m>f_n</m> tend vers celle de <m>f</m>, en croissant s'il s'agit d'un intervalle d'intégration positif.
+        </p>
+
+        <p>
+            La proposition analogue pour les intégrales de Riemann est vraie. Nous calquerons la démonstration sur celle de la <xref ref="ch6-p-demonstration-series" text="custom">page 86</xref>.
+        </p>
+
+        <p>
+            Conservons les notations de cette <xref ref="ch6-p-demonstration-series" text="custom">page 86</xref>. <m>f</m>, <m>u_1</m>, <m>u_2</m>, <m>\dots</m> sont maintenant des fonctions intégrables positives. <m>\mathcal{F}</m>, <m>U_1</m>, <m>U_2</m>, <m>\dots</m> sont celles de leurs intégrales indéfinies qui s'annulent pour l'origine <m>a</m> de l'intervalle considéré.
+        </p>
+
+        <p>
+            On a évidemment <m>f \geqq s_n</m>, d'où <m>\mathcal{F} \geqq S_n</m>, et puisque les <m>S_n</m> croissent la série des <m>U</m> est convergente. L'accroissement de <m>\mathcal{F}</m>, dans un intervalle positif quelconque, est au moins égal à celui de <m>S_n</m>, donc à celui de <m>F</m> et <m>F</m> est à nombres dérivés bornés. Pour montrer que <m>F = \mathcal{F}</m>, il suffit de montrer que ces deux fonctions ont même dérivée partout, sauf pour un ensemble de valeurs de <m>x</m> de mesure nulle. En tout point où <m>f</m>, <m>u_1</m>, <m>u_2</m>, <m>\dots</m> sont toutes continues, <m>\mathcal{F}</m>, <m>U_1</m>, <m>U_2</m>, <m>\dots</m> ont des dérivées et le raisonnement de la <xref ref="ch6-p-raisonnement" text="custom">page 87</xref> montre qu'en ces points <m>F</m> a même dérivée que <m>\mathcal{F}</m>. Mais les points où <m>f</m> n'est pas continue forment un ensemble de mesure nulle <m>E(f)</m>, les points de discontinuité de <m>u_i</m> forment l'ensemble de mesure nulle <m>E(u_i)</m>; la réunion de tous ces ensembles donne un ensemble de mesure nulle <m>E</m>. Et l'on a <m>F' = \mathcal{F}'</m>, sauf peut-être aux points de <m>E</m>.
+        </p>
+
+        <p>
+            De là se déduit le théorème&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, pp. 95-96 (PDF 109-110), set off as a paragraph of its own. -->
+        <theorem xml:id="ch6-theorem-integrales-croissantes">
+            <statement>
+                <p>
+                    Lorsque des fonctions intégrables <m>f_n</m> tendent en croissant
+                    <!-- page 96 (PDF 110) -->
+                    vers une fonction intégrable <m>f</m>, l'intégrale de <m>f_n</m> tend vers celle de <m>f</m><!-- Original: footnote 1, p. 96 --><fn>On peut remarquer que cette propriété reste vraie s'il s'agit de fonctions intégrables d'après la généralisation indiquée <xref ref="ch6-definition-sommable" text="custom">page 94</xref>.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Nous devons nous demander maintenant quels services peuvent rendre les intégrales au sens de Duhamel et Serret.
+        </p>
+
+        <p>
+            Ces intégrales ne peuvent rendre aucun service dans la recherche des fonctions primitives, puisqu'elles supposent cette recherche effectuée, mais les intégrales au sens de Riemann servent surtout à calculer les limites de sommes.
+        </p>
+
+        <p>
+            Le raisonnement de la page 78<!-- XREF: page 78 (PDF 92), the second proof by a chain of intervals δ ("La démonstration précédente est assez artificielle..."), in ch5-section-fonctions-determinees --> montre qu'une intégrale D est une limite de somme; on peut donc espérer se servir de ces intégrales pour le calcul des limites de somme. Nous avons vu, page 63<!-- XREF: page 63 (PDF 77), the length of a curve as an integral, in ch4-section-courbes-rectifiables -->, que cela était effectivement possible, puisqu'il a été démontré que la longueur d'une courbe était l'intégrale D de <m>\sqrt{x'^2 + y'^2 + z'^2}</m>, toutes les fois que cette intégrale existe<!-- Original: footnote 2, p. 96; two paragraphs in the original, one here. --><fn>Je ne puis que signaler une autre application des intégrales D&#xa0;: lorsqu'une fonction dérivée bornée admet un développement trigonométrique, les coefficients de ce développement sont donnés par les formules connues d'Euler et Fourier, les intégrales qui figurent dans ces formules étant des intégrales D. J'ajoute qu'il existe effectivement des fonctions dérivées bornées, non intégrables au sens de Riemann, qui admettent un développement trigonométrique. Pour la démonstration de ces propriétés, on pourra se reporter à un Mémoire <pubtitle>Sur les séries trigonométriques</pubtitle> que j'ai publié dans les <pubtitle>Annales de l'École Normale</pubtitle> (novembre 1903).</fn>.
+        </p>
+
+        <p>
+            De nouvelles études sur l'intégrale sont cependant nécessaires, car nous n'avons pas encore résolu le problème de la recherche des fonctions primitives; d'ailleurs, pour le calcul de la longueur d'une courbe ayant des tangentes, l'une et l'autre intégration sont insuffisantes<!-- Original: footnote 3, p. 96; three paragraphs in the original, one here. The first radical has no overline; its sign is as tall as the bracketed term, and the text calls the whole "ce radical", so it covers 1 + (x² sin 1/x)'. --><fn>Il est facile de voir que <m>\sqrt{1 + \left(x^2\sin\frac{1}{x}\right)'}</m> n'est pas une dérivée exacte. On pourra pour le voir, soit développer ce radical en série de Laurent, soit utiliser les résultats qui seront obtenus plus loin. Partant de là, on démontrera sans peine que la quantité <m>\sqrt{1 + F'(x)^2}</m>, où <m>F</m> est la fonction à dérivée non intégrable de M. Volterra, n'est intégrable ni au sens de Riemann, ni au sens de Duhamel. La courbe <m>y = F(x)</m> ne peut donc être rectifiée ni par l'une, ni par l'autre des deux méthodes employées. Pour l'application indiquée dans la Note précédente, les deux intégrations sont aussi insuffisantes, comme on le voit en considérant la somme d'une dérivée non intégrable représentable trigonométriquement, et d'une fonction non dérivée représentable trigonométriquement.</fn>.
+        </p>
+
+        <!-- page 97 (PDF 111) -->
+        <p>
+            J'ajoute encore que si les deux intégrations que nous avons étudiées paraissent en général suffisantes, cela tient uniquement à ce que, presque toujours, on se restreint de parti pris à la considération des fonctions continues et même souvent à la considération des fonctions analytiques.
+        </p>
+        <!-- A closing ornament ends the chapter on p. 97 (PDF 111). -->
+    </section>
 </chapter>
