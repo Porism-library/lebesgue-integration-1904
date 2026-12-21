@@ -1,0 +1,17 @@
+entry: ch4
+decisions:
+  - pdf_page: 65
+    where: "p. 51, display after 'Reprenons la variation'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At the largest zoom the mark after |f(a_n) - f(a_{n-1})| has a faint upper dot over the comma: it is a semicolon, as transcribed."
+  - pdf_page: 68
+    where: "p. 54, 'deux points situés dans (α; β)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page plainly prints (α; β) with a semicolon (the neighbouring (α₁, β₁) has a comma); the transcription had normalised it to a comma. Kept as printed with an as-printed comment, replacing the old comment."
+summary: "One finding fixed: a misprinted semicolon in (α; β) on PDF 68 is now kept as printed. One rejected: the display on PDF 65 does end with a faint semicolon, as transcribed."

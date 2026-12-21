@@ -209,9 +209,9 @@
         </p>
 
         <p>
-            <!-- The separator in "(α; β)" looks like a semicolon (zoomed, PDF 68); read as the comma of an interval. -->
+            <!-- As printed: "(α; β)" with a semicolon separator (zoomed, PDF 68), a misprint for the comma of an interval; kept as printed. -->
             <!-- As printed: "dans U", an upright capital U (zoomed at 600 dpi, PDF 68), where the argument has u elsewhere. -->
-            Soit <m>(\alpha, \beta)</m> un intervalle contigu à <m>E'</m>. Soient <m>\alpha_1</m> et <m>\beta_1</m> deux points situés dans <m>(\alpha, \beta)</m>; la contribution de <m>(\alpha_1, \beta_1)</m> dans <m>U</m> est au plus égale à celle qu'il fournit dans <m>V</m>, puisque <m>E</m> ne contient qu'un nombre fini de points dans <m>(\alpha_1, \beta_1)</m>. Faisons tendre les points <m>\alpha_1</m> et <m>\beta_1</m> vers <m>\alpha</m> et <m>\beta</m>, la proposition reste vraie et l'on trouve que <m>(\alpha, \beta)</m> fournit dans <m>V</m> une contribution au moins égale à celle qu'il donne dans <m>u</m>.
+            Soit <m>(\alpha, \beta)</m> un intervalle contigu à <m>E'</m>. Soient <m>\alpha_1</m> et <m>\beta_1</m> deux points situés dans <m>(\alpha; \beta)</m>; la contribution de <m>(\alpha_1, \beta_1)</m> dans <m>U</m> est au plus égale à celle qu'il fournit dans <m>V</m>, puisque <m>E</m> ne contient qu'un nombre fini de points dans <m>(\alpha_1, \beta_1)</m>. Faisons tendre les points <m>\alpha_1</m> et <m>\beta_1</m> vers <m>\alpha</m> et <m>\beta</m>, la proposition reste vraie et l'on trouve que <m>(\alpha, \beta)</m> fournit dans <m>V</m> une contribution au moins égale à celle qu'il donne dans <m>u</m>.
         </p>
 
         <p>
