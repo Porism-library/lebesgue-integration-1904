@@ -1,0 +1,10 @@
+entry: ch6
+decisions:
+  - pdf_page: 101
+    where: "p. 87, display f(x, α) = −e^{−αx²} after « la fonction »"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a period between x and α in f(x. α), a misprint for the comma used in the text around it. It is now kept as printed, with a comment, as the misprint rule requires; before, it had been silently changed to a comma."
+summary: "There was one finding, and it was right: the misprinted period in f(x. α) on PDF 101 is now kept as printed, with a comment. Nothing else was reported or needed changing."

@@ -128,8 +128,8 @@
         <p>
             Enfin, il faut remarquer qu'il est nécessaire de savoir que la fonction <m>f</m>, limite ou somme, est une fonction dérivée, pour avoir le droit d'appliquer le théorème précédent&#xa0;: la fonction
             <md>
-                <!-- The separator in f(x. α) prints as a period (600 dpi, PDF 101); read as the comma of f(x, α) in the text around it. -->
-                <mrow>f(x, \alpha) = -e^{-\alpha x^2}</mrow>
+                <!-- Misprint kept as printed: the separator in f(x. α) is a period on PDF 101, for the comma of f(x, α) in the text around it. -->
+                <mrow>f(x. \alpha) = -e^{-\alpha x^2}</mrow>
             </md>
             tend en croissant, quand <m>\alpha</m> augmente indéfiniment, vers la fonction <m>f(x)</m> partout nulle sauf pour <m>x = 0</m> où elle est égale à <m>-1</m>. Cependant <m>f(x, \alpha)</m> est une fonction dérivée et <m>f(x)</m> n'en est pas une.
         </p>
