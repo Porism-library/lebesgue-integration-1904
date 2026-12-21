@@ -1,0 +1,11 @@
+entry: contents
+decisions:
+  - pdf_page: 151
+    where: "Chapitre II, line 'II. — Conditions d'intégrabilité', page number"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["2", "3"]
+    note: "Under zoom the second figure stands taller than the first 2 and has the curled lower bowl of the 3s in '3o' and '33' just below it. The old-style 2s in '92', '102' and '112' are only x-height. The OCR reads 23, and the heading is on p. 23. The page prints 23, faintly, so '22' and its misprint comment were wrong. Set to 23 and replaced the comment."
+summary: "The one finding was right: the page number for Ch. II § II is a faintly printed 23, not a misprinted 22. Corrected it and its comment. No other changes."
