@@ -2,7 +2,993 @@
 <!-- Original: VII. Les fonctions sommables -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Les fonctions sommables</title>
-    <p>
-        Not yet transcribed (printed pages 98-129).
-    </p>
+
+    <!-- page 98 (PDF 112) -->
+    <!-- Original: I. — Le problème d'intégration. (Section I, p. 98) -->
+    <section xml:id="ch7-section-probleme-integration">
+        <title>Le problème d'intégration</title>
+
+        <p>
+            Les applications classiques de l'intégration des fonctions continues, les applications faites précédemment de l'intégration au sens de Riemann ou au sens de Duhamel et Serret, suffisent pour mettre en évidence le rôle de certaines propriétés simples, conséquences de toutes les définitions de l'intégrale déjà étudiées, et pour convaincre que ces propriétés doivent nécessairement appartenir à l'intégrale, si l'on veut qu'il y ait quelque analogie entre cette intégrale et l'intégrale des fonctions continues.
+        </p>
+
+        <!-- Original: the statement of the problem of integration and its six numbered conditions are set in italics inside the running text, from "nous nous proposons" (p. 98, PDF 112) to the end of condition 6 (p. 99, PDF 113); words and formulas not in italics are left outside the em. -->
+        <p>
+            C'est pourquoi <em>nous nous proposons d'attacher à toute fonction bornée</em><!-- Original: footnote 1, p. 98 --><fn>Le mot <em>bornée</em> est nécessaire si l'on veut que l'intégrale soit toujours <em>finie</em>.</fn> <em><m>f(x)</m>, définie dans un intervalle fini <m>(a, b)</m>, positif, négatif ou nul, un nombre fini, <m>\int_a^b f(x)\,dx</m>, que nous appelons l'intégrale de <m>f(x)</m> dans <m>(a, b)</m> et qui satisfait aux conditions suivantes&#xa0;:</em>
+            <dl width="narrow">
+                <!-- Original: condition 1. -->
+                <li xml:id="ch7-condition-1">
+                    <title>1.</title>
+                    <p>
+                        <em>Quels que soient <m>a</m>, <m>b</m>, <m>h</m>, on a</em>
+                        <md>
+                            <mrow>\int_a^b f(x)\,dx = \int_{a+h}^{b+h} f(x - h)\,dx.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <!-- Original: condition 2. -->
+                <li xml:id="ch7-condition-2">
+                    <title>2.</title>
+                    <p>
+                        <em>Quels que soient <m>a</m>, <m>b</m>, <m>c</m>, on a</em>
+                        <md>
+                            <mrow>\int_a^b f(x)\,dx + \int_b^c f(x)\,dx + \int_c^a f(x)\,dx = 0.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <!-- Original: condition 3; the label stands at the left margin beside the display, with no words. -->
+                <li xml:id="ch7-condition-3">
+                    <title>3.</title>
+                    <p>
+                        <md>
+                            <mrow>\int_a^b [f(x) + \varphi(x)]\,dx = \int_a^b f(x)\,dx + \int_a^b \varphi(x)\,dx.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <!-- page 99 (PDF 113) -->
+                <!-- Original: condition 4; the "et" between the two formulas is set in roman. -->
+                <li xml:id="ch7-condition-4">
+                    <title>4.</title>
+                    <p>
+                        <em>Si l'on a</em> <m>f \geqq 0</m> et <m>b \gt a</m>, <em>on a aussi</em>
+                        <md>
+                            <mrow>\int_a^b f(x)\,dx \geqq 0.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <!-- Original: condition 5. -->
+                <li xml:id="ch7-condition-5">
+                    <title>5.</title>
+                    <p>
+                        <em>On a</em>
+                        <md>
+                            <mrow>\int_0^1 1 \times dx = 1.</mrow>
+                        </md>
+                    </p>
+                </li>
+                <!-- Original: condition 6. -->
+                <li xml:id="ch7-condition-6">
+                    <title>6.</title>
+                    <p>
+                        <em>Si <m>f_n(x)</m> tend en croissant vers <m>f(x)</m>, l'intégrale de <m>f_n(x)</m> tend vers celle de <m>f(x)</m>.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            La signification, la nécessité et les conséquences des cinq premières conditions de ce <em>problème d'intégration</em> sont à peu près évidentes; nous ne nous y étendrons pas.
+        </p>
+
+        <p>
+            La condition <xref ref="ch7-condition-6" text="custom">6</xref> a une place à part. Elle n'a ni le même caractère de simplicité que les cinq premières ni le même caractère de nécessité<!-- Original: footnote 1, p. 99; "parait" and "mêmes" as printed (zoomed). --><fn>Elle parait si peu nécessaire qu'elle est généralement inconnue, même pour le cas où <m>f</m> et <m>f_n</m> sont intégrables au sens de Riemann ou mêmes continues. Il se pourrait d'ailleurs que certaines de ses conséquences aient, au contraire, un très grand caractère de nécessité.</fn>. De plus, tandis qu'il est facile de construire des nombres satisfaisant à quatre quelconques des cinq premières conditions, sans satisfaire à toutes les cinq, ce qui montre que ces cinq conditions sont indépendantes, on ne sait pas si les six conditions du problème d'intégration sont indépendantes ou non<!-- Original: footnote 2, p. 99 --><fn>La réponse à cette question importe peu pour les applications, mais elle présente un intérêt au point de vue des principes. S'il était démontré que cette sixième condition est indépendante des cinq autres, il y aurait lieu de chercher à la remplacer par une sixième plus simple et surtout de rechercher si, parmi les systèmes de nombres qui satisfont seulement aux cinq premières conditions, il n'y en a pas d'aussi utiles que celui qui va être étudié.</fn>.
+        </p>
+
+        <p>
+            En énonçant les six conditions du problème d'intégration, nous définissons l'intégrale. Cette définition appartient à la classe de celles que l'on peut appeler <em>descriptives;</em> dans ces définitions, on énonce des propriétés caractéristiques de l'être que l'on veut définir. Dans les définitions <em>constructives,</em> on énonce quelles opérations il faut faire pour obtenir l'être que l'on veut définir. Ce sont les définitions constructives qui sont le plus souvent employées en Analyse; cependant on se sert parfois de définitions descriptives<!-- Original: footnote 3, pp. 99-100 --><fn>L'emploi de ces définitions descriptives est indispensable pour les premiers <!-- footnote continues on p. 100 (PDF 114) -->termes d'une science quand on veut construire cette science d'une façon purement logique et abstraite. <em>Voir</em> la Thèse de M. J. Drach (<pubtitle>Annales de l'École Normale</pubtitle>, 1898) et le Mémoire de M. Hilbert sur les fondements de la Géométrie (<pubtitle>Annales de l'École Normale</pubtitle>, 1900).</fn>; la définition de l'intégrale, d'après Riemann, est
+            <!-- page 100 (PDF 114) -->
+            constructive, la définition des fonctions primitives est descriptive.
+        </p>
+
+        <p>
+            Lorsque l'on a énoncé une définition constructive, il faut démontrer que les opérations indiquées dans cette définition sont possibles; une définition descriptive est aussi assujettie à certaines conditions&#xa0;: il faut que les conditions énoncées soient compatibles<!-- Original: footnote 1, p. 100 --><fn>C'est-à-dire qu'aucune de leurs conséquences ne soit de la forme&#xa0;: A est non A. Il y a lieu aussi, comme je l'ai déjà dit, de rechercher si les conditions sont indépendantes.</fn>. Le procédé jusqu'ici toujours employé pour démontrer que des conditions sont compatibles est le suivant&#xa0;: on choisit dans une classe d'êtres antérieurement définis des êtres jouissant de toutes les propriétés énoncées. Cette classe d'êtres est généralement la classe des nombres entiers<!-- Original: footnote 2, p. 100 --><fn><em>Voir</em> le Mémoire déjà cité de M. Hilbert. C'est parce que l'on peut démontrer la compatibilité des conditions énoncées dans les définitions descriptives des premiers termes de la Géométrie à l'aide du système des nombres entiers qu'il est légitime de dire que la Géométrie peut être tout entière construite à partir de l'idée de nombre.</fn>; on admet que la définition descriptive de ces nombres ne contient pas de contradiction.
+        </p>
+
+        <p>
+            Il faut aussi étudier la nature de l'indétermination des êtres que l'on vient de définir. Supposons, par exemple, que l'on ait démontré l'impossibilité de l'existence de deux classes différentes d'êtres satisfaisant aux conditions indiquées, et que, de plus, on ait démontré la compatibilité de ces conditions en choisissant une classe d'êtres y satisfaisant; cette classe d'êtres sera la seule définie, de sorte que la définition constructive qui a servi à effectuer le choix est exactement équivalente à la définition descriptive donnée.
+        </p>
+
+        <p>
+            Nous allons rechercher une définition constructive équivalente à la définition descriptive de l'intégrale<!-- Original: footnote 3, p. 100 --><fn>En se plaçant au même point de vue, on peut dire que les travaux exposés dans cet Ouvrage ont pour but principal la recherche d'une définition constructive équivalente à la définition descriptive des fonctions primitives.</fn>.
+        </p>
+
+        <p xml:id="ch7-p-condition-S">
+            On démontrera d'abord sans peine en s'appuyant sur les conditions <xref ref="ch7-condition-3" text="custom">3</xref> et <xref ref="ch7-condition-4" text="custom">4</xref> que l'on a la <em>condition</em> S
+            <md>
+                <!-- Original: (S), at the left margin. A speck follows the final comma. -->
+                <mrow xml:id="ch7-eq-S">\int_a^b kf(x)\,dx = k\int_a^b f(x)\,dx, \tag{S}</mrow>
+            </md>
+            <!-- page 101 (PDF 115) -->
+            lorsque <m>k</m> est une constante. Ceci posé, soit <m>f(x)</m> une fonction quelconque, nous désignerons par <m>E[\alpha \lt f(x) \lt \beta]</m> l'ensemble des valeurs de <m>x</m> pour lesquelles on a <m>\alpha \lt f(x) \lt \beta</m>, et par <m>E[f(x) = \alpha]</m> l'ensemble des valeurs de <m>x</m> pour lesquelles on a <m>f(x) = \alpha</m>.
+        </p>
+
+        <p xml:id="ch7-p-fonctions-psi">
+            Soit <m>(l, L)</m> l'intervalle de variation de <m>f(x)</m><!-- Original: footnote 1, p. 101 --><fn>En d'autres termes, <m>l</m> et <m>L</m> sont les limites inférieure et supérieure de <m>f(x)</m>.</fn>; partageons cet intervalle en intervalles partiels à l'aide des nombres
+            <md>
+                <mrow>l_0 = l \lt l_1 \lt l_2 \lt \dots \lt l_n = L,</mrow>
+            </md>
+            supposons que <m>l_{i+1} - l_i</m> ne soit jamais supérieur à <m>\varepsilon</m>.
+        </p>
+
+        <p>
+            <!-- The separator after "2" in ψ_i(i = 0, 1, 2, ..., n) prints like a semicolon (PDF 115); read as the comma of the list. -->
+            Désignons par <m>\psi_i (i = 0, 1, 2, \dots, n)</m> la fonction égale à <m>1</m> quand <m>x</m> appartient à <m>E[f(x) = l_i]</m>, ou à <m>E[l_i \lt f(x) \lt l_{i+1}]</m>, et nulle pour les autres points; désignons par <m>\Psi_i (i = 0, 1, \dots, n)</m> la fonction égale à <m>1</m> quand <m>x</m> appartient à <m>E[l_{i-1} \lt f(x) \lt l_i]</m>, ou à <m>E[f(x) = l_i]</m> et nulle pour les autres points. On a évidemment
+            <md>
+                <mrow>\varphi(x) = \sum_{i=0}^{i=n} l_i\,\psi_i(x) \leqq f(x) \leqq \sum_{i=0}^{i=n} l_i\,\Psi_i(x) = \Phi(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Lorsque nous saurons intégrer les fonctions <m>\psi</m> qui ne prennent que les valeurs <m>0</m> et <m>1</m>, nous en déduirons, grâce aux conditions <xref ref="ch7-condition-3" text="custom">3</xref> et <xref ref="ch7-eq-S" text="custom">S</xref>, les intégrales des <m>\varphi(x)</m> et <m>\Phi(x)</m>, lesquelles comprennent l'intégrale de <m>f(x)</m> (conditions <xref ref="ch7-condition-3" text="custom">3</xref>, <xref ref="ch7-condition-4" text="custom">4</xref>)<!-- Original: footnote 2, p. 101 --><fn>On suppose ici, pour quelques instants, le problème d'intégration possible.</fn>.
+        </p>
+
+        <p>
+            De plus <m>\varphi(x)</m> et <m>\Phi(x)</m> diffèrent de <m>f(x)</m> de <m>\varepsilon</m> au plus, donc tendent uniformément vers <m>f(x)</m> quand <m>\varepsilon</m> tend vers zéro; il est facile d'en conclure que leurs intégrales tendent vers celle de <m>f(x)</m>.
+        </p>
+
+        <p>
+            En effet, si les limites inférieure et supérieure de <m>g(x)</m> sont <m>l</m> et <m>L</m>, d'après <xref ref="ch7-condition-3" text="custom">3</xref> et <xref ref="ch7-condition-4" text="custom">4</xref>, <m>\int_a^b g(x)\,dx</m> est comprise entre
+            <md>
+                <mrow>\int_a^b l\,dx = l\int_a^b dx \qquad \text{et} \qquad \int_a^b L\,dx = L\int_a^b dx;</mrow>
+            </md>
+            faisons maintenant
+            <md>
+                <mrow>g(x) = f(x) - \varphi(x),</mrow>
+            </md>
+            on a
+            <md>
+                <mrow>\varepsilon \geqq L \geqq l \geqq 0,</mrow>
+            </md>
+            <!-- page 102 (PDF 116) -->
+            donc l'intégrale de <m>g(x)</m> est inférieure en module à <m>\varepsilon\int_a^b dx</m>, quantité qui tend vers zéro avec <m>\varepsilon</m>.
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 102 (PDF 116), set off as a paragraph of its own; "0 et 1" in roman. -->
+        <theorem xml:id="ch7-theorem-fonctions-psi">
+            <statement>
+                <p>
+                    Pour savoir calculer l'intégrale d'une fonction quelconque, il suffit de savoir calculer les intégrales des fonctions <m>\psi</m> qui ne prennent que les valeurs <m>0</m> et <m>1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Il faut remarquer que nous avons démontré incidemment la possibilité d'intégrer terme à terme les séries uniformément convergentes, si le problème d'intégration est possible.
+        </p>
+
+        <p>
+            La quantité <m>\int_a^b dx</m> qui figure dans la démonstration précédente se calcule facilement; en se servant de <xref ref="ch7-condition-1" text="custom">1</xref>, de <xref ref="ch7-condition-2" text="custom">2</xref> et de <xref ref="ch7-condition-5" text="custom">5</xref>, on voit qu'elle est égale à <m>b - a</m>.
+        </p>
+
+        <p>
+            Si la fonction <m>f(x)</m> est comprise entre <m>l</m> et <m>L</m>, son intégrale dans <m>(a, b)</m> est comprise entre <m>l(b - a)</m> et <m>L(b - a)</m>; c'est le théorème de la moyenne.
+        </p>
+
+        <p>
+            Si nous appliquons ce théorème après avoir décomposé <m>(a, b)</m> en intervalles partiels, nous trouvons que <m>\int_a^b f(x)\,dx</m> est comprise entre les sommes qui servent à définir les intégrales par défaut et par excès; <em>l'intégrale est donc comprise entre les intégrales par défaut et par excès.</em> En particulier, si le problème d'intégration est possible, pour les fonctions intégrables au sens de Riemann, il n'admet pas d'autre solution que l'intégrale de Riemann.
+        </p>
+    </section>
+
+    <!-- Original: II. — La mesure des ensembles. (Section II, p. 102) -->
+    <section xml:id="ch7-section-mesure-ensembles">
+        <title>La mesure des ensembles</title>
+
+        <p>
+            Occupons-nous maintenant des fonctions <m>\psi</m> qui ne prennent que les valeurs <m>0</m> et <m>1</m>. Une telle fonction est entièrement définie par l'ensemble <m>E[\psi(x) = 1]</m> des valeurs où elle est différente de <m>0</m>; l'intégrale d'une telle fonction, dans un intervalle positif, est un nombre positif ou nul qu'on peut considérer comme attaché à la partie de l'ensemble <m>E[\psi(x) = 1]</m> comprise dans l'intervalle d'intégration. Si l'on traduit en langage géométrique les conditions du problème d'intégration des fonctions <m>\psi</m>, on a un nouveau problème, <em>le problème de la mesure des ensembles</em>.
+        </p>
+
+        <p>
+            Pour l'énoncer, je rappelle que deux ensembles de points sur
+            <!-- page 103 (PDF 117) -->
+            une droite sont dits <em>égaux</em> si, par le déplacement de l'un d'eux, on peut les faire coïncider, qu'un ensemble <m>E</m> est dit <em>la somme des ensembles <m>e</m></em> si tout point de <m>E</m> appartient à l'un <em>au moins</em> des <m>e</m><!-- Original: footnote 1, p. 103 --><fn>Avec notre définition les <m>e</m> peuvent donc avoir des points communs.</fn>. Voici la question à résoudre&#xa0;:
+        </p>
+
+        <!-- Original: the problem of measure and its three conditions 1', 2', 3' are set in italics, p. 103 (PDF 117), except "E" and the words "la mesure de E", which are roman. -->
+        <p>
+            <em>Nous nous proposons d'attacher à chaque ensemble <m>E</m> borné, formé de points de <m>ox</m>, un nombre positif ou nul, <m>m(E)</m>, que nous appelons</em> la mesure de <m>E</m> <em>et qui satisfait aux conditions suivantes&#xa0;:</em>
+            <dl width="narrow">
+                <!-- Original: condition 1'. -->
+                <li xml:id="ch7-condition-1p">
+                    <title>1'.</title>
+                    <p>
+                        <em>Deux ensembles égaux ont même mesure;</em>
+                    </p>
+                </li>
+                <!-- Original: condition 2'. -->
+                <li xml:id="ch7-condition-2p">
+                    <title>2'.</title>
+                    <p>
+                        <em>L'ensemble somme d'un nombre fini ou d'une infinité dénombrable d'ensembles, sans point commun deux à deux, a pour mesure la somme des mesures;</em>
+                    </p>
+                </li>
+                <!-- Original: condition 3'. -->
+                <li xml:id="ch7-condition-3p">
+                    <title>3'.</title>
+                    <p>
+                        <em>La mesure de l'ensemble de tous les points de</em> <m>(0, 1)</m> <em>est</em> <m>1</m>.
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            La condition <xref ref="ch7-condition-3p" text="custom">3'</xref> remplace la condition <xref ref="ch7-condition-5" text="custom">5</xref>; la condition <xref ref="ch7-condition-2p" text="custom">2'</xref> provient de l'application des conditions <xref ref="ch7-condition-3" text="custom">3</xref> et <xref ref="ch7-condition-6" text="custom">6</xref> à la série
+            <md>
+                <mrow>\psi = \psi_1 + \psi_2 + \dots,</mrow>
+            </md>
+            dans laquelle tous les termes et la somme sont des fonctions <m>\psi</m>; quant à la condition <xref ref="ch7-condition-1p" text="custom">1'</xref> c'est la condition <xref ref="ch7-condition-1" text="custom">1</xref>. Une explication est cependant nécessaire; il y a deux espèces d'ensembles égaux&#xa0;: ceux que l'on peut faire coïncider par un glissement de <m>ox</m> et ceux que l'on peut faire coïncider par une rotation de <m>\pi</m> autour d'un point de <m>ox</m>; c'est aux premiers seulement que s'applique la condition <xref ref="ch7-condition-1p" text="custom">1'</xref>. Je n'ai pas mis cette restriction dans l'énoncé parce que, dans les raisonnements suivants, on peut s'astreindre à ne pas employer d'autres déplacements que des glissements et cependant on obtiendra toujours pour deux ensembles égaux de l'une ou l'autre manière des mesures égales<!-- Original: footnote 2, pp. 103-104; two paragraphs in the original, one here, since a footnote holds no paragraphs. "infinite" (no accent) is as printed (600 dpi, PDF 118). --><fn>Toutes les conditions du problème d'intégration pour les fonctions <m>\psi</m> sont exprimées; mais on pourrait craindre que cela ne suffise pas pour que les intégrales des fonctions quelconques, qui sont déterminées dès que les intégrales des fonctions <m>\psi</m> le sont, satisfassent aussi à ces conditions. Ce qui suit montre que ces craintes ne sont pas justifiées. On pourrait le démontrer dès à présent, sans se servir de la valeur de l'intégrale des fonctions <m>\psi</m>, et l'on pourrait aussi démontrer que, si l'on supprime les <!-- footnote continues on p. 104 (PDF 118) -->mots <em>ou d'une infinite dénombrable</em> dans <xref ref="ch7-condition-2p" text="custom">2'</xref>, on a un nouveau problème de la mesure qui correspond complètement au problème d'intégration posé avec les conditions <xref ref="ch7-condition-1" text="custom">1</xref>, <xref ref="ch7-condition-2" text="custom">2</xref>, <xref ref="ch7-condition-3" text="custom">3</xref>, <xref ref="ch7-condition-4" text="custom">4</xref>, <xref ref="ch7-condition-5" text="custom">5</xref> sans la condition <xref ref="ch7-condition-6" text="custom">6</xref>.</fn>.
+        </p>
+
+        <p>
+            Une conséquence simple des conditions <xref ref="ch7-condition-1p" text="custom">1'</xref>, <xref ref="ch7-condition-2p" text="custom">2'</xref>, <xref ref="ch7-condition-3p" text="custom">3'</xref> est que tout
+            <!-- page 104 (PDF 118) -->
+            intervalle positif <m>(a, b)</m> a pour mesure sa longueur <m>b - a</m>, que les extrémités fassent ou non partie de l'intervalle<!-- Original: footnote 1, p. 104 --><fn>Ceci a été déjà exprimé par l'égalité <m>\int_a^b dx = b - a</m>.</fn>.
+        </p>
+
+        <p>
+            Si l'on se reporte au <xref ref="ch3" text="custom">Chapitre III</xref>, on voit immédiatement que, si le problème de la mesure est possible, on a
+            <md>
+                <mrow>e_i(E) \leqq m(E) \leqq e_e(E);</mrow>
+            </md>
+            pour les ensembles mesurables J le problème de la mesure est possible au plus d'une manière et la mesure est l'étendue au sens de M. Jordan.
+        </p>
+
+        <p>
+            Soit maintenant un ensemble quelconque <m>E</m>, nous pouvons enfermer ses points dans un nombre fini <em>ou une infinité dénombrable</em> d'intervalles; la mesure de l'ensemble des points de ces intervalles est, d'après <xref ref="ch7-condition-2p" text="custom">2'</xref>, la somme des longueurs des intervalles; cette somme est une limite supérieure de la mesure de <m>E</m>. L'ensemble de ces sommes a une limite inférieure <m>m_e(E)</m>, la <em>mesure extérieure</em> de <m>E</m>, et l'on a évidemment
+            <md>
+                <mrow>m(E) \leqq m_e(E) \leqq e_e(E).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Soit <m>C_{AB}(E)</m> le complémentaire de <m>E</m> par rapport à <m>AB</m>, c'est-à-dire l'ensemble des points ne faisant pas partie de <m>E</m> et faisant partie d'un segment <m>AB</m> de <m>ox</m> contenant <m>E</m>. On doit avoir
+            <md>
+                <mrow>m(E) + m[C_{AB}(E)] = m(AB),</mrow>
+            </md>
+            donc
+            <md>
+                <mrow>m(E) = m(AB) - m[C_{AB}(E)] \geqq m(AB) - m_e[C_{AB}(E)];</mrow>
+            </md>
+            la limite inférieure ainsi trouvée pour <m>m(E)</m>, limite qui est nécessairement positive ou nulle, s'appelle la <em>mesure intérieure</em> de <m>E</m>, <m>m_i(E)</m>; elle est évidemment supérieure ou au moins égale à l'étendue intérieure de <m>E</m>.
+        </p>
+
+        <p>
+            Pour comparer les deux nombres <m>m_e</m>, <m>m_i</m>, nous nous servirons d'un théorème dû à M. Borel&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, pp. 104-105 (PDF 118-119), set off as a paragraph of its own; the words "intérieur" and "fini" are in roman. -->
+        <theorem xml:id="ch7-theorem-borel">
+            <statement>
+                <p>
+                    Si l'on a une famille d'intervalles <m>\Delta</m> tels que tout point d'un intervalle <m>(a, b)</m>, y compris <m>a</m> et <m>b</m>, soit intérieur à l'un au moins
+                    <!-- page 105 (PDF 119) -->
+                    des <m>\Delta</m>, il existe une famille formée d'un nombre fini des intervalles <m>\Delta</m> et qui jouit de la même propriété [tout point de <m>(a, b)</m> est intérieur à l'un d'eux].
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Soit <m>(\alpha, \beta)</m> l'un des intervalles <m>\Delta</m> contenant <m>a</m>, la propriété à démontrer est évidente pour l'intervalle <m>(a, x)</m>, si <m>x</m> est compris entre <m>\alpha</m> et <m>\beta</m>; je veux dire que cet intervalle peut être couvert à l'aide d'un nombre fini d'intervalles <m>\Delta</m>, ce que j'exprime en disant que le point <m>x</m> est atteint. Il faut démontrer que <m>b</m> est atteint. Si <m>x</m> est atteint, tous les points de <m>(a, x)</m> le sont; si <m>x</m> n'est pas atteint aucun des points de <m>(x, b)</m> ne l'est. Il y a donc, si <m>b</m> n'est pas atteint, un premier point non atteint, ou un dernier point atteint; soit <m>x_0</m> ce point. Il est intérieur à un intervalle <m>\Delta</m>, <m>(\alpha_1, \beta_1)</m>.
+            <!-- UNREADABLE: PDF page 119, the subscripts of x₀ in "(α₁, x₀)" and "(x₀, β₁)", and the comma after the second x₀, are blotted in the print; supplied as the argument requires. -->
+            Soient <m>x_1</m> un point de <m>(\alpha_1, x_0)</m>, <m>x_2</m> un point de <m>(x_0, \beta_1)</m>; <m>x_1</m> est atteint par hypothèse, les intervalles <m>\Delta</m> en nombre fini qui servent à l'atteindre, plus l'intervalle <m>(\alpha_1, \beta_1)</m> permettent d'atteindre <m>x_2 \gt x_0</m>; <m>x_0</m> n'est ni le dernier point atteint, ni le dernier non atteint; donc <m>b</m> est atteint<!-- Original: footnote 1, p. 105; four paragraphs in the original, one here. --><fn>M. Borel a donné, dans sa Thèse et dans ses <pubtitle>Leçons sur la théorie des fonctions</pubtitle>, deux démonstrations de ce théorème. Ces démonstrations supposent essentiellement que l'ensemble des intervalles <m>\Delta</m> est dénombrable; cela suffit dans quelques applications; il y a cependant intérêt à démontrer le théorème du texte. Par exemple, pour les applications que j'ai faites dans ma Thèse du théorème de M. Borel, il était nécessaire qu'il soit démontré pour un ensemble d'intervalles <m>\Delta</m> ayant la puissance du continu. On a déduit du théorème, tel qu'il est énoncé dans le texte, une jolie démonstration de l'uniformité de la continuité. Soit <m>f(x)</m> une fonction continue en tous les points de <m>(a, b)</m>, y compris <m>a</m> et <m>b</m>: chaque point de <m>(a, b)</m> est, par définition, intérieur à un intervalle <m>\Delta</m> dans lequel l'oscillation de <m>f(x)</m> est inférieure à <m>\varepsilon</m>. A l'aide d'un nombre fini d'entre eux, on peut couvrir <m>(a, b)</m>; soit <m>l</m> la longueur du plus petit intervalle <m>\Delta</m> employé, dans tout intervalle de longueur <m>l</m> l'oscillation de <m>f</m> est au plus <m>2\varepsilon</m>, car un tel intervalle empiète sur deux intervalles <m>\Delta</m> au plus; la continuité est uniforme. Cette application du théorème complété fait bien comprendre, il me semble, tout l'usage qu'on en peut faire dans la théorie des fonctions.</fn>.
+        </p>
+
+        <p>
+            Du théorème de M. Borel il résulte que <em>si l'on a couvert tout un intervalle <m>(a, b)</m> à l'aide d'une infinité dénombrable d'intervalles <m>\Delta</m>, la somme des longueurs de ces intervalles est au moins égale à la longueur de l'intervalle <m>(a, b)</m></em><!-- Original: footnote 2, p. 105 --><fn>Si, comme je le suppose dans la démonstration, on admet que tout point de <m>(a, b)</m> est <em>intérieur</em> à l'un des <m>\Delta</m>, on peut remplacer <em>au moins égale</em> par <em>supérieure</em>.</fn>. En effet,
+            <!-- page 106 (PDF 120) -->
+            on peut aussi couvrir <m>(a, b)</m> à l'aide d'un nombre fini des intervalles <m>\Delta</m> et le théorème, étant évidemment vrai quand on ne considère que ces intervalles en nombre fini, l'est <em>a fortiori</em> quand on considère tous les intervalles <m>\Delta</m>.
+        </p>
+
+        <p>
+            Reprenons maintenant l'ensemble <m>E</m> et son complémentaire <m>C_{AB}(E)</m>. Enfermons le premier dans une infinité dénombrable d'intervalles <m>\alpha</m>, le second dans les intervalles <m>\beta</m>, on a
+            <md>
+                <mrow>m(\alpha) + m(\beta) \geqq m(AB),</mrow>
+            </md>
+            puisque <m>AB</m> est couvert par les intervalles <m>\alpha</m> et <m>\beta</m>. De là, on déduit
+            <md>
+                <mrow>m_e(E) + m_e[C_{AB}(E)] \amp \geqq m(AB),</mrow>
+                <mrow>m_e(E) \amp \geqq m(AB) - m_e[C_{AB}(E)],</mrow>
+                <mrow>m_e(E) \amp \geqq m_i(E).</mrow>
+            </md>
+        </p>
+
+        <p>
+            La mesure intérieure n'est jamais supérieure à la mesure extérieure.
+        </p>
+
+        <p>
+            Les ensembles dont les deux mesures extérieure et intérieure sont égales sont dits <em>mesurables</em> et leur mesure est la valeur commune des <m>m_e</m> et <m>m_i</m><!-- Original: footnote 1, p. 106 --><fn>C'est seulement pour ces ensembles que nous étudierons le problème de la mesure. Je ne sais pas si l'on peut définir, ni même s'il existe d'autres ensembles que les ensembles mesurables; s'il en existe, ce qui est dit dans le texte ne suffit pas pour affirmer ni que le problème de la mesure est possible, ni qu'il est impossible pour ces ensembles.</fn>. Il reste à rechercher si cette mesure satisfait bien aux conditions <xref ref="ch7-condition-1p" text="custom">1'</xref>, <xref ref="ch7-condition-2p" text="custom">2'</xref>, <xref ref="ch7-condition-3p" text="custom">3'</xref>. Cela est évident pour <xref ref="ch7-condition-1p" text="custom">1'</xref> et <xref ref="ch7-condition-3p" text="custom">3'</xref>, reste à étudier la condition <xref ref="ch7-condition-2p" text="custom">2'</xref><!-- Original: footnote 2, p. 106; three paragraphs in the original, one here, since a footnote holds no paragraphs. The display (S₁) is set on its own line in the original, with its label at the left margin; a footnote holds no display, so it is set inline here with its label before it; the transformations x₁ = kx, f₁(x) = kf(x) are also a display in the original, set inline here. --><fn>La définition géométrique de la mesure permet non seulement de comparer deux ensembles égaux, mais aussi deux ensembles semblables. Le rapport des mesures de deux ensembles semblables de rapport <m>k</m> est <m>|k|</m>. C'est une condition qu'on aurait pu s'imposer <em>a priori;</em> il lui correspond pour le problème d'intégration la condition <m>S_1</m> (<m>S_1</m>) <m>\displaystyle\int_a^b f(x)\,dx = k\int_{\frac{a}{k}}^{\frac{b}{k}} f(kx)\,dx.</m> Les conditions <xref ref="ch7-eq-S" text="custom">S</xref> (<xref ref="ch7-p-condition-S" text="custom">p. 100</xref>) et <m>S_1</m> constituent ce qu'on peut appeler <em>la condition de similitude</em>, elles font connaître ce que devient une intégrale par les transformations <m>x_1 = kx</m>, <m>f_1(x) = kf(x)</m>. Peut-être pourrait-on remplacer la condition <xref ref="ch7-condition-6" text="custom">6</xref> par des conditions de cette nature.</fn>.
+        </p>
+
+        <!-- page 107 (PDF 121) -->
+        <p>
+            Soient <m>E_1</m>, <m>E_2</m>, <m>\dots</m> des ensembles mesurables, en nombre fini ou dénombrable, n'ayant deux à deux aucun point commun, et soit <m>E</m> l'ensemble somme.
+        </p>
+
+        <p>
+            On peut enfermer <m>E_i</m> dans une infinité dénombrable d'intervalles <m>\alpha_i</m> et <m>C_{AB}(E_i)</m> dans les intervalles <m>\beta_i</m> de manière que la mesure des parties communes aux <m>\alpha_i</m> et <m>\beta_i</m> soit égale à <m>\varepsilon_i</m>; les <m>\varepsilon_i</m> étant des nombres positifs choisis de manière que la série <m>\Sigma\varepsilon_i</m> soit convergente et de somme <m>\varepsilon</m>.
+        </p>
+
+        <p>
+            Soient <m>\alpha'_2</m>, <m>\beta'_2</m> les parties des <m>\alpha_2</m> et <m>\beta_2</m> qui sont contenues dans les intervalles <m>\beta_1</m>, soient <m>\alpha'_3</m>, <m>\beta'_3</m> les parties des <m>\alpha_3</m>, <m>\beta_3</m> qui sont contenues dans les <m>\beta'_2</m> et ainsi de suite. <m>E_i</m> est enfermé dans <m>\alpha'_i</m>. <m>E</m> est donc enfermé dans <m>\alpha_1 + \alpha'_2 + \dots</m>, sa mesure extérieure est donc au plus égale à la somme <m>m(\alpha_1) + m(\alpha'_2) + m(\alpha'_3) + \dots = s</m>; évaluons cette somme. On a évidemment
+            <md>
+                <!-- The sign before ε₁ prints as a long bar with only a trace of its upright stroke, and the "=" of the second line has lost its upper bar; the "+" before m(β'ᵢ) is likewise faint (600 dpi, PDF 121). Read as + and =. -->
+                <mrow>m(\alpha_1) + m(\beta_1) \amp = m(AB) + \varepsilon_1,</mrow>
+                <mrow>m(\alpha'_i) + m(\beta'_i) \amp = m(\beta'_{i-1}) + \varepsilon_i,</mrow>
+            </md>
+            et ceci suffit pour montrer que la série <m>s</m> est convergente; d'ailleurs on a
+            <md>
+                <mrow>m(E_i) \leqq m(\alpha'_i) \leqq m(\alpha_i) \leqq m(E_i) + \varepsilon_i,</mrow>
+            </md>
+            donc <m>s</m> est comprise entre <m>\Sigma\, m(E_i)</m> et <m>\Sigma\, m(E_i) + \varepsilon</m>. Cela donne
+            <md>
+                <mrow>m_e(E) \leqq \Sigma\, m(E_i).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le complémentaire de <m>E</m>, <m>C_{AB}(E)</m>, peut être enfermé dans <m>\beta'_i</m>; or <m>\beta'_i</m> a, en commun avec <m>\alpha_1 + \alpha'_2 + \alpha'_3 + \dots</m>, les intervalles <m>\alpha'_{i+1} + \alpha'_{i+2} + \dots</m>, plus une partie des intervalles communs à <m>\alpha_1</m>, <m>\beta_1</m>, une partie de ceux communs à <m>\alpha_2</m>, <m>\beta_2</m>, <m>\dots</m>, une partie de ceux communs à <m>\alpha_i</m>, <m>\beta_i</m>. <m>\beta'_i</m> a donc une mesure au plus égale à
+            <md>
+                <!-- The "+" before m(α'ᵢ₊₂) has a faint upright stroke (600 dpi, PDF 121). -->
+                <mrow>[m(AB) - s] + \varepsilon_1 + \varepsilon_2 + \dots + \varepsilon_i + m(\alpha'_{i+1}) + m(\alpha'_{i+2}) + \dots,</mrow>
+            </md>
+            et, par suite,
+            <md>
+                <mrow>m_e[C_{AB}(E)] \leqq m(AB) - \Sigma\, m(E_i),</mrow>
+            </md>
+            c'est-à-dire
+            <md>
+                <mrow>m_i(E) \geqq \Sigma\, m(E_i).</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'ensemble <m>E</m> est donc mesurable et de mesure <m>\Sigma\, m(E_i)</m>, la condition <xref ref="ch7-condition-2p" text="custom">2'</xref> est bien vérifiée.
+        </p>
+
+        <p>
+            L'ensemble des ensembles mesurables contient l'ensemble des
+            <!-- page 108 (PDF 122) -->
+            ensembles mesurables J, mais il est beaucoup plus vaste, comme on va le voir. On peut en effet, sans sortir de l'ensemble des ensembles mesurables, effectuer sur des ensembles mesurables les deux opérations suivantes&#xa0;:
+            <dl width="narrow">
+                <!-- Original: operation I. -->
+                <li xml:id="ch7-operation-1">
+                    <title>I.</title>
+                    <p>
+                        Faire la somme d'une infinité dénombrable d'ensembles;
+                    </p>
+                </li>
+                <!-- Original: operation II. -->
+                <li xml:id="ch7-operation-2">
+                    <title>II.</title>
+                    <p>
+                        Prendre la partie commune à tous les ensembles d'une famille contenant un nombre fini ou une infinité dénombrable d'ensembles.
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Pour le démontrer, remarquons d'abord que la seconde opération ne diffère pas essentiellement de la première, car si <m>E</m> est la partie commune à <m>E_1</m>, <m>E_2</m>, <m>\dots</m>, <m>C(E)</m> est la somme de <m>C(E_1)</m>, <m>C(E_2)</m>, <m>\dots</m>. Il suffit donc de s'occuper de la première; soit
+            <md>
+                <mrow>E = E_1 + E_2 + E_3 + \dots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si <m>E'_i</m> est l'ensemble des points de <m>E_i</m> ne faisant pas partie de <m>E_1 + E_2 + \dots + E_{i-1}</m>, on a
+            <md>
+                <mrow>E = E_1 + E'_2 + \dots.</mrow>
+            </md>
+            les termes de la somme étant sans point commun deux à deux. Or, il est facile de voir que <m>E'_2</m> est mesurable; en effet, enfermons <m>E_1</m> dans les intervalles <m>\alpha_1</m>, <m>C(E_1)</m> dans les intervalles <m>\beta_1</m>, <m>E_2</m> dans <m>\alpha_2</m>, <m>C(E_2)</m> dans <m>\beta_2</m> et soient <m>\varepsilon_1</m> et <m>\varepsilon_2</m> les longueurs des parties communes aux <m>\alpha_1</m> et <m>\beta_1</m> d'une part, aux <m>\alpha_2</m> et <m>\beta_2</m> d'autre part. Si <m>\alpha'_2</m> et <m>\beta'_2</m> sont les parties des <m>\alpha_2</m> et <m>\beta_2</m> communes aux <m>\beta_1</m>, <m>E'_2</m> peut être enfermé dans <m>\alpha'_2</m> et <m>C(E'_2)</m> dans <m>\alpha_1 + \beta'_2</m> et les parties communes à ces deux systèmes d'intervalles ont une mesure au plus égale à <m>\varepsilon_1 + \varepsilon_2</m>, donc <m>E'_2</m> est mesurable. De là résulte que
+            <md>
+                <mrow>E_1 + E_2 = E_1 + E'_2</mrow>
+            </md>
+            est mesurable, donc que <m>E'_3</m>, partie de <m>E_3</m> n'appartenant pas à l'ensemble mesurable <m>E_1 + E_2</m>, est mesurable et ainsi de suite. Tous les <m>E'_i</m> sont mesurables, <m>E</m> l'est<!-- Original: footnote 1, p. 108 --><fn>Si <m>E_1</m> contient <m>E_2</m>, on peut parler de leur différence <m>E_1 - E_2</m>. Cette différence est mesurable si <m>E_1</m> et <m>E_2</m> le sont, car elle est la partie commune à <m>E_1</m> et <m>C(E_2)</m>.</fn>.
+        </p>
+
+        <p>
+            Un intervalle étant un ensemble mesurable, en appliquant les
+            <!-- page 109 (PDF 123) -->
+            opérations <xref ref="ch7-operation-1" text="custom">I</xref> et <xref ref="ch7-operation-2" text="custom">II</xref> un nombre fini de fois à partir d'intervalles nous obtenons des ensembles mesurables; ce sont ceux-là que M. Borel avait nommés <em>ensembles mesurables,</em> appelons-les <em>ensembles mesurables</em> B. Ce sont les plus importants des ensembles mesurables: tandis que, pour un ensemble quelconque, nous pouvons seulement affirmer l'existence des deux nombres <m>m_e</m>, <m>m_i</m>, sans pouvoir dire quelle suite d'opérations il faut effectuer pour les calculer, il est facile d'avoir la mesure d'un ensemble mesurable B en suivant pas à pas la construction de cet ensemble. On se servira de la propriété <xref ref="ch7-condition-2p" text="custom">2'</xref> toutes les fois qu'on utilisera l'opération <xref ref="ch7-operation-1" text="custom">I</xref>; quand on se servira de l'opération <xref ref="ch7-operation-2" text="custom">II</xref>, on emploiera un théorème dont la démonstration est immédiate&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 109 (PDF 123), set off as a paragraph of its own; "E₁, E₂" and "Eᵢ" in roman capitals. -->
+        <theorem xml:id="ch7-theorem-partie-commune">
+            <statement>
+                <p>
+                    La mesure de la partie commune à des ensembles <m>E_1</m>, <m>E_2</m>, <m>\dots</m> est la limite de <m>m(E_i)</m> si chaque ensemble <m>E_i</m> contient tous ceux d'indice plus grand<!-- Original: footnote 1, p. 109; two paragraphs in the original, one here. --><fn>L'ensemble des ensembles mesurables B a la puissance du continu, il existe donc d'autres ensembles mesurables que les ensembles mesurables B; mais cela ne veut pas dire qu'il soit possible de définir un ensemble non mesurable B, c'est-à-dire de prononcer un nombre fini de mots caractérisant un et un seul ensemble non mesurable B. Nous ne rencontrerons jamais que des ensembles mesurables B. M. Borel avait indiqué (note 1, page 48 des <pubtitle>Leçons sur la théorie des fonctions</pubtitle>) les principes qui nous ont guidés dans la théorie de la mesure.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Les ensembles fermés sont mesurables B parce qu'ils sont les complémentaires d'ensembles formés des points intérieurs à un nombre fini ou à une infinité dénombrable d'intervalles. Soit <m>E</m> un tel ensemble, la mesure de son complémentaire est évidemment l'étendue intérieure de ce complémentaire, donc la mesure d'un ensemble fermé est son étendue extérieure. De là découle la propriété qui nous a servi&#xa0;: un ensemble fermé de mesure nulle est un groupe intégrable (p. 29<!-- XREF: page 29 (PDF 43), the closed sets of measure zero and the groupe intégrable, in ch2 -->).
+        </p>
+
+        <p xml:id="ch7-p-chiffres-periodiques">
+            Comme application de ces considérations théoriques, calculons la mesure de l'ensemble <m>E</m> des points de <m>(0, 1)</m> tels que la suite de leurs chiffres décimaux de rang impair soit périodique (p. 92<!-- XREF: page 92 (PDF 106), the function φ(x) of ch6 (defined p. 90, ch6-p-fonction-phi) said there to differ from zero only on a set of measure zero, in ch6-section-proprietes-derivees -->). Soit
+            <md>
+                <mrow>x = \frac{a_1}{10} + \frac{a_2}{10^2} + \frac{a_3}{10^3} + \dots</mrow>
+            </md>
+            <!-- page 110 (PDF 124) -->
+            un tel nombre, écrivons-le
+            <md>
+                <mrow>x = y + \frac{a_2}{10^2} + \frac{a_4}{10^4} + \frac{a_6}{10^6} + \dots = y + z.</mrow>
+            </md>
+            <m>y</m> est rationnel, l'ensemble des nombres <m>y</m> est dénombrable. A chaque nombre rationnel <m>y</m> correspond un ensemble de nombres <m>x</m> ayant même mesure que l'ensemble des nombres <m>z</m> dont les chiffres de rang impair sont nuls. Pour démontrer que <m>E</m> est mesurable et de mesure nulle, il suffit donc de démontrer que l'ensemble des nombres <m>z</m> jouit de cette propriété. Or cet ensemble s'obtient en enlevant de <m>(0, 1)</m> l'intervalle <m>\left(\frac{1}{10}, 1\right)</m>, puis de <m>\left(0, \frac{1}{10}\right)</m> les intervalles <m>\left(\frac{p}{10^2} + \frac{1}{10^3}, \frac{p + 1}{10^2}\right)</m>, où <m>p</m> est un entier inférieur à <m>10</m>, puis de chaque intervalle restant <m>\left(\frac{p}{10^2}, \frac{p}{10^2} + \frac{1}{10^3}\right)</m> les intervalles <m>\left(\frac{p}{10^2} + \frac{q}{10^4} + \frac{1}{10^5}, \frac{p}{10^2} + \frac{q + 1}{10^4}\right)</m>, et ainsi de suite. A chaque opération nous enlevons les <m>\frac{9}{10}</m> des intervalles qui restent. L'ensemble des <m>z</m> est donc mesurable B et de mesure nulle.
+        </p>
+    </section>
+
+    <!-- Original: III. — Les fonctions mesurables. (Section III, p. 110) -->
+    <section xml:id="ch7-section-fonctions-mesurables">
+        <title>Les fonctions mesurables</title>
+
+        <p>
+            Pour que les considérations précédentes nous permettent d'attacher une intégrale à une fonction <m>f(x)</m>, il faut que, si petit que soit <m>\varepsilon</m>, nous puissions trouver les nombres <m>l_i</m> (<xref ref="ch7-p-fonctions-psi" text="custom">p. 101</xref>) tels que, ou les fonctions <m>\psi_i</m> correspondantes, ou les <m>\Psi_i</m>, soient associées à des ensembles mesurables. Supposons que les ensembles correspondant aux <m>\psi_i</m> soient mesurables, et soient <m>\alpha</m> et <m>\beta</m> deux nombres quelconques. A un nombre <m>\varepsilon</m> correspond un certain système de nombres <m>l_i</m>; soit <m>l_p</m> le plus petit de ceux qui sont compris entre <m>\alpha</m> et <m>\beta</m> et <m>l_{p+q}</m> le plus grand. L'ensemble
+            <md>
+                <mrow>E(\psi_p = 1) + E(\psi_{p+1} = 1) + \dots + E(\psi_{p+q} = 1) = E(\varepsilon)</mrow>
+            </md>
+            est mesurable; or quand on donne à <m>\varepsilon</m> une suite de valeurs décroissantes tendant vers zéro <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\dots</m>, on a
+            <md>
+                <mrow>E[\alpha \lt f(x) \lt \beta] = E(\varepsilon_1) + E(\varepsilon_2) + \dots,</mrow>
+            </md>
+            <!-- As printed: "E[α < f(x) > β]", a misprint for E[α < f(x) < β] (PDF 124, last line; see transcription/conventions.md). -->
+            donc <m>E[\alpha \lt f(x) \gt \beta]</m> est mesurable.
+        </p>
+        <!-- page 111 (PDF 125) -->
+        <!-- Original: unnumbered italic definition, p. 111 (PDF 125), at the head of a paragraph that goes on in roman; the roman part follows here as a paragraph of its own. -->
+        <definition xml:id="ch7-definition-fonction-mesurable">
+            <statement>
+                <p>
+                    Nous dirons qu'une fonction bornée ou non est <term>mesurable</term> si, quels que soient <m>\alpha</m> et <m>\beta</m>, l'ensemble <m>E[\alpha \lt f(x) \lt \beta]</m> est mesurable.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Lorsqu'il en est ainsi l'ensemble <m>E[f(x) = \alpha]</m> est aussi mesurable, car il est la partie commune aux ensembles <m>E[\alpha - h \lt f(x) \lt \alpha + h]</m> quand <m>h</m> tend vers zéro. On verrait aussi que, pour qu'une fonction soit mesurable, il faut et il suffit que l'ensemble <m>E[\alpha \lt f(x)]</m> soit mesurable, quel que soit <m>\alpha</m>.
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 111 (PDF 125), at the head of a paragraph; the proof follows in roman in the same paragraph. -->
+        <theorem xml:id="ch7-theorem-somme-mesurables">
+            <statement>
+                <p>
+                    La somme de deux fonctions mesurables est une fonction mesurable.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Soient les deux fonctions mesurables <m>f_1</m> et <m>f_2</m>; à tout nombre <m>\varepsilon</m> faisons correspondre une division de leur intervalle de variation, fini ou non, à l'aide de nombres <m>l_i</m>, tels que <m>l_{i+1} - l_i</m> soit au plus égale à <m>\varepsilon</m>, et considérons les ensembles <m>E_{ij}</m> de valeurs de <m>x</m>, tels que l'on ait
+            <md>
+                <mrow>l_i \lt f_1(x), \qquad l_j \lt f_2(x), \qquad l_i + l_j \gt \alpha.</mrow>
+            </md>
+        </p>
+
+        <p>
+            La somme <m>E(\varepsilon)</m> des ensembles <m>E_{ij}</m> est mesurable, puisque chacun d'eux l'est; et si l'on donne à <m>\varepsilon</m> des valeurs <m>\varepsilon_i</m> tendant vers zéro, on a
+            <md>
+                <mrow>E[\alpha \lt f_1 + f_2] = E(\varepsilon_1) + E(\varepsilon_2) + \dots,</mrow>
+            </md>
+            donc <m>f_1 + f_2</m> est une fonction mesurable.
+        </p>
+
+        <p>
+            On démontrerait de même que l'on peut effectuer, sur des fonctions mesurables, toutes les opérations dont il a été parlé au sujet des fonctions intégrables (p. 30<!-- XREF: page 30 (PDF 44), the operations on integrable functions, in ch2 (Propriétés de l'intégrale) -->) sans cesser d'obtenir des fonctions mesurables. Mais il y a plus&#xa0;: <em>la limite d'une suite convergente de fonctions mesurables est une fonction mesurable;</em> si <m>f_n</m> tend vers <m>f</m>, l'ensemble <m>E[f(x) \gt \alpha]</m> est la somme des ensembles <m>E_n</m>, <m>E_n</m> étant la partie commune aux ensembles <m>E[f_n(x) \gt \alpha]</m>, <m>E[f_{n+1}(x) \gt \alpha]</m>, <m>\dots</m>, et tous ces ensembles sont mesurables si les fonctions <m>f_n</m> sont mesurables.
+        </p>
+
+        <p>
+            Appliquons ces résultats; les deux fonctions <m>f = \text{const.}</m>, <m>f = x</m> sont évidemment mesurables, donc tout polynome est mesurable. Toute fonction limite de polynomes est aussi mesurable&#xa0;: donc, d'après un théorème de Weierstrass, toute fonction continue est mesurable. Les fonctions discontinues limites de fonctions continues, que M. Baire appelle <em>fonctions de première classe,</em> sont mesurables. Les fonctions qui ne sont pas de première classe et qui sont limites de fonctions de première classe (M. Baire les
+            <!-- page 112 (PDF 126) -->
+            appelle <em>fonctions de seconde classe</em>) sont des fonctions mesurables.
+        </p>
+
+        <p>
+            Remarquons encore que les fonctions ainsi formées de proche en proche sont mesurables B, c'est-à-dire que les ensembles qui leur correspondent sont mesurables B; ce sont ces fonctions que nous rencontrerons uniquement<!-- Original: footnote 1, p. 112 --><fn>Je ne sais pas s'il est possible de nommer <em>une</em> fonction non mesurable B; je ne sais pas s'il existe des fonctions non mesurables.</fn>.
+        </p>
+
+        <p>
+            On peut souvent démontrer qu'une fonction est mesurable en se servant de la propriété suivante&#xa0;: si en faisant abstraction d'un ensemble de valeurs de <m>x</m> de mesure nulle, la fonction <m>f(x)</m> est continue, elle est mesurable. Car les points limites de l'ensemble <m>E[\alpha \leqq f(x)]</m> qui ne font pas partie de cet ensemble font nécessairement partie de l'ensemble de mesure nulle négligé, donc ils forment un ensemble de mesure nulle. L'ensemble <m>E[\alpha \leqq f(x)]</m>, étant fermé à un ensemble de mesure nulle près, est mesurable. On voit ainsi, en particulier, que toute fonction intégrable au sens de Riemann est mesurable; on voit aussi que la fonction <m>\chi(x)</m> de Dirichlet, qui est non intégrable, est mesurable.
+        </p>
+    </section>
+
+    <!-- Original: IV. — Définition analytique de l'intégrale. (Section IV, p. 112) -->
+    <section xml:id="ch7-section-definition-analytique">
+        <title>Définition analytique de l'intégrale</title>
+
+        <p>
+            Définissons maintenant l'intégrale d'une fonction mesurable bornée en supposant l'intervalle d'intégration <m>(a, b)</m> positif. Nous savons que, s'il s'agit d'une fonction <m>\psi</m>, cette intégrale est
+            <md>
+                <mrow>m[E(\psi = 1)],</mrow>
+            </md>
+            et que, s'il s'agit d'une fonction <m>f(x)</m> quelconque, l'intégrale doit être la limite commune des intégrales de <m>\varphi</m> et <m>\Phi</m> (<xref ref="ch7-p-fonctions-psi" text="custom">p. 101</xref>) quand le maximum de <m>l_{i+1} - l_i</m> tend vers zéro. D'après les conditions du problème d'intégration, ces intégrales sont
+            <md>
+                <mrow>\sigma \amp = \sum_{i=0}^{i=n} l_i\bigl(m\{E[f(x) = l_i]\} + m\{E[l_i \lt f(x) \lt l_{i+1}]\}\bigr),</mrow>
+                <mrow>\Sigma \amp = \sum_{i=1}^{i=n} l_i\bigl(m\{E[l_{i-1} \lt f(x) \lt l_i]\} + m\{E[f(x) = l_i]\}\bigr).</mrow>
+            </md>
+        </p>
+
+        <!-- page 113 (PDF 127) -->
+        <p>
+            Nous savons déjà que ces deux nombres diffèrent de moins de <m>\varepsilon(b - a)</m> parce que <m>\Phi - \varphi</m> est inférieure à <m>\varepsilon</m>. Si nous faisons tendre <m>\varepsilon</m> vers zéro, en intercalant entre les <m>l_i</m> de nouveaux nombres, alors <m>\sigma</m> croît, <m>\Sigma</m> décroît, <m>\Sigma - \sigma</m> tend vers zéro; donc <m>\sigma</m> et <m>\Sigma</m> ont une même limite.
+        </p>
+
+        <p>
+            <!-- As printed: "soient σ''₂, Σ'₂", with one prime on Σ, where σ''₁, Σ''₁ and the inequalities that follow have two (600 dpi, PDF 127). -->
+            Soient <m>\sigma_1</m>, <m>\Sigma_1</m>; <m>\sigma_2</m>, <m>\Sigma_2</m>; <m>\dots</m> les sommes obtenues par ce procédé; soient <m>\sigma'_1</m>, <m>\Sigma'_1</m>; <m>\sigma'_2</m>, <m>\Sigma'_2</m>; <m>\dots</m> les sommes obtenues en faisant tendre <m>\varepsilon</m> vers zéro d'une autre manière<!-- Original: footnote 1, p. 113 --><fn>Les <m>l_i</m> qui donnent <m>\sigma'_p</m> et <m>\Sigma'_p</m> ne contiennent pas nécessairement ceux qui ont donné <m>\sigma'_{p-1}</m> et <m>\Sigma'_{p-1}</m>, tandis que les <m>l_i</m> donnant <m>\sigma_p</m> et <m>\Sigma_p</m> contiennent les <m>l_i</m> relatifs à <m>\sigma_{p-1}</m> et <m>\Sigma_{p-1}</m>.</fn>; soient <m>\sigma''_1</m>, <m>\Sigma''_1</m> les sommes obtenues en réunissant les nombres <m>l_i</m> donnant <m>\sigma_1</m>, <m>\Sigma_1</m> et <m>\sigma'_1</m>, <m>\Sigma'_1</m>; soient <m>\sigma''_2</m>, <m>\Sigma'_2</m> celles obtenues en réunissant les <m>l_i</m> donnant <m>\sigma_2</m>, <m>\Sigma_2</m>; <m>\sigma'_1</m>, <m>\Sigma'_1</m>; <m>\sigma'_2</m>, <m>\Sigma'_2</m>; et ainsi de suite. On a évidemment
+            <md>
+                <mrow>\sigma_i \amp \leqq \sigma''_i \leqq \Sigma''_i \leqq \Sigma_i,</mrow>
+                <mrow>\sigma'_i \amp \leqq \sigma''_i \leqq \Sigma''_i \leqq \Sigma'_i;</mrow>
+            </md>
+            la seconde de ces inégalités montre que <m>\sigma'_i</m> et <m>\Sigma'_i</m> ont la même limite que <m>\sigma''_i</m> et <m>\Sigma''_i</m>, car nous savons que <m>\sigma''_i</m> et <m>\Sigma''_i</m> ont une limite et que <m>\Sigma'_i - \sigma'_i</m> tend vers zéro. La première montre que cette limite est aussi celle de <m>\sigma_i</m> et <m>\Sigma_i</m>.
+        </p>
+
+        <p>
+            La valeur de l'intégrale est donc indépendante de la manière dont le maximum de <m>l_{i+1} - l_i</m> tend vers zéro.
+        </p>
+
+        <p>
+            Nous complétons cette définition en posant
+            <md>
+                <mrow>\int_a^b f(x)\,dx = -\int_b^a f(x)\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il reste à voir si l'intégrale satisfait bien aux conditions du problème d'intégration<!-- Original: footnote 2, p. 113 --><fn>Pour le cas où il existerait des fonctions non mesurables, il faut ajouter qu'on s'astreint à la considération des seules fonctions mesurables.</fn>; il nous suffit évidemment d'examiner les conditions <xref ref="ch7-condition-3" text="custom">3</xref> et <xref ref="ch7-condition-6" text="custom">6</xref>.
+        </p>
+
+        <p>
+            Lorsque l'on additionne deux fonctions ne prenant chacune qu'un nombre fini de valeurs différentes, comme les fonctions <m>\varphi</m> et <m>\Phi</m> de la <xref ref="ch7-p-fonctions-psi" text="custom">page 101</xref>, la condition <xref ref="ch7-condition-3" text="custom">3</xref> est évidemment vérifiée. Soient maintenant <m>f_1</m> et <m>f_2</m> deux fonctions mesurables bornées; nous savons que <m>f_1</m> et <m>f_2</m> diffèrent de moins de <m>\varepsilon</m> de deux fonctions <m>\varphi_1</m>
+            <!-- page 114 (PDF 128) -->
+            et <m>\varphi_2</m> de la nature de celles dont il vient d'être parlé, donc <m>f_1 + f_2</m> diffère de moins de <m>2\varepsilon</m> de <m>\varphi_1 + \varphi_2</m>; <m>\int_a^b (f_1 + f_2)\,dx</m> diffère de moins de <m>2\varepsilon|b - a|</m> de <m>\int_a^b (\varphi_1 + \varphi_2)\,dx = \int_a^b \varphi_1\,dx + \int_a^b \varphi_2\,dx</m>, c'est-à-dire de moins de <m>4\varepsilon|b - a|</m> de <m>\int_a^b f_1\,dx + \int_a^b f_2\,dx</m>. La condition <xref ref="ch7-condition-3" text="custom">3</xref> est donc bien remplie.
+        </p>
+
+        <p>
+            La condition <xref ref="ch7-condition-6" text="custom">6</xref> est aussi remplie, car on a la propriété suivante&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 114 (PDF 128), set off as a paragraph of its own. -->
+        <theorem xml:id="ch7-theorem-convergence-bornee">
+            <statement>
+                <p>
+                    Si les fonctions mesurables <m>f_n(x)</m>, bornées dans leur ensemble, c'est-à-dire quels que soient <m>n</m> et <m>x</m>, ont une limite <m>f(x)</m>, l'intégrale de <m>f_n(x)</m> tend vers celle de <m>f(x)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            En effet, nous savons que <m>f(x)</m> est intégrable; évaluons
+            <md>
+                <mrow>\int_a^b [f(x) - f_n(x)]\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si l'on a toujours <m>|f_n(x)| \lt M</m> et si <m>f - f_n</m> est inférieure à <m>\varepsilon</m> dans <m>E_n</m>, <m>f - f_n</m>, étant inférieure à la fonction égale à <m>\varepsilon</m> dans <m>E_n</m> et à <m>M</m> dans <m>C(E_n)</m>, a une intégrale au plus égale en module à
+            <md>
+                <mrow>\varepsilon\, m(E_n) + M\, m[C(E_n)].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Mais <m>\varepsilon</m> est quelconque, et <m>m[C(E_n)]</m> tend vers zéro avec <m>\frac{1}{n}</m> parce qu'il n'y a aucun point commun à tous les <m>E_n</m>, donc
+            <md>
+                <mrow>\int_a^b (f - f_n)\,dx</mrow>
+            </md>
+            tend vers zéro. La propriété est démontrée<!-- Original: footnote 1, p. 114 --><fn>M. Osgood, dans un Mémoire de l'<pubtitle>American Journal</pubtitle>, 1897, <pubtitle>On the non-uniform convergence</pubtitle>, a démontré le cas particulier de ce théorème dans lequel <m>f</m> et les <m>f_n</m> sont continues. La méthode de M. Osgood est tout à fait différente de celle du texte.</fn>.
+        </p>
+
+        <p>
+            Une autre forme de ce théorème est la suivante&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 114 (PDF 128), set off as a paragraph of its own; "M" in roman. -->
+        <theorem xml:id="ch7-theorem-series-terme-a-terme">
+            <statement>
+                <p>
+                    Si tous les restes d'une série de fonctions mesurables sont en module inférieurs à un nombre fixe <m>M</m>, la série est intégrable terme à terme.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Les définitions et les résultats précédents peuvent être étendus
+            <!-- page 115 (PDF 129) -->
+            à certaines fonctions non bornées. Soit <m>f(x)</m> une fonction mesurable non bornée. Choisissons des nombres <m>\dots</m>, <m>l_{-2}</m>, <m>l_{-1}</m>, <m>l_0</m>, <m>l_1</m>, <m>l_2</m>, <m>\dots</m>, en nombre infini, échelonnés de <m>-\infty</m> à <m>+\infty</m> et tels que <m>l_{i+1} - l_i</m> soit toujours inférieur à <m>\varepsilon</m>. Nous pouvons former les deux séries
+            <md>
+                <!-- As printed: the upper limit of the first sum is "−∞" (390 dpi, PDF 129); the second sum has +∞. -->
+                <mrow>\sigma \amp = \sum_{-\infty}^{-\infty} l_i\, m\{E[l_i \leqq f(x) \lt l_{i+1}]\},</mrow>
+                <mrow>\Sigma \amp = \sum_{-\infty}^{+\infty} l_i\, m\{E[l_{i-1} \lt f(x) \leqq l_i]\}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            En reprenant les raisonnements précédents, on voit immédiatement que, si l'une d'elles est convergente, et par suite absolument convergente, l'autre l'est aussi et que, dans ces conditions, <m>\sigma</m> et <m>\Sigma</m> tendent vers une limite bien déterminée quand le maximum de <m>l_{i+1} - l_i</m> tend vers zéro d'une manière quelconque. Cette limite est, par définition, l'intégrale de <m>f(x)</m> dans l'intervalle positif d'intégration; on passe de là à l'intervalle négatif comme précédemment.
+        </p>
+
+        <p xml:id="ch7-p-fonctions-sommables">
+            Nous appellerons <term>fonctions sommables</term> les fonctions auxquelles s'applique la définition constructive de l'intégrale ainsi complétée<!-- Original: footnote 1, p. 115 --><fn>Je m'écarte ici du langage adopté dans ma Thèse où j'appelais <em>fonctions sommables</em> celles que j'appelle maintenant <em>mesurables</em>. Avec les conventions du texte, le mot <em>sommable</em> joue dans la théorie de l'intégrale le même rôle que le mot <em>intégrable</em> dans l'intégration riemannienne.</fn>. Toute fonction mesurable bornée est sommable.
+        </p>
+
+        <p>
+            Les raisonnements employés montrent que le problème d'intégration est possible et d'une seule manière, si on le pose pour les fonctions sommables.
+        </p>
+
+        <p>
+            On ne connaît aucune fonction bornée non sommable, il est facile au contraire de citer des fonctions non bornées non sommables. La fonction nulle pour <m>x = 0</m> et égale à
+            <md>
+                <mrow>\left(x^2\sin\frac{1}{x^2}\right)' = 2x\sin\frac{1}{x^2} - \frac{2}{x}\cos\frac{1}{x^2}</mrow>
+            </md>
+            en est un exemple; cependant cette fonction peut être intégrée par les méthodes de Cauchy et Dirichlet développées au <xref ref="ch1" text="custom">Chapitre I</xref>. On pourra, dans certains cas, appliquer ces méthodes aux fonctions
+            <!-- page 116 (PDF 130); the word "fonctions" is divided across the page turn. -->
+            non sommables pour définir leur intégrale; je n'insisterai pas sur cette généralisation.
+        </p>
+
+        <p>
+            Voici une dernière définition; si une fonction <m>f(x)</m> est définie dans un ensemble <m>E</m>, nous dirons qu'elle est sommable dans <m>E</m> si la fonction <m>f_1</m>, égale à <m>f</m> pour les points de <m>E</m> et à <m>0</m> pour les points de <m>C_{AB}(E)</m>, a une intégrale dans <m>AB</m>, qui sera, par définition, l'intégrale de <m>f</m> sur <m>E</m>. Donc, si un ensemble <m>E</m> est la somme d'un nombre fini ou d'une infinité dénombrable d'ensembles mesurables <m>E_i</m>, sans point commun deux à deux, on a
+            <md>
+                <mrow>\int_E = \int_{E_1} + \int_{E_2} + \dots;</mrow>
+            </md>
+            <!-- A blot covers the b of "sommable" in "fonction sommable quelconque" (PDF 130). -->
+            cela est évident si la fonction sommable considérée est bornée; on le démontrera sans peine pour une fonction sommable quelconque.
+        </p>
+    </section>
+
+    <!-- Original: V. — Définition géométrique de l'intégrale. (Section V, p. 116) -->
+    <section xml:id="ch7-section-definition-geometrique">
+        <title>Définition géométrique de l'intégrale</title>
+
+        <p>
+            La définition constructive de l'intégrale à laquelle nous venons d'arriver est analogue à la définition développée au <xref ref="ch2" text="custom">Chapitre II</xref>; seulement, pour calculer une valeur approchée de l'intégrale, au lieu de se donner comme dans ce Chapitre une division de l'intervalle de variation de <m>x</m>, nous nous sommes donné une division de l'intervalle de variation de <m>f(x)</m>. Recherchons maintenant s'il est possible d'obtenir une définition analogue à celle du <xref ref="ch3" text="custom">Chapitre III</xref>.
+        </p>
+
+        <p>
+            Cela suppose résolu le problème de la mesure des ensembles formés de points dans un plan, problème que l'on pose comme pour le cas de la droite, la condition <xref ref="ch7-condition-3p" text="custom">3'</xref> devenant&#xa0;: <em>la mesure de l'ensemble des points dont les coordonnées vérifient les inégalités</em>
+            <md>
+                <mrow>0 \leqq x \leqq 1, \qquad 0 \leqq y \leqq 1,</mrow>
+            </md>
+            <em>est</em> <m>1</m>.
+        </p>
+
+        <p>
+            On démontrera facilement que la mesure d'un carré est son aire, au sens élémentaire du mot. De là on déduira que la mesure d'un ensemble quelconque est comprise entre sa mesure extérieure et sa mesure intérieure, mesures qu'on définira comme dans le cas de la droite, les carrés remplaçant les intervalles.
+        </p>
+
+        <p>
+            Pour démontrer que la mesure intérieure ne surpasse jamais la
+            <!-- page 117 (PDF 131) -->
+            mesure extérieure, il faudra démontrer qu'un carré <m>C</m> ne peut être couvert à l'aide d'un nombre fini de carrés <m>c_i</m> que si la somme des aires des <m>c_i</m> est au moins égale à l'aire de <m>C</m>, ce que l'on peut faire élémentairement<!-- Original: footnote 1, p. 117 --><fn>Pour cette question et pour tout ce qui concerne la mesure des polygones, on consultera avec intérêt la Note D de la <pubtitle>Géométrie élémentaire</pubtitle> de M. Hadamard.</fn>; puis il faudra démontrer le théorème de M. Borel lorsqu'on remplace dans son énoncé le mot <em>intervalle</em> par le mot <em>carré</em> ou le mot <em>domaine</em>.
+        </p>
+
+        <p>
+            La démonstration peut se faire comme pour le cas de la droite, mais je veux à cette occasion indiquer comment on peut employer la courbe de M. Peano et les autres courbes analogues (p. 44<!-- XREF: page 44 (PDF 58), Peano's curve, in ch3-section-mesure-ensembles -->). Soit le domaine <m>D</m> dont tout point (ainsi que les points frontières) est intérieur à l'un des domaines <m>\Delta</m>. Nous pouvons définir, à l'aide d'un paramètre <m>t</m> variant de <m>0</m> à <m>1</m>, une courbe <m>C</m> qui remplit le domaine <m>D</m> et qui ne passe par aucun point extérieur<!-- Original: footnote 2, p. 117 --><fn>On pourra pour cela établir une correspondance biunivoque et continue entre les points d'un carré et ceux du domaine <m>D</m>, puis prendre pour courbe <m>C</m> celle qui correspond à la courbe de Peano remplissant le carré.</fn>. Chaque domaine <m>\Delta</m> découpe sur <m>C</m> des arcs correspondant à certains intervalles de variation pour <m>t</m>, soient <m>\delta</m> ces intervalles. Un domaine <m>\Delta</m> peut d'ailleurs avoir des points de sa frontière communs avec <m>C</m>, ces points ne formant pas d'intervalles; nous négligeons ces points et nous ne nous occupons que des intervalles. <m>(0, 1)</m> est évidemment couvert avec les <m>\delta</m>, donc avec un nombre fini d'entre eux, d'après le théorème de M. Borel pour le cas de la droite, et, par suite, <m>D</m> est couvert avec les <m>\Delta</m> en nombre fini qui correspondent à ces <m>\delta</m>.
+        </p>
+
+        <p>
+            Cette propriété démontrée, la suite des raisonnements et des définitions se poursuit comme dans le cas de la droite, les intervalles étant toujours remplacés par des carrés. Comme dans le cas de la droite on définit les ensembles mesurables, les ensembles mesurables B, et l'on démontre à leur sujet les mêmes propriétés.
+        </p>
+
+        <p>
+            Il ne faut pas confondre la mesure des ensembles de points dans le plan avec celle des ensembles de points d'une droite; nous les distinguerons lorsqu'il y aura doute en les qualifiant <em>mesure superficielle <m>m_s</m></em> et <em>mesure linéaire <m>m_l</m></em><!-- Original: footnote 3, pp. 117-118 --><fn>Ces définitions permettent de définir les fonctions mesurables de deux variables et les intégrales doubles relatives à ces fonctions. Je ne m'occuperai ni <!-- footnote continues on p. 118 (PDF 132) -->de ces questions ni de quelques autres qu'on peut y rattacher, comme l'intégration par partie et l'intégration sous le signe somme.</fn>.
+        </p>
+
+        <!-- page 118 (PDF 132) -->
+        <p>
+            Arrivons à la définition de l'intégrale.
+        </p>
+
+        <p>
+            A toute fonction bornée <m>f(x)</m> nous avons attaché deux ensembles de points <m>E_1[f(x)]</m>, <m>E_2[f(x)]</m> (Chap. III, p. 46<!-- XREF: page 46 (PDF 60), the sets E₁[f(x)] and E₂[f(x)] attached to a bounded function, in ch3 (Définition de l'intégrale) -->); par analogie avec ce qui a été fait précédemment, il est naturel d'appeler <em>intégrale de la fonction <m>f</m></em> la quantité
+            <md>
+                <mrow>I = m_s[E_1(f)] - m_s[E_2(f)].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Étudions dans quels cas cette définition s'applique; nous allons démontrer que c'est lorsque la fonction <m>f</m> est mesurable et seulement dans ce cas. Pour cela il suffira évidemment de le démontrer pour la fonction <m>\varphi(x)</m> égale à <m>f(x)</m> quand <m>f(x)</m> n'est pas négative, et nulle quand <m>f(x)</m> est négative; c'est de cette fonction <m>\varphi(x)</m> que nous allons nous occuper.
+        </p>
+
+        <p>
+            Quand on fait décroître <m>\alpha</m>, l'ensemble <m>E(\varphi \geqq \alpha)</m> ne perd aucun point, de là on déduit que <m>m_{l,i}[E(\varphi \geqq \alpha)]</m> et <m>m_{l,e}[E(\varphi \geqq \alpha)]</m> sont des fonctions non croissantes. De plus, <m>E(\varphi \geqq \alpha)</m> est l'ensemble des points qui appartiennent à tous les <m>E(\varphi \geqq \alpha - h)</m>; de là on déduit que <m>m_{l,i}[E(\varphi \geqq \alpha)]</m> et <m>m_{l,e}[E(\varphi \geqq \alpha)]</m> sont des fonctions de <m>\alpha</m> continues à gauche. Ceci posé, supposons que l'on ait
+            <md>
+                <mrow>m_{l,e}[E(\varphi \geqq \alpha)] \gt m_{l,i}[E(\varphi \geqq \alpha)] + \varepsilon,</mrow>
+            </md>
+            alors il en sera encore de même dans tout un certain intervalle <m>(\alpha - h, \alpha)</m>. Considérons la partie <m>E</m> de <m>E(\varphi)</m> comprise entre <m>y = \alpha - h</m> et <m>y = \alpha</m>. Enfermons les points de <m>E</m> dans des carrés <m>A</m>, les points de <m>C(E)</m> dans des carrés <m>B</m>; on peut supposer les <m>A</m> et <m>B</m> de côtés parallèles à <m>ox</m> et <m>oy</m>. Ils ont en commun des rectangles <m>C</m> dont la somme des aires est au moins <m>m_{s,e}(E) - m_{s,i}(E)</m> et en diffère aussi peu que l'on veut. La section des carrés <m>A</m> par la droite <m>y = K</m> est composée d'intervalles <m>a</m> qui enferment <m>E[\varphi(x) \geqq K]</m>, celle des carrés <m>B</m> est composée d'intervalles <m>b</m> qui enferment <m>C\{E[\varphi(x) \geqq K]\}</m>, celle des rectangles <m>C</m> est formée des parties <m>c</m> communes aux <m>a</m> et <m>b</m>; on a donc
+            <md>
+                <mrow>m_l(c) \geqq m_{l,e}\{E[\varphi(x) \geqq K]\} - m_{l,i}\{E[\varphi(x) \geqq K]\}.</mrow>
+            </md>
+            <m>m_l(c)</m> est donc supérieure à <m>\varepsilon</m> quand <m>K</m> varie de <m>\alpha - h</m> à <m>\alpha</m>, et
+            <!-- page 119 (PDF 133) -->
+            <m>m_{s,e}(E) - m_{s,i}E</m> est au moins égale à <m>\varepsilon h</m>. <m>E</m> et par suite <m>E(\varphi)</m> n'est donc mesurable que si <m>\varphi</m> est mesurable.
+        </p>
+
+        <p>
+            Supposons que <m>\varphi</m> bornée soit mesurable et partageons l'intervalle de variation de <m>\varphi</m> à l'aide de nombres <m>l_i</m>. Soit <m>E</m> la partie de <m>E(\varphi)</m> comprise entre <m>l_{i-1}</m> et <m>l_i</m>, nous allons évaluer sa mesure. Enfermons dans des intervalles <m>a</m> les points de <m>E(\varphi \geqq l_i)</m> et ceux de <m>C[E(\varphi \geqq l_i)]</m> dans des intervalles <m>b</m>, soient <m>c</m> les intervalles faisant partie des <m>a</m> et des <m>b</m>. Considérons l'ensemble <m>\mathcal{A}</m> des points dont les abscisses sont points de <m>a</m> et dont les ordonnées sont comprises entre <m>l_{i-1}</m> et <m>l_i</m>; soit <m>\mathcal{C}</m> l'ensemble analogue relatif à <m>c</m>. L'ensemble <m>\mathcal{A} - \mathcal{C}</m> étant contenu dans <m>E</m>, on a
+            <md>
+                <mrow>m_{s,i}(E) \geqq m_s(\mathcal{A}) - m_s(\mathcal{C}) = (l_i - l_{i-1})[m_l(a) - m_l(c)],</mrow>
+            </md>
+            de là on déduit
+            <md>
+                <mrow>m_{s,i}(E) \geqq (l_i - l_{i-1})\, m_l[E(\varphi \geqq l_i)].</mrow>
+            </md>
+        </p>
+
+        <p>
+            En faisant la somme de toutes les inégalités analogues, on a
+            <md>
+                <!-- UNREADABLE: PDF page 133, the sign after m_{s,i}[E(φ)] is broken: only its lower bar is printed (600 dpi). Supplied as ≧, the sign of the inequalities being added and the mirror of the ≦ in the next display. -->
+                <mrow>m_{s,i}[E(\varphi)] \geqq \Sigma\, l_i\, m_l[E(l_i \leqq \varphi \lt l_{i+1})] = \sigma.</mrow>
+            </md>
+        </p>
+
+        <p>
+            En raisonnant d'une façon analogue, on voit que
+            <md>
+                <mrow>m_{s,e}[E(\varphi)] \leqq \Sigma\, l_i\, m_l[E(l_{i-1} \lt \varphi \leqq l_i)] = \Sigma.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous avons démontré que les deux quantités <m>\sigma</m> et <m>\Sigma</m> tendent vers une même limite quand le maximum de <m>l_{i+1} - l_i</m> tend vers zéro, donc <m>E(\varphi)</m> est mesurable et l'on retrouve la définition de l'intégrale déjà donnée.
+        </p>
+
+        <p>
+            Nous appellerons <term>intégrale indéfinie</term> de <m>f(x)</m> l'une quelconque des fonctions
+            <md>
+                <mrow>F(x) = \int_0^x f(x)\,dx + K.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 119 (PDF 133), at the head of a paragraph; the proof follows in roman in the same paragraph. -->
+        <theorem xml:id="ch7-theorem-integrales-continues">
+            <statement>
+                <p>
+                    Les intégrales indéfinies sont des fonctions continues.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Si <m>f(x)</m> est une fonction bornée, cela est évident. Supposons ensuite <m>f(x)</m> sommable mais non bornée, alors on peut trouver <m>\alpha</m> assez grand pour que les intégrales de <m>f(x)</m> dans les deux ensembles <m>E(f \gt \alpha)</m>, <m>E(f \lt -\alpha)</m> soient toutes deux inférieures en module à <m>\varepsilon</m>. Posons <m>f = f_1 + f_2</m>, <m>f_1</m> étant nulle pour les deux ensembles <m>E(f \gt \alpha)</m>, <m>E(f \lt -\alpha)</m> et <m>f_2</m> étant nulle pour <m>E(-\alpha \leqq f \leqq \alpha)</m>. Alors l'intégrale indéfinie de <m>f_1</m> est une fonction continue; l'intégrale
+            <!-- page 120 (PDF 134); the word "intégrale" is divided across the page turn. -->
+            de <m>f_2</m> dans tout intervalle étant <m>2\varepsilon</m> au plus, autour d'un point quelconque <m>x_0</m>, on peut donc trouver un intervalle dans lequel l'accroissement de <m>F(x)</m> soit au plus <m>3\varepsilon</m>, ce qui prouve que <m>F(x)</m> est continue.
+        </p>
+
+        <p>
+            Si <m>f(x)</m> est sommable, <m>|f(x)|</m> l'est aussi et, dans tout intervalle, l'intégrale indéfinie de <m>f(x)</m> subit un accroissement en module inférieur à celui de l'intégrale indéfinie de <m>|f(x)|</m>; cette dernière intégrale étant croissante, <em>toute intégrale indéfinie est à variation bornée.</em>
+        </p>
+
+        <p>
+            Les propositions trouvées au <xref ref="ch5" text="custom">Chapitre V</xref> (p. 69<!-- XREF: page 69 (PDF 83), the bounds of the derived numbers of an indefinite integral by the maxima and minima of f, in ch5 (Les nombres dérivés) -->) relativement à la limitation des nombres dérivés de <m>F(x)</m> à l'aide des maxima et des minima de <m>f(x)</m> sont encore exactes; elles se démontrent de même<!-- Original: footnote 1, p. 120 --><fn>Seulement on peut maintenant se servir des maxima et minima obtenus en négligeant les ensembles de mesure nulle, car si l'on modifie la valeur d'une fonction aux points d'un tel ensemble, on ne modifie pas l'intégrale de cette fonction.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: VI. — La recherche des fonctions primitives. (Section VI, p. 120) -->
+    <section xml:id="ch7-section-recherche-primitives">
+        <title>La recherche des fonctions primitives</title>
+
+        <p>
+            Occupons-nous de la recherche des fonctions primitives. Soit <m>\mathcal{F}(x)</m> une fonction ayant une dérivée <m>f(x)</m>, nous savons que <m>f(x)</m> est mesurable, car c'est une fonction de première classe. Supposons que <m>f(x)</m> soit bornée, alors <m>r[\mathcal{F}(x), x, x + h]</m> est aussi borné, quels que soient <m>x</m> et <m>h</m>. Et puisque <m>f(x)</m> est la limite pour <m>h = 0</m> de <m>r[\mathcal{F}(x), x, x + h]</m> on peut écrire, d'après un théorème énoncé à la <xref ref="ch7-theorem-convergence-bornee" text="custom">page 114</xref>,
+            <md>
+                <mrow>\int_0^x f(x)\,dx = \lim_{h=0}\frac{\displaystyle\int_0^x [\mathcal{F}(x + h) - \mathcal{F}(x)]\,dx}{h} = \mathcal{F}(x) - \mathcal{F}(0),</mrow>
+            </md>
+            car <m>\mathcal{F}(x)</m> est une fonction continue.
+        </p>
+
+        <p>
+            Donc <em>les intégrales indéfinies d'une fonction dérivée bornée sont ses fonctions primitives.</em> Nous avons résolu le problème fondamental du calcul intégral pour les fonctions bornées. De plus, nous avons un procédé régulier de calcul permettant de reconnaître si une fonction bornée est ou non une dérivée<!-- Original: footnote 2, p. 120; the mark in the text is (²), but the note at the foot of the page is printed (¹) (600 dpi, PDF 134). --><fn><em>Comparez</em> avec la page 82<!-- XREF: page 82 (PDF 96), the regular procedure for recognizing whether a function is an exact derivative, in ch5 (L'intégration riemannienne considérée comme l'opération inverse de la dérivation) -->.</fn>.
+        </p>
+
+        <!-- page 121 (PDF 135) -->
+        <p>
+            Pour aller plus loin, démontrons que les nombres dérivés sont mesurables et même mesurables B. Considérons pour cela une suite de fonctions <m>u_1</m>, <m>u_2</m>, <m>\dots</m>, et les fonctions <m>\overline{u}</m>, <m>\underline{u}</m> égales, pour chaque valeur de <m>x</m>, à la plus grande et à la plus petite des limites des <m>u_n</m>; ce sont les <em>enveloppes d'indétermination</em> de la limite des <m>u</m>. Voici comment on peut obtenir l'enveloppe supérieure <m>\overline{u}</m>; <m>v_i</m> est la fonction qui, pour chaque valeur de <m>x</m>, est égale à la plus grande des fonctions <m>u_1</m>, <m>u_2</m>, <m>\dots</m>, <m>u_i</m>; <m>w_i</m> est la limite de la suite croissante <m>v_i</m>, <m>v_{i+1}</m>, <m>v_{i+2}</m>, <m>\dots</m>; <m>\overline{u}</m> est la limite de la suite décroissante <m>w_1</m>, <m>w_2</m>, <m>\dots</m>. Si les <m>u_i</m> sont des fonctions continues, il en est de même des <m>v_i</m>, les <m>w_i</m> sont donc au plus de première classe et <m>\overline{u}</m> au plus de seconde classe<!-- Original: footnote 1, p. 121 --><fn>Le même raisonnement montre que si les <m>u_i</m> sont mesurables, <m>\overline{u}</m> l'est aussi.</fn>. Un raisonnement analogue s'applique à <m>\underline{u}</m>.
+        </p>
+
+        <p>
+            La définition des enveloppes d'indétermination aurait pu être donnée par une fonction <m>g(x, h)</m>, où <m>h</m> est un paramètre remplaçant l'indice de la fonction <m>u_i</m>. L'un des nombres dérivés de <m>f(x)</m> est l'une des enveloppes d'indétermination de <m>r[f(x), x, x + h]</m>, quand on fait tendre <m>h</m> vers zéro, par valeurs de signe déterminé. Mais <m>r[f(x), x, x + h]</m> étant continue en <m>(x, h)</m> pour <m>h \neq 0</m>, on peut, pour la recherche de ces enveloppes, remplacer l'infinité non dénombrable des valeurs de <m>h</m> par une suite de valeurs de <m>h</m> tendant vers zéro et convenablement choisies. Les nombres dérivés sont donc au plus de seconde classe.
+        </p>
+
+        <p xml:id="ch7-p-nombre-derive-sommable">
+            Ceci posé, soit <m>\Lambda</m> le nombre dérivé supérieur à droite de <m>f(x)</m>, nous le supposons fini. Prenons arbitrairement des nombres <m>l_n</m> échelonnés de <m>-\infty</m> à <m>+\infty</m> quand <m>n</m> parcourt la suite des nombres entiers de <m>-\infty</m> à <m>+\infty</m>, et supposons que <m>l_{n+1} - l_n</m> ne surpasse jamais <m>\varepsilon</m>. Prenons des nombres positifs <m>a_n</m>, tels que <m>\sum_{-\infty}^{+\infty} a_n|l_n|</m> soit inférieure à <m>\varepsilon</m>. Désignons, pour abréger, <m>E(l_n \lt \Lambda \leqq l_{n+1})</m> par <m>e_n</m>, et rangeons les <m>e_n</m> en suite simplement infinie <m>e_{n_1}</m>, <m>e_{n_2}</m>, <m>\dots</m>. Enfermons <m>e_{n_1}</m> dans des intervalles <m>A_{n_1}</m> et <m>C(e_{n_1})</m> dans des intervalles <m>I_{n_1}</m> choisis de manière que la somme de leurs parties communes soit au plus <m>a_{n_1}</m>. Enfermons <m>e_{n_2}</m> dans des intervalles <m>A_{n_2}</m> et <m>C(e_{n_1} + e_{n_2})</m> dans des
+            <!-- page 122 (PDF 136) -->
+            intervalles <m>I_{n_2}</m>, les <m>A_{n_2}</m> et les <m>I_{n_2}</m> étant intérieurs aux <m>I_{n_1}</m> et ayant des parties communes de longueur au plus égale à <m>a_{n_2}</m>. On enfermera de même <m>e_{n_3}</m> dans <m>A_{n_3}</m> et <m>C(e_{n_1} + e_{n_2} + e_{n_3})</m> dans <m>I_{n_3}</m>, ces intervalles étant contenus dans <m>I_{n_2}</m> et ayant pour mesure de leurs parties communes <m>a_{n_3}</m> au plus<!-- Original: footnote 1, p. 122 --><fn>On suppose que l'on choisit les <m>A_n</m> de manière que ceux qui correspondent à un même indice n'empiètent pas les uns sur les autres, et de même des <m>I_n</m>.</fn>.
+        </p>
+
+        <p>
+            En continuant ainsi, on enferme <m>e_n</m> dans <m>A_n</m> et <m>m(A_n) - m(e_n)</m> est au plus <m>a_n</m>; de plus <m>A_n</m> n'a en commun avec les autres <m>A_{n+p}</m> que des intervalles, chacun d'eux étant compté une seule fois, de longueur totale inférieure à <m>a_n</m>.
+        </p>
+
+        <p>
+            <!-- As printed: "ε(b − a − 1)" (600 dpi, PDF 136). -->
+            Les deux sommes <m>\Sigma|l_n|\, m(e_n)</m> et <m>\Sigma|l_n|\, m(A_n)</m> sont convergentes ou divergentes à la fois et, si elles convergent, elles diffèrent de moins de <m>\varepsilon</m>. Les deux expressions <m>\int |\Lambda|\,dx</m> et <m>\Sigma|l_n|\, m(A_n)</m> ont donc un sens en même temps et, si elles en ont un, elles diffèrent de moins de <m>\varepsilon(b - a - 1)</m>, <m>(a, b)</m> étant l'intervalle positif d'intégration. La même remarque s'applique aux deux expressions <m>\int \Lambda\,dx</m> et <m>\Sigma\, l_n\, m(A_n)</m>.
+        </p>
+
+        <p xml:id="ch7-p-chaine-nombre-derive">
+            Soit un point <m>x</m> appartenant à <m>e_p</m>, <m>A'_p</m> celui des intervalles <m>A_p</m> qui contient <m>x</m>. Nous attachons à <m>x</m> le plus grand intervalle <m>(x, x + h)</m> contenu dans <m>A'_p</m>, de longueur au plus égale à <m>\varepsilon</m>, et tel que
+            <md>
+                <mrow>l_p \leqq r[f(x), x, x + h] \leqq l_{p+1} + \varepsilon.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A l'aide des intervalles ainsi définis, on peut former une chaîne d'intervalles couvrant <m>(a, b)</m> à partir de <m>a</m> (p. 63<!-- XREF: page 63 (PDF 77), the chain of intervals covering (a, b) from a, in ch4 (Les courbes rectifiables) -->). Cette chaîne peut servir à évaluer une valeur approchée de la variation totale de <m>f</m>. Cette valeur approchée ainsi trouvée <m>v</m> est comprise entre <m>v_1 - \varepsilon(b - a)</m> et <m>v_1 + \varepsilon(b - a)</m> où <m>v_1 = \sum |l_p|\, m(B_p)</m>, en désignant par <m>B_p</m> les intervalles employés dans la chaîne et qui proviennent des points de <m>e_p</m>. Les points de <m>A_p</m> qui ne font pas partie de <m>B_p</m> font nécessairement partie de l'un des ensembles <m>A_{p+q}</m> <m>(q \neq 0)</m>, donc leur mesure est au plus égale à <m>a_p</m> et <m>v_1</m> diffère de <m>\sum |l_n|\, m(A_n)</m> de moins de <m>\sum a_n|l_n| \lt \varepsilon</m>.
+        </p>
+
+        <p>
+            Donc, <em>pour que l'un des nombres dérivés d'une fonction,
+            <!-- page 123 (PDF 137) -->
+            supposé fini, soit sommable, il faut et il suffit que cette fonction soit à variation bornée; sa variation totale est l'intégrale de la valeur absolue du nombre dérivé.</em>
+        </p>
+
+        <p>
+            Si, reprenant le raisonnement précédent, on se sert des intervalles employés pour calculer l'accroissement <m>f(b) - f(a)</m> de <m>f(x)</m> dans <m>(a, b)</m>, on voit que <em>l'intégrale indéfinie d'un nombre dérivé sommable est la fonction <m>f</m> dont il est le nombre dérivé.</em>
+        </p>
+
+        <p>
+            Ainsi nous savons résoudre les problèmes B, B', C, C'<!-- XREF: the problems B, B', C, C' of the search for primitive functions, stated in ch5 --> quand la fonction donnée est bornée ou quand on sait que la fonction inconnue ne peut être à variation non bornée.
+        </p>
+
+        <p>
+            Voici d'autres conséquences&#xa0;: soit une fonction <m>f</m> ayant ses nombres dérivés à droite partout finis, on a
+            <md>
+                <mrow>f(b) - f(a) = \int_a^b \Lambda_d(f)\,dx = \int_a^b \lambda_d(f)\,dx;</mrow>
+            </md>
+            donc <m>\Lambda_d - \lambda_d</m> est une fonction non négative d'intégrale nulle et, par suite, elle est partout nulle, sauf peut-être aux points d'un ensemble de mesure nulle. Sauf en ces points, <m>f</m> a donc une dérivée à droite.
+        </p>
+
+        <p>
+            On peut aller plus loin et démontrer qu'<em>une fonction à variation bornée et à nombres dérivés finis a une dérivée pour un ensemble de points dont le complémentaire est de mesure nulle</em>; de plus <em>une telle fonction est l'intégrale indéfinie de sa dérivée considérée seulement pour l'ensemble des points où elle existe</em><!-- Original: footnote 1, p. 123 --><fn>Ces deux propriétés sont vraies lorsque l'un seulement des quatre nombres dérivés est fini.</fn>. Ces deux propriétés, qui s'appliquent en particulier aux fonctions à nombres dérivés bornés<!-- Original: footnote 2, p. 123 --><fn>On s'explique ainsi que savoir qu'une fonction satisfait à la condition de Lipschitz soit souvent aussi utile que savoir qu'elle est dérivable.</fn>, résultent des considérations suivantes&#xa0;:
+        </p>
+
+        <p>
+            Les intégrales indéfinies des fonctions sommables ont toutes, nous allons le voir, des dérivées en certains points; nous comparerons cette dérivée à la fonction intégrée <m>f</m>. Considérons d'abord le cas d'une fonction mesurable <m>\psi</m> ne prenant que les valeurs <m>0</m> et <m>1</m>, soit <m>\Psi</m> son intégrale indéfinie et posons <m>E(\psi = 1) = E</m>. Enfermons <m>E</m>
+            <!-- page 124 (PDF 138) -->
+            dans des intervalles <m>A_p</m> dont la somme des longueurs est <m>m(E) + \varepsilon_p</m> et faisons tendre <m>\varepsilon_p</m> vers zéro. L'ensemble <m>\mathcal{C}</m> commun à <m>A_1</m>, <m>A_2</m>, <m>\dots</m> contient <m>E</m> et n'en diffère que par un ensemble de mesure nulle, de sorte que, dans le calcul de <m>\Psi</m>, on peut remplacer <m>\psi</m> par <m>\psi'</m> tel que <m>E(\psi' = 1) = \mathcal{C}</m>. <m>\psi'</m> est la limite vers laquelle tendent en décroissant les fonctions <m>\psi_p</m> attachées à <m>A_p</m>, <m>E(\psi_p = 1) = A_p</m>; soit <m>\Psi_p</m> l'intégrale indéfinie de <m>\psi_p</m>. Dans tout intervalle positif, l'accroissement de <m>\Psi_p</m> est au moins égal à celui de <m>\Psi</m>, de sorte que
+            <md>
+                <mrow>\Lambda\Psi_p \geqq \Lambda\Psi \geqq 0,</mrow>
+            </md>
+            <m>\Lambda</m> étant l'un quelconque des nombres dérivés.
+        </p>
+
+        <p>
+            Mais <m>\Lambda\Psi_p</m> étant égal à <m>1</m> pour tous les points intérieurs aux intervalles <m>A_p</m>, n'est différent de zéro qu'en ces points et en un ensemble de points de mesure nulle. Par suite, <m>\Lambda\Psi</m> n'est différent de zéro qu'en des points de <m>\mathcal{C}</m> (ou de <m>E</m>) et en un ensemble de points de mesure nulle. Mais, puisque <m>\Lambda\Psi</m> n'est jamais supérieur à <m>1</m>, que <m>\Psi</m> est l'intégrale de <m>\Lambda\Psi</m> et que, si <m>E</m> est contenu dans <m>(a, b)</m>,
+            <md>
+                <mrow>\Psi(b) - \Psi(a) = m(E),</mrow>
+            </md>
+            <m>\Lambda\Psi</m> est égal à <m>1</m> pour les points de <m>E</m>, sauf pour les points d'un ensemble de mesure nulle. Cela étant vrai pour l'un quelconque des nombres dérivés, <m>\psi</m> est la dérivée de <m>\Psi</m>, sauf pour les points d'un ensemble de mesure nulle.
+        </p>
+
+        <p>
+            Soit maintenant la fonction sommable <m>f</m>, reprenant les notations de la <xref ref="ch7-p-fonctions-psi" text="custom">page 101</xref> nous considérons <m>f</m> comme la limite vers laquelle les fonctions <m>\varphi</m> tendent en croissant quand le maximum de <m>l_{i+1} - l_i</m> tend vers zéro. <m>\varphi</m> est la dérivée de son intégrale indéfinie, sauf pour un ensemble de mesure nulle, car c'est une somme de fonctions <m>\psi</m>. On déduit de là, en faisant tendre <m>l_{i+1} - l_i</m> vers zéro, que les nombres dérivés de l'intégrale indéfinie <m>F</m> de <m>f</m> sont au moins égaux à <m>f</m> sauf aux points d'un ensemble de mesure nulle, car dans tout intervalle l'accroissement de l'intégrale de <m>f</m> est au moins égal à celui de l'intégrale de <m>\varphi</m>. De même, en considérant les fonctions <m>\Phi</m> qui tendent vers <m>f</m> en décroissant, on voit que ces nombres dérivés sont, sauf en un ensemble de mesure nulle, au plus égaux à <m>f</m>, donc <em>l'intégrale indéfinie d'une fonction sommable admet
+            <!-- page 125 (PDF 139) -->
+            cette fonction pour dérivée sauf aux points d'un ensemble de mesure nulle</em><!-- Original: footnote 1, p. 125; three paragraphs in the original (the second an italic statement set off on its own), one here, since a footnote holds no paragraphs. "Borel" and "Lebesgue" are in small capitals. --><fn>On pourrait déduire de ce résultat la possibilité d'<em>intégrer par partie</em>. Le raisonnement qui vient d'être employé conduit à une autre propriété&#xa0;: <em>Toute fonction mesurable est continue, sauf aux points d'un ensemble de mesure nulle, quand on néglige les ensembles de mesure <m>\varepsilon</m>, si petit que soit <m>\varepsilon</m>.</em> <em>Voir</em> Borel, <pubtitle>Comptes rendus</pubtitle>, 7 décembre 1903; Lebesgue, <pubtitle>Comptes rendus</pubtitle>, 28 décembre 1903.</fn>.
+        </p>
+
+        <p>
+            Si l'on rapproche cet énoncé de la définition proposée à la <xref ref="ch6-definition-sommable" text="custom">page 94</xref>, on reconnaît que cette définition est exactement équivalente pour les fonctions bornées à celle étudiée dans ce Chapitre. L'intégration des fonctions sommables bornées est donc, en un certain sens, l'opération inverse de la dérivation.
+        </p>
+    </section>
+
+    <!-- Original: VII. — La rectification des courbes. (Section VII, p. 125) -->
+    <section xml:id="ch7-section-rectification-courbes">
+        <title>La rectification des courbes</title>
+
+        <p>
+            Soit une courbe rectifiable
+            <md>
+                <mrow>x = x(t), \qquad y = y(t), \qquad z = z(t),</mrow>
+            </md>
+            définie dans <m>(a, b)</m> par les fonctions <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> à nombres dérivés bornés. Ces fonctions admettent toutes trois à la fois des dérivées, sauf pour un ensemble de valeurs de <m>t</m> de mesure nulle, <m>E</m>, et soit <m>\mathcal{C}</m> le complémentaire de <m>E</m>. Nous allons démontrer que <em>la longueur de la courbe est</em>
+            <md>
+                <mrow>l = \int_{\mathcal{C}} \sqrt{x'(t)^2 + y'(t)^2 + z'(t)^2}\,dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <!-- The radical in M√3(t₁ − t₀) is printed short, over the 3 alone (PDF 139). -->
+            Remarquons d'abord que, dans un intervalle <m>(t_0, t_1)</m>, l'arc <m>s</m> croît au plus de <m>M\sqrt{3}(t_1 - t_0)</m>, si les nombres dérivés de <m>x</m>, <m>y</m>, <m>z</m> sont inférieurs en valeur absolue à <m>M</m>. Donc on peut enfermer les points de <m>E</m> dans des intervalles <m>A</m> dont la contribution dans <m>s</m> est inférieure à <m>\varepsilon</m> et dont la contribution dans l'intégrale <m>l</m> est aussi inférieure à <m>\varepsilon</m>.
+        </p>
+
+        <p>
+            Ceci posé, partageons l'intervalle fini de variation de
+            <md>
+                <mrow>p(t) = \sqrt{x'^2 + y'^2 + z'^2}</mrow>
+            </md>
+            à l'aide de nombres <m>l_i</m> tels que <m>l_{i+1} - l_i</m> soit inférieur à <m>\varepsilon</m>. <m>e_n</m> étant l'ensemble <m>E(l_n \lt p(t) \leqq l_{n+1})</m>, nous pouvons enfermer <m>e_n</m> dans des
+            <!-- page 126 (PDF 140) -->
+            intervalles <m>A_n</m> dont les parties communes avec d'autres <m>A_{n+q}</m> ont une longueur totale au plus égale à <m>a_n</m>; les nombres <m>a_n</m> étant tels que la série <m>\Sigma|l_n|\, a_n</m> soit convergente et de somme <m>\varepsilon</m>. A tout point <m>t</m> de <m>e_p</m> attachons le plus grand intervalle <m>(t, t + h)</m> d'origine <m>t</m>, de longueur au plus égale à <m>\varepsilon</m>, intérieur à celui des <m>A_n</m> qui contient <m>t</m> et tel que
+            <md>
+                <mrow>l_n \leqq \sqrt{[x(t + h) - x(t)]^2 + [y(t + h) - y(t)]^2 + [z(t + h) - z(t)]^2} \leqq l_{n+1} + \varepsilon.</mrow>
+            </md>
+            A un point <m>t</m> de <m>E</m>, nous attachons le plus grand intervalle <m>(t, t + h)</m> d'origine <m>t</m>, de longueur au plus égale à <m>\varepsilon</m> et contenu dans celui des <m>A</m> qui contient <m>t</m>.
+        </p>
+
+        <p>
+            Avec ces intervalles, on peut couvrir <m>(0, 1)</m>, à partir de <m>0</m>, par une chaîne d'intervalles qu'on peut employer pour le calcul de l'arc. Cela donne une valeur approchée de l'arc différant de moins de <m>\varepsilon(b - a) + \varepsilon</m> de <m>\sigma = \Sigma\, l_i\, m(A'_i)</m>, en désignant par <m>A'</m> les intervalles employés provenant des points de <m>e_i</m>. Les points de <m>A_i</m> qui ne font pas partie de <m>A'_i</m> sont des points de <m>A</m> ou de <m>A_{i+j}</m> <m>(j \neq 0)</m>. Or les points de <m>\mathcal{C}</m> contenus dans <m>A</m> fournissent, dans
+            <md>
+                <mrow>\sigma_1 = \Sigma\, l_i\, m(A_i),</mrow>
+            </md>
+            une contribution qui diffère de moins de <m>\varepsilon(b - a)</m> de l'intégrale de <m>p(t)</m> dans <m>A</m>; c'est-à-dire qu'ils donnent une contribution au plus égale à <m>\varepsilon(b - a) + \varepsilon</m>. D'autre part, les points des <m>A_i</m> qui font partie des <m>A_{i+j}</m> <m>(j \neq 0)</m> fournissent, dans <m>\sigma_1</m>, une contribution au plus égale à <m>\Sigma\, l_i|a_i| = \varepsilon</m>. Donc <m>\sigma_1 - \sigma</m> tend vers zéro avec <m>\varepsilon</m> et comme, dans ces conditions, <m>\sigma_1</m> tend vers <m>l</m>, la propriété est démontrée.
+        </p>
+
+        <p>
+            <!-- The second p in "admet p(t)" is broken in the print (PDF 140); read as the p of p(t). -->
+            La fonction <m>s(t)</m>, qui représente l'arc, étant l'intégrale indéfinie de <m>p(t)</m>, admet <m>p(t)</m> pour dérivée, sauf pour les points d'un ensemble de mesure nulle.
+        </p>
+
+        <p>
+            Ainsi <em>lorsqu'une courbe rectifiable est définie à l'aide de fonctions de <m>t</m> à nombres dérivés bornés, on a la relation</em>
+            <md>
+                <mrow>s'^2 = x'^2 + y'^2 + z'^2,</mrow>
+            </md>
+            <em>sauf pour des valeurs de <m>t</m> formant un ensemble de mesure nulle</em><!-- Original: footnote 1, pp. 126-127 --><fn>En reprenant les raisonnements employés, on verra facilement dans quelle <!-- footnote continues on p. 127 (PDF 141) -->mesure les résultats précédents sont indépendants de l'hypothèse que <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> sont à nombres dérivés bornés. On verra aussi que les nombres dérivés peuvent remplacer les dérivées dans l'expression de l'arc lorsqu'ils sont bornés. Comme cas particulier, on trouvera que la variation totale de <m>\int f\,dx</m> est <m>\int |f|\,dx</m>.</fn>.
+        </p>
+
+        <!-- page 127 (PDF 141) -->
+        <p>
+            Considérons une courbe rectifiable; exprimons ses coordonnées à l'aide de l'arc <m>s</m><!-- Original: footnote 1, p. 127 --><fn>Cela n'est possible que si <m>x</m>, <m>y</m> et <m>z</m> ne restent pas tous trois constants dans un certain intervalle.</fn>; alors on a, en général,
+            <md>
+                <mrow>x'^2_s + y'^2_s + z'^2_s = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Soit <m>\sigma</m> l'arc de la courbe <m>(x, y, 0)</m> projection sur le plan des <m>xy</m>: <m>\sigma</m> est une fonction de <m>s</m> à nombres dérivés bornés et l'on a
+            <md>
+                <mrow>\sigma'^2_s \amp = x'^2_s + y'^2_s,</mrow>
+                <mrow>1 \amp = \sigma'^2_s + z'^2_s,</mrow>
+            </md>
+            sauf pour un ensemble de points de mesure nulle.
+        </p>
+
+        <p>
+            De là résulte que l'ensemble <m>A</m> des points où <m>\sigma'_s</m> et <m>z'_s</m> sont nuls en même temps est de mesure nulle. Sauf aux points de <m>A</m>, <m>\frac{\sigma'_s}{z'_s}</m> a une valeur déterminée finie ou infinie. Si <m>\sigma'_s</m> est nul et <m>z'_s</m> non nul, la courbe a une tangente parallèle à <m>oz</m>; si <m>s</m> n'appartient pas à <m>A</m> et si <m>\sigma'_s</m> est différent de <m>0</m>, puisque <m>\sigma'^2_s = x'^2_s + y'^2_s</m>, <m>x'_s</m> et <m>y'_s</m> ne sont pas nuls à la fois, la courbe a une tangente.
+        </p>
+
+        <p>
+            <em>Les courbes rectifiables ont donc en général des tangentes,</em> les points où il n'y a pas de tangentes correspondent à un ensemble de valeurs de l'arc dont la mesure est nulle<!-- Original: footnote 2, p. 127 --><fn>Malgré la restriction signalée dans la Note précédente cet énoncé est tout à fait général.</fn>. Ce sont ces points que l'on peut négliger dans le calcul de l'arc à l'aide de l'intégrale de <m>\sqrt{x'^2 + y'^2 + z'^2}</m>.
+        </p>
+
+        <p>
+            Soit <m>f(x)</m> une fonction à variation bornée continue, appliquons la propriété qui précède à la courbe <m>y = f(x)</m>. Cette courbe a, en général, des tangentes<!-- Original: footnote 3, p. 127 --><fn>Car <m>x</m> ne restant jamais constant, puisque c'est lui le paramètre, nous ne sommes pas dans le cas d'exception signalé aux notes précédentes.</fn>; si <m>s</m> est son arc, <m>x'_s</m> et <m>y'_s</m> existent sauf pour un ensemble de valeurs de <m>s</m> de mesure nulle. Sauf aux points de cet ensemble et à ceux de l'ensemble <m>E</m> où <m>x'_s</m> est nulle, <m>y'_x</m> existe et est finie. Je dis que <m>E</m> est de mesure nulle.
+        </p>
+
+        <!-- page 128 (PDF 142) -->
+        <p>
+            S'il n'en était pas ainsi, les points où l'un, convenablement choisi, des quatre nombres dérivés de <m>f(x)</m> serait infini, formeraient un ensemble de mesure non nulle. On pourrait alors reprendre le raisonnement des <xref ref="ch7-p-nombre-derive-sommable" text="custom">pages 121 et 122</xref> pour évaluer <m>f(x)</m> à l'aide de ce nombre dérivé <m>\Lambda f(x)</m>, mais parmi les <m>l_i</m> figurerait l'un des nombres <m>l_{-\infty} = -\infty</m>, <m>l_{+\infty} = +\infty</m>, et l'on aurait les ensembles <m>e_{-\infty}</m>, <m>e_{+\infty}</m>, l'un d'eux étant de mesure non nulle<!-- Original: footnote 1, p. 128 --><fn>Les notations sont celles indiquées à la <xref ref="ch7-p-nombre-derive-sommable" text="custom">page 121</xref>.</fn>. L'intervalle que l'on attacherait au point <m>x</m> de <m>e_{+\infty}</m> serait le plus grand intervalle <m>(x, x + h)</m> de longueur au plus égale à <m>\varepsilon</m>, contenu dans celui <m>A'_{+\infty}</m> des <m>A_{+\infty}</m> contenant <m>x</m> et tel que l'on ait
+            <md>
+                <mrow>M \leqq \frac{f(x + h) - f(x)}{h},</mrow>
+            </md>
+            <!-- As printed: "si l_{+∞} est de mesure non nulle", with l, where the set is e_{+∞} (PDF 142). -->
+            <m>M</m> étant choisi arbitrairement. La chaîne d'intervalle correspondante donnera une valeur approchée de la variation totale qu'on pourra faire croître indéfiniment avec <m>M</m> et <m>\frac{1}{\varepsilon}</m> si <m>l_{+\infty}</m> est de mesure non nulle et si l'on a pris
+            <md>
+                <mrow>M a_{+\infty} + M a_{-\infty} + \sum_{-\infty}^{+\infty} |l_i|\, a_i \lt \varepsilon;</mrow>
+            </md>
+            ceci est contraire à l'hypothèse, <m>E</m> est de mesure nulle.
+        </p>
+
+        <p>
+            <!-- As printed: "f(x) est variation bornée", without "à" (PDF 142). -->
+            Or, par hypothèse, <m>f(x)</m> est variation bornée, donc <m>x'_s</m> est nul pour un ensemble de valeurs de <m>s</m> de mesure nulle. <m>y'_x</m> existe donc et est finie sauf pour un ensemble de valeurs de <m>s</m> de mesure nulle. Mais aux valeurs de <m>s</m>, formant un intervalle <m>\delta</m>, correspondent des valeurs de <m>x</m> formant un intervalle <m>\delta_1</m> au plus égal à <m>\delta</m>; si l'on enferme les valeurs de <m>s</m> d'un ensemble <m>E</m> dans des intervalles de longueur totale <m>l</m>, les valeurs correspondantes de <m>x</m> forment un ensemble <m>E_1</m> qu'on peut enfermer dans les intervalles correspondants de longueur totale au plus égal à <m>l</m>. A un ensemble de valeurs de <m>s</m> de mesure nulle correspond donc un ensemble de valeurs de <m>x</m> de mesure nulle.
+        </p>
+
+        <p>
+            <em>Il est ainsi démontré que toute fonction à variation bornée <m>f(x)</m> a une dérivée finie sauf pour les valeurs de <m>x</m> d'un ensemble de mesure nulle.</em> Le raisonnement de la <xref ref="ch7-p-chaine-nombre-derive" text="custom">page 122</xref>, tel qu'il vient d'être complété, montre même que cette dérivée
+            <!-- page 129 (PDF 143) -->
+            est sommable dans l'ensemble des points où elle est finie, mais sa fonction primitive n'est pas nécessairement <m>f(x)</m>, comme le montre l'exemple de la fonction <m>\xi(x)</m> de la page 55<!-- XREF: page 55 (PDF 69), the function ξ(x), in ch4 (Les fonctions à variation bornée) -->. Le théorème qui vient d'être démontré est donc différent de celui concernant la dérivation des intégrales indéfinies; en d'autres termes, il existe des fonctions continues à variation bornée, <m>\xi(x)</m> par exemple, qui ne sont pas des intégrales indéfinies<!-- Original: footnote 1, p. 129; two paragraphs in the original, one here. --><fn>Pour qu'une fonction soit intégrale indéfinie, il faut de plus que sa variation totale dans une infinité dénombrable d'intervalles de longueur totale <m>l</m>, tende vers zéro avec <m>l</m>. Si, dans l'énoncé de la <xref ref="ch6-definition-sommable" text="custom">page 94</xref>, on n'assujettit pas <m>f(x)</m> à être bornée, ni <m>F(x)</m> à être à nombres dérivés bornés, mais seulement à la condition précédente, on a une définition de l'intégrale équivalente à celle développée dans ce Chapitre et applicable à toutes les fonctions sommables, bornées ou non.</fn>.
+        </p>
+        <!-- A closing ornament ends the chapter on p. 129 (PDF 143). -->
+    </section>
 </chapter>
