@@ -2,7 +2,343 @@
 <!-- Original: III. Définition géométrique de l'intégrale -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Définition géométrique de l'intégrale</title>
-    <p>
-        Not yet transcribed (printed pages 36-48).
-    </p>
+
+    <!-- page 36 (PDF 50) -->
+    <!-- Original: I. — La mesure des ensembles. (Section I, p. 36) -->
+    <section xml:id="ch3-section-mesure-ensembles">
+        <title>La mesure des ensembles</title>
+
+        <p>
+            Dans le <xref ref="ch1" text="custom">premier Chapitre</xref>, la définition de l'intégrale a été rattachée à celle de certaines aires; nous allons rechercher si, par une voie géométrique analogue, on peut arriver à la définition générale de Riemann. Nous verrons que cela est possible, de sorte que l'intégrale de Riemann apparaît comme la généralisation naturelle de l'intégrale de Cauchy, que l'on se place au point de vue analytique ou géométrique<!-- Original: footnote 1, p. 36 --><fn>Dans ce qui suit, je suppose définie la longueur (euclidienne) d'un segment et l'aire (euclidienne) d'un polygone. Pour éviter toute difficulté, il est commode de considérer un point comme un ensemble de trois nombres <m>x</m>, <m>y</m>, <m>z</m>; un déplacement comme un changement de coordonnées dont les coefficients sont assujettis aux conditions connues. Alors, par définition, la distance des deux points <m>(a, b, c)</m>, <m>(\alpha, \beta, \gamma)</m> est <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display. --><m>+\sqrt{(a - \alpha)^2 + (b - \beta)^2 + (c - \gamma)^2}</m>. La fonction ainsi définie est, à un multiplicateur constant près, la seule fonction de deux points qui reste invariable dans les déplacements et telle que l'on ait <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display. --><m>f(P, Q) + f(Q, R) = f(P, R)</m>, lorsque <m>Q</m> est sur le segment <m>PR</m>. C'est de là que vient l'importance du nombre longueur. L'aire d'un polygone est définie par les théorèmes de Géométrie élémentaire; l'importance de ce nombre se justifie comme celle de la longueur. (<em>Voir</em> la <pubtitle>Géométrie élémentaire</pubtitle> de M. Hadamard, note D, ou encore la <pubtitle>Géométrie</pubtitle> de MM. Gérard et Niewenglowski.)</fn>.
+        </p>
+
+        <p>
+            Je vais d'abord attacher aux ensembles des nombres qui seront les analogues des longueurs, aires, volumes attachés aux segments,
+            <!-- page 37 (PDF 51) -->
+            aux domaines plans ou aux domaines de l'espace. C'est à M. Cantor que l'on doit la première définition de ces nombres; je vais adopter la méthode d'exposition de M. Jordan qui a simplifié et complété la définition donnée par M. Cantor<!-- Original: footnote 1, p. 37 --><fn>Dans le cas d'un ensemble de points dans l'espace, la définition qu'emploie M. Cantor (<pubtitle>Acta Mathematica</pubtitle>, t. IV) peut être énoncée ainsi&#xa0;: De chaque point <m>M</m> d'un ensemble <m>E</m> comme centre traçons une sphère de rayon <m>\rho</m>; l'ensemble des points intérieurs à ces sphères forme un ou plusieurs domaines dont on a le volume (au sens ordinaire du mot) par une intégrale triple. Soit <m>f(\rho)</m> ce volume; la limite de <m>f(\rho)</m>, quand <m>\rho</m> tend vers zéro, est le volume de <m>E</m>. Cette définition est équivalente à celle de l'étendue extérieure donnée par M. Jordan (t. Ier de la 2e édition de son <pubtitle>Cours d'Analyse</pubtitle>). M. Minkowski s'est servi du nombre <m>f(\rho)</m>. Dans le cas où <m>E</m> est formé de points d'une courbe, M. Minkowski considère le rapport <m>\frac{f(\rho)}{\pi\rho^2}</m>; s'il a une limite, c'est ce que M. Minkowski appelle la <em>longueur de la courbe</em>. L'aire d'une surface se définit par le rapport <m>\frac{f(\rho)}{2\rho}</m>. On voit que le nombre <m>f(\rho)</m> peut rendre des services dans la théorie des ensembles. Ce qui précède semble montrer qu'il peut être employé de différentes manières suivant le nombre de dimensions de <m>E</m>; d'ailleurs, M. Cantor indiquait dans son Mémoire que la notion de volume lui servait dans la définition du nombre des dimensions d'un ensemble continu. Dans beaucoup de questions, il semble qu'une telle définition serait fort utile, malheureusement M. Cantor n'a pas publié ses recherches sur ce sujet.</fn>.
+        </p>
+
+        <p>
+            Soit <m>E</m> un ensemble borné<!-- Original: footnote 2, p. 37 --><fn>C'est-à-dire dont tous les nombres sont compris entre deux limites finies.</fn> de nombres ou, si l'on veut, de points sur une droite. Soit <m>(a, b)</m> l'un des intervalles contenant <m>E</m>. Divisons <m>(a, b)</m> en un nombre <em>fini</em> d'intervalles partiels. Soit <m>\lambda</m> le maximum de la longueur de ces intervalles. Je désigne par <m>A</m> la somme des longueurs des intervalles partiels qui contiennent des points de <m>E</m> et par <m>B</m> la somme des longueurs de ceux dont tous les points font partie de <m>E</m><!-- Original: footnote 3, p. 37 --><fn>On peut donner deux sens aux deux expressions <q>un intervalle contient des points</q> et <q>tous les points d'un intervalle</q> comme au mot <q>enfermé</q> (<em>voir</em> note 1, p. 26)<!-- XREF: page 26 (PDF 40), footnote 1 of p. 26 in Chapter II (ch2), on the word "enfermé" -->. Il est indifférent d'adopter l'un ou l'autre.</fn>. M. Jordan démontre que <m>A</m> et <m>B</m> tendent vers deux limites parfaitement déterminées quand <m>\lambda</m> tend vers zéro. Pour nous l'existence de ces limites est évidente, car <m>A</m> et <m>B</m> sont des valeurs approchées des intégrales par excès et par défaut de la fonction <m>\psi</m> égale à <m>1</m> pour les points de <m>E</m>, nulle pour les autres points<!-- Original: footnote 4, p. 37 --><fn>M. de la Vallée-Poussin définit les étendues extérieure et intérieure à l'aide de <m>\psi</m>.</fn>.
+        </p>
+
+        <!-- page 38 (PDF 52) -->
+        <p>
+            La limite de <m>A</m> s'appelle l'<em>étendue extérieure de</em> <m>E</m>, <m>e_e(E)</m>; celle de <m>B</m> est l'<em>étendue intérieure</em>, <m>e_i(E)</m>.
+        </p>
+
+        <p>
+            Quand ces deux étendues seront égales, nous dirons que l'ensemble est mesurable J, c'est-à-dire par le procédé de M. Jordan, et d'étendue<!-- Original: footnote 1, p. 38 --><fn>C'est à dessein que le mot <em>étendue</em> est employé ici; le mot <em>mesure</em>, que l'on emploie souvent comme synonyme d'étendue, sera défini plus loin.</fn>
+            <md>
+                <!-- The closing mark is faint (PDF 52): read as a semicolon; it may be a colon. -->
+                <mrow>e(E) = e_i(E) = e_e(E);</mrow>
+            </md>
+            dans ce cas, la fonction <m>\psi</m> attachée à <m>E</m> est intégrable au sens de Riemann et son intégrale dans <m>(a, b)</m> est <m>e(E)</m>.
+        </p>
+
+        <p>
+            Interprétons la condition d'intégrabilité de <m>\psi</m>. Les points de discontinuité de <m>\psi</m> sont les points de <m>E</m> qui sont limites de points ne faisant pas partie de <m>E</m>, et les points limites de <m>E</m> qui ne font pas partie de <m>E</m>. Ces points sont appelés, par M. Jordan, les <em>points frontières</em> de <m>E</m>; leur ensemble est la <em>frontière</em> de <m>E</m>. Donc, pour qu'un ensemble soit mesurable J, il faut et il suffit que sa frontière forme un groupe intégrable.
+        </p>
+
+        <p>
+            Cette condition peut se transformer si l'on remarque que, par définition, pour un groupe intégrable, <m>A</m> tend vers zéro. De sorte qu'un groupe intégrable est un ensemble d'étendue extérieure nulle ou, si l'on veut, un ensemble mesurable J et d'étendue nulle.
+        </p>
+
+        <p>
+            La méthode précédente ne pourrait être appliquée aux ensembles formés des points d'un espace à plusieurs dimensions que si nous avions étudié au préalable les intégrales multiples par défaut et par excès. Une telle étude ne présente pas de difficultés, mais il est plus simple d'employer la méthode de M. Jordan qui est, en somme, la démonstration de l'existence de ces intégrales dans le cas particulier de la fonction <m>\psi</m>.
+        </p>
+
+        <p xml:id="ch3-p-divisions">
+            Considérons dans le plan un ensemble de points <m>E</m> borné, c'est-à-dire tel que l'ensemble des coordonnées des points de <m>E</m> soit borné. Un tel ensemble est tout entier contenu dans un carré convenablement choisi, d'aire <m>R</m>. Divisons le plan en petits carrés dont le maximum de la diagonale est <m>\lambda</m>. Soit <m>A</m> la somme des aires de ceux des carrés qui contiennent des points de <m>E</m> et <m>B</m> la somme des aires de ceux dont tous les points appartiennent à <m>E</m>. <m>A</m> et <m>B</m> sont plus petites que <m>R</m>. Il faut montrer qu'elles tendent vers des limites
+            <!-- page 39 (PDF 53) -->
+            déterminées quand <m>\lambda</m> tend vers zéro; pour cela, considérons d'abord une suite de divisions <m>D_1</m>, <m>D_2</m>, <m>\dots</m>, auxquelles correspondent les nombres <m>A_1</m>, <m>B_1</m>, <m>A_2</m>, <m>B_2</m>, <m>\dots</m>, et telles que les <m>\lambda</m> correspondants tendent vers zéro; et soit une suite de divisions <m>\Delta_j</m> auxquelles correspondent les nombres <m>\alpha_j</m> et <m>\beta_j</m>, et telles que les nombres <m>\lambda_j</m> correspondants tendent vers zéro.
+        </p>
+
+        <p>
+            Comparons <m>A_i</m> et <m>\alpha_j</m>. Les carrés de <m>\Delta_j</m> sont de deux espèces&#xa0;: les carrés <m>d</m> qui contiennent à leur intérieur des points des côtés des carrés de <m>D_i</m>, les autres sont les carrés <m>d'</m>. Les points des carrés <m>d</m> forment un ensemble qui est contenu dans l'ensemble des points distant de moins de <m>\lambda_j</m> de l'un au moins des points des côtés des carrés de <m>D_i</m>.
+        </p>
+
+        <p>
+            Si dans <m>D_i</m> il n'y avait qu'un seul carré de périmètre <m>4c</m>, cet ensemble serait décomposable en domaines dont la somme des aires, au sens élémentaire du mot, serait <m>8c\lambda_j + (\pi - 4)\lambda_j^2</m> pour <m>c \gt 2\lambda_j</m>; plus généralement, si dans <m>D_i</m> la somme des périmètres des carrés est <m>l</m>, l'ensemble correspondant sera divisible en domaines dont la somme des aires est au plus <m>2l\lambda_j</m>. Ce nombre est aussi le maximum de la contribution dans <m>\alpha_j</m> des carrés <m>d</m>.
+        </p>
+
+        <p>
+            Quant aux carrés <m>d'</m>, ils donnent évidemment une contribution au plus égale à <m>A_i</m>. Donc, on a
+            <md>
+                <!-- The relation sign is faint (PDF 53): an angle with a double bar under it, read as ≦. -->
+                <mrow>\alpha_j \leqq A_i + 2l\lambda_j,</mrow>
+            </md>
+            et cela suffit<!-- Original: footnote 1, p. 39 --><fn>Comparez avec le raisonnement de la page 23<!-- XREF: page 23 (PDF 37), the argument of Chapter II (ch2), paragraph ch2-p-comparons -->.</fn> pour démontrer que <m>\alpha_j</m> et <m>A_i</m> tendent vers une même limite <m>\mathcal{A}</m>.
+        </p>
+
+        <p>
+            Le nombre <m>\mathcal{A}</m>, dont l'existence vient d'être démontrée, est l'étendue extérieure de <m>E</m>, <m>e_e(E)</m>; mais il s'agit ici d'une étendue superficielle. Cette distinction est importante à noter, car tout ensemble de points en ligne droite a une étendue superficielle extérieure nulle et peut avoir une étendue linéaire extérieure quelconque.
+        </p>
+
+        <p>
+            On démontrerait de même que <m>B_i</m> et <m>\beta_j</m> tendent vers une même limite <m>\mathcal{B}</m>. On peut aussi remarquer que, si à la division <m>\Delta_j</m> et à l'ensemble des points du carré d'aire <m>R</m>, qui n'appartiennent pas à <m>E</m>, on associe deux nombres <m>\alpha'_j</m> et <m>\beta'_j</m>, analogues à <m>\alpha_j</m> et <m>\beta_j</m>, on a
+            <md>
+                <mrow>\alpha'_j + \beta_j = R</mrow>
+            </md>
+            <!-- page 40 (PDF 54) -->
+            et l'existence, qui vient d'être prouvée, de la limite de <m>\alpha'_j</m> montre l'existence de la limite de <m>\beta_j</m>. Cette limite est l'étendue superficielle intérieure de <m>E</m>, <m>e_i(E)</m>.
+        </p>
+
+        <p>
+            Comme pour les ensembles linéaires, on dira qu'un ensemble est mesurable J et d'étendue <m>e(E) = e_e(E)</m>, si les deux étendues extérieure et intérieure sont égales.
+        </p>
+
+        <p>
+            Si nous remarquons que les carrés qui servent dans <m>A</m> sans servir dans <m>B</m> sont ceux que l'on devrait considérer pour avoir l'étendue extérieure de la frontière de <m>E</m>, on voit que la frontière de <m>E</m> a pour étendue extérieure <m>e_e(E) - e_i(E)</m>; de là se déduit la condition nécessaire et suffisante pour qu'un ensemble soit mesurable J.
+        </p>
+
+        <p>
+            J'ai déjà employé le mot <em>domaine</em>, il est utile ici de préciser ce qu'il faut entendre par là.
+        </p>
+
+        <p>
+            Une courbe est l'ensemble des formules
+            <md>
+                <mrow>x = x(t), \qquad y = y(t), \qquad z = z(t);</mrow>
+            </md>
+            où <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> sont des fonctions continues définies dans un intervalle fini <m>(t_0, t_1)</m>. Les points de la courbe sont ceux que l'on obtient en donnant à <m>t</m> une valeur déterminée quelconque; les points qui ne correspondent qu'à une valeur de <m>t</m> sont dits <em>simples</em>, les autres <em>multiples</em>. Si les deux points correspondant à <m>t_0</m> et <m>t_1</m> sont identiques, la courbe est dite <em>fermée</em>; si le point <m>t_0</m>, <m>t_1</m> ne correspond à aucune autre valeur de <m>t</m>, ce point n'est pas considéré comme multiple.
+        </p>
+
+        <p>
+            Si l'on remplace <m>t</m> par une fonction toujours croissante ou toujours décroissante de <m>\theta</m>, on obtient une nouvelle courbe qu'on ne considère pas comme différente de la première; mais deux courbes, auxquelles correspondent le même ensemble de points, peuvent être différentes; c'est le cas des deux courbes, définies dans <m>\left(-\frac{\pi}{2}, +\frac{\pi}{2}\right)</m>, <m>x = \sin t</m>, <m>y = 0</m>, <m>z = 0</m>; <m>x = \frac{2t}{\pi}\sin^2\frac{\pi^2}{4t}</m>, <m>y = 0</m>, <m>z = 0</m>.
+        </p>
+
+        <p>
+            Dans le cas d'une courbe fermée, on peut faire la transformation <m>\theta = \frac{t - t_0}{t_1 - t_0}</m> et considérer les fonctions de <m>\theta</m> obtenues comme périodiques et de période <m>1</m>. Alors, pour définir la courbe, il suffira de se les donner dans un intervalle quelconque d'étendue <m>1</m> et non plus nécessairement dans <!-- The separator is printed as a point, "(o. 1)" (PDF 54); read as the comma of an interval. --><m>(0, 1)</m>; enfin l'on pourra, dans cet inter-
+            <!-- page 41 (PDF 55) -->
+            valle, remplacer <m>\theta</m> par une fonction toujours croissante ou toujours décroissante de <m>\tau</m>. Toutes les courbes ainsi obtenues sont regardées comme identiques.
+        </p>
+
+        <p>
+            M. Jordan a démontré rigoureusement, dans la deuxième édition de son <pubtitle>Cours d'Analyse</pubtitle>, qu'une courbe fermée sans point multiple sépare le plan en deux régions<!-- Original: footnote 1, p. 41 --><fn><em>Voir</em> aussi le <pubtitle>Traité d'Analyse</pubtitle> de M. de la Vallée-Poussin.</fn>; nous admettrons ce résultat.
+        </p>
+
+        <p>
+            Les points de la région intérieure constituent ce que l'on appelle le <em>domaine limité par la courbe</em>. Relativement aux points de cette courbe, on peut faire deux conventions, les considérer comme points du domaine ou non, cela a peu d'importance.
+        </p>
+
+        <p>
+            La frontière d'un domaine est constituée par la courbe fermée qui sert à le définir.
+        </p>
+
+        <p>
+            Lorsque les deux étendues extérieure et intérieure d'un domaine sont égales, le domaine est dit <em>quarrable</em> et son étendue superficielle est appelée son <em>aire</em><!-- Original: footnote 2, p. 41 --><fn>D'ailleurs, quelques auteurs emploient toujours, à la place des mots <em>étendue linéaire</em> et <em>étendue superficielle</em>, les mots <em>longueur</em> et <em>aire</em>.</fn>.
+        </p>
+
+        <p>
+            Pour qu'un domaine soit <em>quarrable</em>, il faut que sa courbe frontière soit d'étendue extérieure nulle; une telle courbe est dite une <em>courbe quarrable</em>. Un carré est évidemment quarrable.
+        </p>
+
+        <p>
+            De la définition des domaines quarrables, il résulte que rien n'aurait été changé si l'on avait supposé que la division <m>\Delta_j</m> (<xref ref="ch3-p-divisions" text="custom">p. 39</xref>) était une division en domaines quarrables de diamètres inférieurs à <m>\lambda_j</m>.
+        </p>
+
+        <p>
+            Voici maintenant des exemples des diverses circonstances qu'on vient d'envisager.
+        </p>
+
+        <p>
+            Les groupes intégrables nous fournissent un premier exemple d'ensembles mesurables J linéairement. En particulier, l'ensemble <m>Z</m> (p. 26)<!-- XREF: page 26 (PDF 40), the set Z of Chapter II (ch2), paragraph ch2-p-ensemble-z --> est d'étendue extérieure nulle. Il en sera de même, <em>a fortiori</em>, de tout ensemble formé à l'aide des points de <m>Z</m>; tous ces ensembles sont donc mesurables J et d'étendue nulle. Comme <m>Z</m> a la puissance du continu, il est possible d'établir une correspondance bi-univoque entre les points de <m>Z</m> et ceux d'un intervalle, de sorte qu'à tout ensemble de points de cet intervalle correspond un ensemble de points de <m>Z</m>; donc l'ensemble des ensembles mesurables J a une puissance au moins égale à celle de
+            <!-- page 42 (PDF 56) -->
+            l'ensemble des ensembles de points et, comme il ne peut évidemment avoir une puissance supérieure, il a exactement cette puissance<!-- Original: footnote 1, p. 42 --><fn>Il est fait usage ici d'un théorème très important sur la comparaison des puissances dont on trouvera dans la Note I des <pubtitle>Leçons sur la théorie des fonctions</pubtitle> de M. Borel une démonstration due à M. Bernstein. Ce théorème est souvent utile; on peut l'énoncer ainsi&#xa0;: <!-- The original sets this statement in italics as a paragraph of its own inside the footnote; a footnote holds no block. --><em>Si un ensemble <m>E</m> contient un ensemble <m>E_1</m> et est contenu dans un ensemble <m>E_2</m>, <m>E_1</m> et <m>E_2</m> ayant même puissance, <m>E</m>, <m>E_1</m>, <m>E_2</m> ont même puissance.</em></fn>.
+        </p>
+
+        <p>
+            Un autre exemple d'ensemble mesurable J linéairement nous est fourni par un nombre fini d'intervalles. Si d'un tel ensemble on retire un groupe intégrable, il reste un ensemble mesurable J, l'étendue n'a pas varié.
+        </p>
+
+        <p>
+            On verra facilement que l'ensemble mesurable J le plus général ne diffère d'un ensemble mesurable J, formé par une infinité dénombrable d'intervalles, que par l'addition d'un certain groupe intégrable <m>G_1</m>, et par la soustraction d'un autre groupe intégrable <m>G_2</m><!-- Original: footnote 2, p. 42 --><fn>Si par points d'un intervalle on entend les points <em>intérieurs</em> à cet intervalle, la considération de <m>G_2</m> est même inutile.</fn>.
+        </p>
+
+        <p>
+            Il est aussi facile de citer des ensembles mesurables J superficiellement. Tout ensemble <m>Z_1</m>, se projetant sur l'axe des <m>x</m> suivant l'ensemble <m>Z</m>, de manière qu'à chaque point de <m>Z</m> ne corresponde qu'un point de <m>Z_1</m>, est un ensemble mesurable J de mesure superficielle nulle. Les ensembles de mesure superficielle extérieure nulle jouent, dans la théorie des intégrales doubles, au sens de Riemann, le même rôle que les groupes intégrables sur une droite; on peut les appeler les <em>groupes intégrables du plan</em>.
+        </p>
+
+        <p>
+            Un carré est un ensemble mesurable J superficiellement. A partir de carrés et de groupes intégrables dans le plan, on construit tout ensemble mesurable J du plan comme on l'a fait dans le cas de la droite.
+        </p>
+
+        <p>
+            Les groupes intégrables du plan peuvent être assez différents des groupes intégrables de la droite. <m>Z_1</m> est, comme <m>Z</m>, un ensemble <em>discret</em>; c'est-à-dire qu'on ne peut passer par un chemin continu d'un point à un autre de cet ensemble qu'en passant par des points qui ne sont pas de l'ensemble. Mais un groupe intégrable dans le plan peut être un ensemble <em>continu</em>, c'est-à-dire un ensemble tel
+            <!-- page 43 (PDF 57) -->
+            que deux quelconques de ses points puissent être joints par une courbe ne passant que par des points de l'ensemble; nous savons en effet qu'un segment, un polygone, une circonférence, une ellipse sont d'étendue superficielle extérieure nulle.
+        </p>
+
+        <p>
+            Les courbes qui sont des groupes intégrables sont celles que nous avons appelées quarrables.
+        </p>
+
+        <p>
+            Pour avoir un ensemble non mesurable J, il suffit de prendre un ensemble partout dense qui ne contienne aucun intervalle, s'il s'agit d'un ensemble sur la droite; qui ne contienne aucun domaine, s'il s'agit d'un ensemble dans le plan; pour un tel ensemble, en effet, l'étendue intérieure est nulle, l'étendue extérieure ne l'est pas. L'ensemble des points dont les coordonnées (ou la coordonnée) sont rationnelles n'est donc pas mesurable J.
+        </p>
+
+        <p>
+            P. du Bois-Reymond a remarqué qu'un ensemble peut être partout non dense sans être mesurable J. Prenons une suite de fractions <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\dots</m>, telles que le produit infini <m>P = \alpha_1 \times \alpha_2 \times \dots</m> soit convergent et différent de zéro; on prendra, par exemple, <m>\alpha_n = \frac{4n^2 - 1}{4n^2}</m>. Divisons l'intervalle <m>(a, b)</m> en trois parties, celle du milieu étant de longueur <m>(b - a)(1 - \alpha_1)</m>, les deux extrêmes étant égales. Barrons les points intérieurs à l'intervalle du milieu et opérons sur les deux intervalles restants comme sur <m>(a, b)</m>, <m>\alpha_1</m> étant remplacé par <m>\alpha_2</m>, et ainsi de suite. Soit <m>R</m> l'ensemble des points restant après toutes ces opérations. Si l'on se sert des divisions successives qui ont donné <m>R</m> pour calculer l'étendue extérieure de <m>R</m>, on voit que cette étendue est <m>P(b - a)</m>, donc qu'elle est différente de zéro. Or l'étendue intérieure est nulle, puisque <m>R</m> est non dense, <m>R</m> n'est pas mesurable J<!-- Original: footnote 1, p. 43 --><fn>Si l'on avait <m>\alpha_n = \frac{2}{3}</m>, on aurait l'ensemble <m>Z</m> qui est mesurable J, parce que <m>P</m> est nul.</fn>.
+        </p>
+
+        <p>
+            Une construction tout à fait analogue peut être faite dans le cas du plan; on pourra, par exemple, diviser un rectangle, par deux séries de trois parallèles à ses côtés, en neuf rectangles et barrer les points intérieurs à celui du milieu, qu'on choisira de manière que son aire soit <m>(1 - \alpha_1)</m> fois celle du rectangle primitif. Puis on opérera sur chacun des huit rectangles restants en remplaçant <m>\alpha_1</m> par <m>\alpha_2</m>.
+        </p>
+
+        <!-- page 44 (PDF 58) -->
+        <p>
+            Parmi les ensembles non mesurables J dans le plan se trouvent des courbes non quarrables, c'est-à-dire dont l'étendue extérieure n'est pas nulle; mais toute courbe non quarrable n'est pas nécessairement non mesurable J.
+        </p>
+
+        <p>
+            M. Peano a construit le premier une courbe qui passe par tous les points d'un carré; M. Hilbert a ensuite indiqué une méthode géométrique simple permettant de construire de telles courbes; toutes ces courbes sont non quarrables<!-- Original: footnote 1, p. 44 --><fn>Peano, <articletitle>Sur une courbe qui remplit toute une aire</articletitle> (<pubtitle>Math. Ann.</pubtitle>, Bd XXXVI). <mdash/> Hilbert, <articletitle>Ueber die stetige Abbildung einer Linie auf ein Flächenstück</articletitle> (<pubtitle>Math. Ann.</pubtitle>, Bd. XXXVIII). La courbe de M. Hilbert est définie à la page 23 du Volume I de la deuxième édition du <pubtitle>Traité d'Analyse</pubtitle> de M. Picard.</fn>.
+        </p>
+
+        <p>
+            Pour avoir une courbe passant par tous les points du carré <m>0 \leqq x \leqq 1</m>, <m>0 \leqq y \leqq 1</m>, définie en fonction d'un paramètre <m>t</m> variant de <m>0</m> à <m>1</m>, je pose
+            <md>
+                <mrow>x = \frac{1}{2}\left(\frac{a_1}{2} + \frac{a_3}{2^2} + \frac{a_5}{2^3} + \dots + \frac{a_{2n-1}}{2^n} + \dots\right),</mrow>
+                <mrow>y = \frac{1}{2}\left(\frac{a_2}{2} + \frac{a_4}{2^2} + \frac{a_6}{2^3} + \dots + \frac{a_{2n}}{2^n} + \dots\right),</mrow>
+            </md>
+            quand
+            <md>
+                <mrow>t = \frac{a_1}{3} + \frac{a_2}{3^2} + \dots + \frac{a_n}{3^n} + \dots,</mrow>
+            </md>
+            où les <m>a_i</m> sont égaux à <m>0</m> ou <m>2</m>. Alors <m>t</m> fait partie de l'ensemble <m>Z</m> de la page 26<!-- XREF: page 26 (PDF 40), the set Z of Chapter II (ch2), paragraph ch2-p-ensemble-z -->.
+        </p>
+
+        <p>
+            Soit une valeur de <m>t</m> non contenue dans <m>Z</m>, alors elle fait partie de l'un des intervalles qui ont été enlevés dans la construction de <m>Z</m>; soit <m>(t_0, t_1)</m> cet intervalle. Aux points <m>t_0</m> et <m>t_1</m> de <m>Z</m> correspondent les valeurs <m>x_0</m>, <m>y_0</m>; <m>x_1</m>, <m>y_1</m>; alors on pose, pour tout l'intervalle <m>(t_0, t_1)</m>&#xa0;:
+            <md>
+                <mrow>x = x_0 + \frac{x_1 - x_0}{t_1 - t_0}(t - t_0), \qquad y = y_0 + \frac{y_1 - y_0}{t_1 - t_0}(t - t_0).</mrow>
+            </md>
+            Dans <m>(t_0, t_1)</m> la courbe se réduit donc à un segment.
+        </p>
+
+        <p>
+            Notre courbe est complètement définie, mais, pour parler de courbe, il faut démontrer que <m>x</m> et <m>y</m> sont des fonctions continues de <m>t</m> dans <m>(0, 1)</m>. Il suffit évidemment pour cela de le démontrer seulement pour les fonctions <m>x</m> et <m>y</m> de <m>t</m> définies sur <m>Z</m>. Et cela résulte du fait que, si <m>t</m> (appartenant à <m>Z</m>) est assez voisin de <m>\theta</m>
+            <!-- page 45 (PDF 59) -->
+            (appartenant aussi à <m>Z</m>), les <m>2n</m> premiers chiffres <m>a_1</m>, <m>a_2</m>, <m>\dots</m>, <m>a_{2n}</m> de <m>t</m>, écrits dans le système de base <m>3</m>, sont les mêmes que pour <m>\theta</m>, c'est-à-dire que les <m>n</m> premiers chiffres de <m>x(t)</m> et <m>x(\theta)</m> d'une part, de <m>y(t)</m> et de <m>y(\theta)</m> d'autre part, sont les mêmes quand on écrit ces coordonnées dans le système de base <m>2</m>.
+        </p>
+
+        <p>
+            Notre courbe remplit bien tout le carré, elle passe même plusieurs fois par certains points. On démontre facilement qu'il n'en peut pas être autrement<!-- Original: footnote 1, p. 45 --><fn>On trouvera, au Chapitre VII, § V<!-- XREF: Chapter VII (ch7), § V "Définition géométrique de l'intégrale", p. 116 (PDF 130) -->, un exemple de l'emploi qu'on peut faire dans certains raisonnements de la courbe de Peano et des courbes analogues. La courbe de Peano est mesurable J et d'étendue non nulle, elle ne peut servir à limiter un domaine. Il existe des courbes sans point multiple et non quarrables; ces courbes ne sont pas mesurables J, elles peuvent servir à limiter des domaines non quarrables. <em>Voir</em> W.-F. Osgood, <articletitle>A Jordan curve of positive area</articletitle> (<pubtitle>Trans. of the Amer. Mat. Soc.</pubtitle>, 1903) ou H. Lebesgue, <articletitle>Sur le problème des aires</articletitle> (<pubtitle>Bull. de la Soc. math. de France</pubtitle>, 1903).</fn>.
+        </p>
+
+        <p>
+            Ce qui vient d'être fait dans le cas d'une et de deux dimensions peut évidemment être répété dans le cas d'un nombre quelconque de dimensions.
+        </p>
+
+        <p>
+            En particulier, dans le cas de trois dimensions, on définira le volume d'un domaine. Cela exigerait, au préalable, la définition précise d'une surface fermée et, pour la définition des domaines, des études analogues à celles de M. Jordan sur les courbes fermées.
+        </p>
+    </section>
+
+    <!-- Original: II. — Définition de l'intégrale. (Section II, p. 45) -->
+    <section xml:id="ch3-section-definition-integrale">
+        <title>Définition de l'intégrale</title>
+
+        <p>
+            Soit une fonction <m>f(x)</m> continue positive, définie dans un intervalle positif <m>(a, b)</m>, et le domaine <m>abBA</m> que nous lui avons attaché (<em>fig.</em> 1, p. 2)<!-- XREF: page 2 (PDF 16), Fig. 1 of Chapter I (ch1) -->. Cherchons si ce domaine est quarrable. Pour cela, divisons <m>(a, b)</m> en intervalles partiels <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_p</m>. Le plus grand rectangle, de base <m>\delta_i</m> et dont tous les points font partie du domaine <m>abBA</m>, a pour hauteur la limite inférieure <m>l_i</m> de <m>f</m> dans <m>\delta_i</m>. Le plus petit rectangle, de base <m>\delta_i</m> et qui contient tous les points du domaine qui se projettent sur <m>\delta_i</m>, a pour hauteur la limite supérieure <m>L_i</m> de <m>f</m> dans <m>\delta_i</m>.
+        </p>
+
+        <p>
+            De ceci résulte que les deux sommes
+            <md>
+                <mrow>\underline{S} = \Sigma\delta_i l_i, \qquad \overline{S} = \Sigma\delta_i L_i,</mrow>
+            </md>
+            <!-- page 46 (PDF 60) -->
+            tendent, quand le maximum des <m>\delta</m> tend vers zéro, vers des limites déterminées qui sont les étendues intérieure et extérieure du domaine. Or <m>\underline{S} - \overline{S}</m> tend vers zéro, car les fonctions continues sont à oscillation moyenne nulle, le domaine <m>abBA</m> est donc quarrable.
+        </p>
+
+        <p>
+            Si nous employons la méthode du début, si nous appelons <em>intégrale définie de <m>f</m> dans <m>(a, b)</m></em> l'aire de <m>abBA</m>, nous retrouvons l'intégrale de Cauchy. Il n'y a, entre cette définition et celle de Cauchy, que des différences de forme.
+        </p>
+
+        <p>
+            Dans le cas où <m>f(x)</m> n'est pas toujours positive, la courbe <m>AB</m> rencontre l'axe des <m>x</m> un nombre fini ou infini de fois et l'on a deux espèces de domaines, les uns au-dessus de <m>ox</m>, les autres au-dessous. Chacun de ces domaines est quarrable d'après ce qui précède.
+        </p>
+
+        <p>
+            La somme des aires de ceux qui sont au-dessus de <m>ox</m>, diminuée de la somme des aires de ceux qui sont au-dessous, est, par définition, l'intégrale de <m>f(x)</m><!-- Original: footnote 1, p. 46 --><fn>Les deux sommes qui figurent dans cette définition existent bien, puisque l'ensemble de tous les domaines peut être enfermé dans une circonférence de rayon fini<!-- No final period is printed (PDF 60). --></fn>.
+        </p>
+
+        <p>
+            Considérons maintenant une fonction <m>f(x)</m> quelconque, définie dans l'intervalle positif <m>(a, b)</m>. Soit <m>E(f)</m> l'ensemble des points dont les deux coordonnées sont liées par la seule condition que <m>y</m> ne soit pas extérieur à l'intervalle positif ou négatif <m>[0, f(x)]</m>. En d'autres termes, on a
+            <md>
+                <mrow>y f(x) \geqq 0 \qquad \text{et} \qquad 0 \leqq y^2 \leqq \overline{f(x)}^{2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'axe des <m>x</m> partage cet ensemble en deux autres&#xa0;: les points situés au-dessus de <m>ox</m> forment <m>E_1[f(x)]</m>, ceux qui sont au-dessous forment <m>E_2[f(x)]</m>. Quant aux points situés sur <m>ox</m>, on les mettra indifféremment dans <m>E_1</m> ou <m>E_2</m>, cela importe peu dans la suite, car ils forment un groupe intégrable du plan.
+        </p>
+
+        <p>
+            Par analogie avec la définition précédente, il est naturel d'appeler <em>intégrale de <m>f</m></em> la différence
+            <md>
+                <mrow>I = e[E_1(f)] - e[E_2(f)],</mrow>
+            </md>
+            lorsque <m>E_1</m> et <m>E_2</m> sont mesurables J.
+        </p>
+
+        <p>
+            Lorsqu'un ensemble n'est pas mesurable J, son étendue peut
+            <!-- page 47 (PDF 61) -->
+            être considérée comme un nombre indéterminé dont les deux limites d'indétermination sont les étendues intérieure et extérieure de l'ensemble; cela conduit, pour <m>I</m>, aux deux limites d'indétermination
+            <md>
+                <mrow>\underline{I} = e_i[E_1(f)] - e_e[E_2(f)], \qquad \overline{I} = e_e[E_1(f)] - e_i[E_2(f)]</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous allons calculer ces deux limites d'indétermination et pour cela supposons d'abord que <m>f</m> n'est jamais négative, c'est-à-dire que <m>E_2</m> ne contient aucun point. Le calcul des étendues intérieure et extérieure de <m>E</m> (ou <m>E_1</m>) se fait comme dans le cas où <m>f</m> est continue, c'est-à-dire que ces étendues sont les limites des deux nombres <m>\underline{S}</m> et <m>\overline{S}</m>. Les étendues sont donc les intégrales par défaut et par excès de <m>f</m>.
+        </p>
+
+        <p>
+            Pour étudier le cas général posons <m>f = f_1 - f_2</m>, où <m>f_1</m> est égale à <m>f</m> quand <m>f</m> est positive ou nulle, et est nulle quand <m>f</m> est négative. On a alors, évidemment,
+            <md>
+                <mrow>e_i[E_1(f)] = \underline{\int} f_1\,dx, \amp\qquad e_e[E_1(f)] = \overline{\int} f_1\,dx,</mrow>
+                <mrow>e_i[E_2(f)] = \underline{\int} f_2\,dx, \amp\qquad e_e[E_2(f)] = \overline{\int} f_2\,dx,</mrow>
+            </md>
+            donc
+            <md>
+                <mrow>\underline{I} = \underline{\int} f_1\,dx + \underline{\int} -f_2\,dx, \qquad \overline{I} = \overline{\int} f_1\,dx + \overline{\int} -f_2\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il est, en général, impossible de remplacer des sommes d'intégrales par excès ou par défaut par les intégrales par excès ou par défaut de la somme (p. 34)<!-- XREF: page 34 (PDF 48), Chapter II (ch2), § IV, section ch2-section-integrales-defaut-exces -->, parce que le maximum d'une somme est, en général, plus petit que la somme des maxima des termes de la somme, tandis que le minimum est, généralement, plus grand que la somme des minima. Mais ici, dans tout intervalle, le maximum (ou le minimum) de <m>f = f_1 - f_2</m> est bien la somme des maxima (ou des minima) de <m>f_1</m> et de <m>-f_2</m>. On peut donc écrire
+            <md>
+                <mrow>\underline{I} = \underline{\int} f\,dx. \qquad \overline{I} = \overline{\int} f\,dx.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: italic sentence set as a paragraph of its own, p. 47 (PDF 61); kept as an italic paragraph, not a block (see notes). -->
+        <p>
+            <em>Nous retrouvons ainsi les intégrales de M. Darboux et nous avons leur signification géométrique.</em>
+        </p>
+
+        <!-- page 48 (PDF 62) -->
+        <p>
+            Remarquons que <m>E(f)</m> est mesurable J quand <m>E_1</m> et <m>E_2</m> le sont et que, inversement, si <m>E(f)</m> est mesurable J, <m>E_1</m> et <m>E_2</m> le sont aussi. Ainsi, notre définition géométrique de l'intégrale s'applique lorsque <m>E</m> est mesurable J, mais, dans ce cas, et dans ce cas seulement, <m>\overline{I}</m> et <m>\underline{I}</m> sont égaux, c'est-à-dire que les intégrales <m>\overline{\int} f\,dx</m> et <m>\underline{\int} f\,dx</m> sont égales, donc&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 48 (PDF 62) -->
+        <theorem xml:id="ch3-theorem-integrable-mesurable">
+            <statement>
+                <p>
+                    Pour qu'une fonction bornée <m>f</m> soit intégrable au sens de Riemann, il faut et il suffit que <m>E(f)</m> soit mesurable J superficiellement; dans ce cas, l'on a
+                    <md>
+                        <mrow>I = \int f\,dx.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            La définition géométrique de l'intégrale est entièrement équivalente à la définition analytique donnée par Riemann.
+        </p>
+    </section>
 </chapter>
