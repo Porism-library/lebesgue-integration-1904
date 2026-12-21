@@ -1,0 +1,17 @@
+entry: ch7
+decisions:
+  - pdf_page: 117
+    where: "§ II, footnote 2 (pp. 103-104), 'dès que les intégrales des fonctious ψ le sont'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'fonctious' (a turned n). It had been silently set right as 'fonctions'. It is now kept as printed, with a comment, as the book does for its other misprints ('infinite' in the same footnote)."
+  - pdf_page: 141
+    where: "§ VII, p. 127, 'projection sur le plan des xy; σ est une fonction de s'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The mark after 'xy' is a semicolon on the page, not a colon. Read at 150 dpi only, because zoom was not available (Bash denied)."
+summary: "There were two findings, both from reviewer claude, and both were right: a misprint ('fonctious') that had been silently corrected is now kept as printed with a comment, and a colon is now a semicolon. Only findings-claude.yml could be found; no other reviewer's findings file could be read."
