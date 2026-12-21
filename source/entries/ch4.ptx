@@ -2,7 +2,537 @@
 <!-- Original: IV. Les fonctions à variation bornée -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Les fonctions à variation bornée</title>
-    <p>
-        Not yet transcribed (printed pages 49-63).
-    </p>
+
+    <!-- page 49 (PDF 63) -->
+    <!-- Original: I. — Les fonctions à variation bornée. (Section I, p. 49) -->
+    <section xml:id="ch4-section-fonctions-variation-bornee">
+        <title>Les fonctions à variation bornée</title>
+
+        <p>
+            La notion de mesure linéaire est une généralisation de la notion de longueur d'un segment, une autre généralisation conduit à la définition de la longueur d'un arc de courbe. En étudiant les questions relatives à la rectification des courbes, nous aurons l'occasion d'appliquer quelques-uns des résultats que nous avons obtenus sur l'intégrale; nous verrons, en même temps, l'importance d'une classe de fonctions définies par M. Jordan&#xa0;: les fonctions à variation bornée.
+        </p>
+
+        <p xml:id="ch4-p-definition-variation">
+            Soit une fonction <m>f(x)</m> bornée<!-- Original: footnote 1, p. 49 --><fn>Il est d'ailleurs évident qu'une fonction non bornée ne peut satisfaire aux définitions qui suivent.</fn> définie dans un intervalle positif fini <m>(a, b)</m>. Partageons <m>(a, b)</m> à l'aide des points
+            <md>
+                <mrow>a_0 = a \leqq a_1 \leqq a_2 \leqq \dots \leqq a_n = b;</mrow>
+            </md>
+            la somme
+            <md>
+                <mrow>v = |f(a_1) - f(a_0)| + |f(a_2) - f(a_1)| + \dots + |f(a_n) - f(a_{n-1})|</mrow>
+            </md>
+            est ce que l'on appelle la variation de <m>f(x)</m> pour le système de points <m>a_0</m>, <m>a_1</m>, <m>\dots</m>, <m>a_n</m>. Si, quel que soit le système des points de division, <m>v</m> est bornée, la fonction est dite à <em>variation totale finie</em> ou, simplement, à <em>variation bornée;</em> la variation totale étant, par définition, la plus grande limite de <m>v</m> quand le maximum <m>\lambda</m> de la longueur des intervalles partiels employés tend vers zéro. Il est à remarquer que si, entre les points de division choisis, on intercale de nouveaux points, on augmente <m>v</m> ou, du moins, on ne le
+            <!-- page 50 (PDF 64) -->
+            diminue pas; en intercalant ainsi indéfiniment de nouveaux points, de manière que <m>\lambda</m> tende vers zéro, on a une suite de nombres <m>v</m> tendant vers une limite, finie ou non, qui est au moins égale au nombre <m>v</m> dont on est parti. On peut donc dire que la variation totale de <m>f</m> est la limite supérieure de l'ensemble des nombres <m>v</m><!-- Original: footnote 1, p. 50 --><fn>Et non plus la limite supérieure de la limite des nombres <m>v</m>.</fn>.
+        </p>
+
+        <p>
+            On voit aussi très simplement que, dans les définitions précédentes, on peut remplacer <m>v</m> par
+            <md>
+                <mrow>o = \omega_1 + \omega_2 + \dots + \omega_n,</mrow>
+            </md>
+            où <m>\omega_i</m> est l'oscillation de <m>f</m> dans <m>(a_{i-1}, a_i)</m>, les extrémités comprises.
+        </p>
+
+        <p>
+            À cause de cette propriété, quelques auteurs appellent les fonctions qui nous occupent <em>fonctions à oscillation totale finie;</em> l'oscillation totale étant la limite supérieure des <m>o</m>.
+        </p>
+
+        <p>
+            <em>Une fonction à variation bornée est intégrable;</em> elle est, en effet, à oscillation moyenne nulle, puisque cette oscillation est la limite, quand <m>\lambda</m> tend vers zéro, de
+            <md>
+                <mrow>\Sigma(a_i - a_{i-1})\omega_i \leqq \Sigma\lambda\omega_i = \lambda\Sigma\omega_i = \lambda o \leqq \lambda O,</mrow>
+            </md>
+            <m>O</m> étant l'oscillation totale de <m>f(x)</m>.
+        </p>
+
+        <p>
+            L'intégrabilité résulte aussi de cette proposition évidente&#xa0;: <em>les points en lesquels une fonction à variation bornée a une oscillation supérieure à <m>\alpha</m> (<m>\alpha \gt 0</m>) sont en nombre fini</em> et, par suite, forment bien un groupe intégrable.
+        </p>
+
+        <p>
+            Choisissons des nombres <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\dots</m> qui tendent vers zéro en décroissant. Les points en lesquels l'oscillation est supérieure à <m>\alpha_n</m> sans être supérieure à <m>\alpha_{n-1}</m> sont en nombre fini, de sorte qu'<em>une fonction à variation bornée a au plus une infinité dénombrable de points de discontinuité</em>.
+        </p>
+
+        <p>
+            La réciproque n'est pas vraie; il existe même des fonctions continues à variation non bornée.
+        </p>
+
+        <p>
+            L'oscillation d'une somme <m>f_1 + f_2</m> étant, dans un intervalle quelconque, au plus égale à la somme des oscillations de <m>f_1</m> et <m>f_2</m> dans cet intervalle, l'oscillation totale de <m>f_1 + f_2</m> est, au plus, la somme des oscillations totales de <m>f_1</m> et <m>f_2</m>. <em>Donc la somme de deux fonctions à variation bornée est une fonction à variation bornée.</em>
+        </p>
+
+        <!-- page 51 (PDF 65) -->
+        <p>
+            Des raisonnements analogues permettraient de démontrer que les opérations effectuées à la page 30<!-- XREF: page 30 (PDF 44), the operations on integrable functions at the start of Chapter II, § III, ch2-section-proprietes-integrale -->, sur des fonctions intégrables, donnent des fonctions à variation bornée quand elles sont effectuées sur des fonctions à variation bornée.
+        </p>
+
+        <p>
+            Mais il n'est pas vrai qu'une série uniformément convergente de fonctions à variation bornée donne nécessairement une fonction à variation bornée. La propriété qui remplace celle-là est la suivante&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 51 (PDF 65) -->
+        <theorem xml:id="ch4-theorem-limite-variation">
+            <statement>
+                <p>
+                    La limite vers laquelle tend (uniformément ou non) une suite de fonctions à variations totales au plus égales à <m>M</m> est une fonction dont la variation totale est au plus égale à <m>M</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            En effet, prenons une division de l'intervalle, la variation correspondante des termes de la suite tend vers la variation relative à la limite et à la division employée; donc, cette variation est au plus égale à <m>M</m> et il en est de même de la variation totale de la limite.
+        </p>
+
+        <p>
+            Ce qui précède nous permettrait de citer des fonctions à variation totale bornée. Une fonction croissante est, en effet, une fonction à variation totale finie et égale à <m>f(b) - f(a)</m>; de même, une fonction décroissante est à variation bornée. Par suite, la différence de deux fonctions croissantes est une fonction à variation bornée. Nous allons démontrer maintenant la réciproque&#xa0;: <em>toute fonction à variation bornée est la différence de deux fonctions jamais décroissantes</em>.
+        </p>
+
+        <p>
+            Reprenons la variation
+            <md>
+                <mrow>v = |f(a_1) - f(a_0)| + |f(a_2) - f(a_1)| + \dots + |f(a_n) - f(a_{n-1})|;</mrow>
+            </md>
+            et soit <m>p</m> la somme de celles des quantités <m>f(a_i) - f(a_{i-1})</m> qui sont positives et <m>-n</m> la somme de celles qui sont négatives. On a évidemment
+            <md>
+                <mrow>v = p + n, \qquad f(b) - f(a) = p - n,</mrow>
+            </md>
+            d'où
+            <md>
+                <mrow>v = 2p + f(a) - f(b), \qquad v = 2n + f(b) - f(a),</mrow>
+            </md>
+            <m>p</m> est la variation positive pour la division choisie, <m>n</m> la variation négative. Les deux dernières égalités montrent que les limites supérieures <m>V</m>, <m>P</m>, <m>N</m>, de <m>v</m>, <m>p</m>, <m>n</m>, que l'on appelle <em>variation totale,</em>
+            <!-- page 52 (PDF 66) -->
+            <em>variation totale positive, variation totale négative,</em> sont liées par les mêmes relations que <m>v</m>, <m>p</m>, <m>n</m>.
+        </p>
+
+        <p>
+            Soient <m>V(x)</m>, <m>P(x)</m>, <m>N(x)</m> les trois variations totales dans <m>(a, x)</m>, (<m>x \gt a</m>), on a
+            <md>
+                <mrow>f(x) = f(a) + P(x) - N(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Mais <m>P(x)</m> et <m>N(x)</m> ne peuvent pas décroître quand <m>x</m> croît, donc le théorème est démontré.
+        </p>
+
+        <p>
+            On a, de plus,
+            <md>
+                <mrow>V(x) = P(x) + N(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Une fonction à variation bornée peut être mise d'une infinité de manières sous la forme d'une différence de deux fonctions croissantes. Si l'on ajoute à <m>P(x)</m> et <m>N(x)</m> une même fonction <m>\lambda(x)</m> non décroissante, on obtient deux fonctions non décroissantes <m>P_1(x)</m> et <m>N_1(x)</m> telles que l'on ait
+            <md>
+                <mrow>f(x) = f(a) + P_1(x) - N_1(x).</mrow>
+            </md>
+        </p>
+
+        <p>
+            On voit facilement que les fonctions non décroissantes <m>P_1</m> et <m>N_1</m> les plus générales satisfaisant à cette égalité sont celles qui viennent d'être construites.
+        </p>
+
+        <p>
+            Pour calculer la variation totale d'une fonction discontinue comme limite d'une suite de variations <m>v</m>, il faut choisir d'une manière très particulière les points de division; par exemple, pour une fonction qui est partout nulle, sauf à l'origine, il faut que l'origine soit un point de division. Pour les fonctions continues on a cette propriété&#xa0;: <em>la variation d'une fonction continue, relative à une division quelconque, tend uniformément vers la variation totale de cette fonction quand le maximum <m>\lambda</m> de la longueur des intervalles employés tend vers zéro.</em>
+        </p>
+
+        <p>
+            Soient, en effet, deux suites de divisions <m>D_1</m>, <m>D_2</m>, <m>\dots</m>; <m>\Delta_1</m>, <m>\Delta_2</m>, <m>\dots</m> pour lesquelles les <m>\lambda</m> tendent vers zéro, et soit <m>\lambda_j</m> la valeur de <m>\lambda</m> pour <m>\Delta_j</m>. Le maximum de l'oscillation de <m>f(x)</m> dans un intervalle d'étendue <m>\lambda_j</m> est un nombre <m>\varepsilon_j</m> qui tend vers zéro avec <m>\lambda_j</m>. Comparons les variations <m>v_i</m>, <m>v'_j</m> relatives à <m>D_i</m> et <m>\Delta_j</m>.
+        </p>
+
+        <p>
+            Les intervalles de <m>\Delta_j</m> étant toujours partagés en deux classes, soient <m>d'</m> ceux qui ne contiennent aucun des points de division de <m>D_i</m>. Considérons tous ceux des <m>d'</m> qui sont entre <m>x_i</m> et <m>x_{i+1}</m>, ils
+            <!-- page 53 (PDF 67) -->
+            couvrent un intervalle dont l'origine est entre <m>x_i</m> et <m>x_i + \lambda_j</m> et dont l'extrémité est entre <m>x_{i+1} - \lambda_j</m> et <m>x_{i+1}</m>. Les valeurs de <m>f(x)</m> pour cette origine et cette extrémité diffèrent de <m>\varepsilon_j</m> au plus des nombres <m>f(x_i)</m>, <m>f(x_{i+1})</m>. La contribution dans <m>v'_j</m> des intervalles considérés est donc au moins
+            <md>
+                <mrow>|f(x_{i+1}) - f(x_i)| - 2\varepsilon_j,</mrow>
+            </md>
+            et la contribution de tous les <m>d'</m> dans <m>v'_j</m> est au moins égale à
+            <md>
+                <mrow>\Sigma[|f(x_{i+1}) - f(x_i)| - 2\varepsilon_j] = v_i - 2n\varepsilon_j,</mrow>
+            </md>
+            si les points de division de <m>D_i</m> sont en nombre <m>n</m>. On a, à plus forte raison,
+            <md>
+                <mrow>v'_j \geqq v_i - 2n\varepsilon_j,</mrow>
+            </md>
+            et l'une quelconque des limites des <m>v'_j</m> est au moins égale à l'une quelconque des limites des <m>v_i</m>. Mais on peut permuter <m>v'_j</m> et <m>v_i</m>, donc les <m>v'_j</m> et les <m>v_i</m> tendent vers une même limite bien déterminée.
+        </p>
+
+        <p>
+            Voici une conséquence immédiate de cette propriété&#xa0;: <em>les trois variations totales d'une fonction continue à variation bornée sont des fonctions continues</em>. Il suffit de le démontrer pour <m>V(x)</m> puisque <m>P(x)</m> et <m>N(x)</m> s'expriment immédiatement à l'aide de <m>f(x)</m> et de <m>V(x)</m>.
+        </p>
+
+        <p>
+            <!-- As printed: the first point of the division is "a₁" (zoomed at 600 dpi, PDF 67); the next sentence has "a". -->
+            Pour calculer <m>V(x_0)</m>, j'emploie une division <m>a_1</m>, <m>x_1</m>, <m>\dots</m>, <m>x_n</m>, <m>x_0</m>; la variation <m>v</m> correspondant à cette division est égale à celle correspondant à <m>a</m>, <m>x_1</m>, <m>\dots</m>, <m>x_n</m> plus <m>|f(x_0) - f(x_n)|</m>, <m>v</m> est donc au plus égale à
+            <md>
+                <mrow>V(x_1) + |f(x_0) - f(x_n)| \leqq V(x_0 - 0) + |f(x_0) - f(x_n)|;</mrow>
+            </md>
+            et puisque <m>f(x_0) - f(x_n)</m> tend vers zéro, quand on fait tendre vers zéro le maximum de <m>x_{i+1} - x_i</m>, <m>V(x_0)</m> est au plus égale à <m>V(x_0 - 0)</m>. Mais <m>V(x)</m> est une fonction croissante,
+            <md>
+                <mrow>V(x_0) = V(x_0 - 0),</mrow>
+            </md>
+            la fonction est continue à gauche.
+        </p>
+
+        <p>
+            Étudions la variation totale de <m>f_1(x) = f(-x)</m> entre <m>-b</m> et <m>-x</m>, (<m>x \lt b</m>); cette variation totale est évidemment égale à
+            <md>
+                <mrow>V(b) - V(x).</mrow>
+            </md>
+            Considérée comme fonction de <m>-x</m>, elle est continue à gauche
+            <!-- page 54 (PDF 68) -->
+            de <m>-x_0</m>; donc, en tant que fonction de <m>x</m>, elle est continue à droite de <m>x_0</m>. La fonction <m>V(x)</m> est donc continue.
+        </p>
+
+        <p>
+            La seconde partie de cette démonstration suppose essentiellement que la fonction est à variation bornée. Si <m>V(x)</m> devenait brusquement infinie pour <m>x \gt x_0</m>, et nous verrons que cela est possible, le symbole <m>V(b) - V(x)</m> n'aurait aucun sens pour <m>x \gt x_0</m>.
+        </p>
+
+        <p>
+            Puisque <m>P(x)</m> et <m>N(x)</m> sont des fonctions continues, <em>toute fonction continue à variation bornée est la différence de deux fonctions continues non décroissantes.</em>
+        </p>
+
+        <p>
+            La variation <m>v</m>, pour la division <m>D</m>, a été définie seulement dans le cas où <m>D</m> ne contient qu'un nombre fini d'intervalles; pour la suite, il est utile d'étudier un cas où <m>D</m> comprend une infinité d'intervalles. C'est le cas où les points de division de <m>D</m> forment un ensemble réductible <m>E</m>; alors nous appellerons <em>variation <m>u</m></em>, pour cette division, la somme de la série <m>\Sigma|f(x_i) - f(x_{i-1})|</m>, étendue à tous les intervalles <m>(x_{i-1}, x_i)</m> contigus<!-- Original: footnote 1, p. 54 --><fn>Un intervalle <m>(x_{i-1}, x_i)</m> est dit <em>contigu</em> à un ensemble <m>E</m> s'il ne contient pas de points de <m>E</m> et si ses extrémités font partie de <m>E</m> ou de <m>E'</m>. La dénomination d'intervalle contigu est due à M. R. Baire.</fn> à <m>E</m>.
+        </p>
+
+        <p>
+            Nous allons comparer l'ensemble des variations <m>u</m> qui viennent d'être définies à l'ensemble des variations <m>v</m> antérieurement définies.
+        </p>
+
+        <p>
+            L'ensemble des <m>u</m> contient l'ensemble des <m>v</m>, donc la limite supérieure de l'ensemble des <m>u</m> est au moins égale à la limite supérieure de l'ensemble des <m>v</m>. Il suffira de démontrer que <m>u</m> est toujours inférieure à la variation totale pour qu'il soit prouvé que la limite supérieure des <m>u</m> est la variation totale <m>V</m>.
+        </p>
+
+        <p>
+            <!-- As printed: "(α; β)" with a semicolon separator (zoomed, PDF 68), a misprint for the comma of an interval; kept as printed. -->
+            <!-- As printed: "dans U", an upright capital U (zoomed at 600 dpi, PDF 68), where the argument has u elsewhere. -->
+            Soit <m>(\alpha, \beta)</m> un intervalle contigu à <m>E'</m>. Soient <m>\alpha_1</m> et <m>\beta_1</m> deux points situés dans <m>(\alpha; \beta)</m>; la contribution de <m>(\alpha_1, \beta_1)</m> dans <m>U</m> est au plus égale à celle qu'il fournit dans <m>V</m>, puisque <m>E</m> ne contient qu'un nombre fini de points dans <m>(\alpha_1, \beta_1)</m>. Faisons tendre les points <m>\alpha_1</m> et <m>\beta_1</m> vers <m>\alpha</m> et <m>\beta</m>, la proposition reste vraie et l'on trouve que <m>(\alpha, \beta)</m> fournit dans <m>V</m> une contribution au moins égale à celle qu'il donne dans <m>u</m>.
+        </p>
+
+        <p>
+            On prouvera de même que la proposition est vraie dans un intervalle contigu à <m>E''</m> ou <m>E'''</m>, <m>\dots</m>; mais l'un des dérivés de <m>E</m> étant nul dans <m>(a, b)</m>, la proposition est vraie pour <m>(a, b)</m>.
+        </p>
+
+        <p>
+            Ainsi les <m>u</m> peuvent remplacer les <m>v</m>.
+        </p>
+
+        <!-- page 55 (PDF 69) -->
+        <p>
+            Lorsqu'il s'agit d'une fonction continue, le nombre <m>u</m>, comme le nombre <m>v</m>, tend uniformément vers la variation totale, quand le maximum <m>\lambda</m> de la longueur des intervalles contigus à <m>E</m> tend vers zéro.
+        </p>
+
+        <p>
+            <!-- The mark after the bracket is faint (PDF 69): read as a comma. -->
+            La série <m>u</m> étant convergente, la série <m>\Sigma[f(x_i) - f(x_{i-1})]</m>, étendue à tous les intervalles contigus à <m>E</m>, est absolument convergente. On peut donc parler de la somme de ses termes positifs et de la somme de ses termes négatifs, ces deux sommes peuvent servir à définir <m>P</m> et <m>N</m>.
+        </p>
+
+        <p xml:id="ch4-p-fonction-xi">
+            Il est important de remarquer qu'on ne peut pas remplacer l'ensemble réductible <m>E</m> par un ensemble non dense quelconque sans que certaines des propriétés précédentes cessent d'être vraies. Soit, en effet, la fonction <m>\xi(x)</m> définie par
+            <md>
+                <mrow>2\xi(x) = \frac{a_1}{2} + \frac{a_2}{2^2} + \frac{a_3}{2^3} + \dots,</mrow>
+            </md>
+            quand
+            <md>
+                <mrow>x = \frac{a_1}{3} + \frac{a_2}{3^2} + \frac{a_3}{3^3} + \dots,</mrow>
+            </md>
+            où les <m>a</m> sont égaux à <m>0</m> ou à <m>2</m>. <m>x</m> appartient alors à l'ensemble <m>Z</m>. On vérifie immédiatement que, pour les deux extrémités d'un intervalle contigu à <m>Z</m>, <m>\xi</m> prend la même valeur: nous assujettissons <m>\xi</m> à rester constante dans un tel intervalle. <m>\xi(x)</m> est maintenant partout définie; c'est une fonction croissante et, cependant, on trouvera zéro pour <m>u</m>, si, parmi les points de division employés, se trouvent les points de <m>Z</m>.
+        </p>
+
+        <p>
+            Je terminerai en donnant quelques exemples des diverses particularités qui ont été signalées.
+        </p>
+
+        <p>
+            La fonction <m>x\sin\frac{1}{x}</m> est égale à <m>(-1)^{K+1}\frac{1}{K\pi - \frac{\pi}{2}}</m> pour <m>x = \frac{1}{K\pi - \frac{\pi}{2}}</m>, donc, si l'on emploie ces valeurs de <m>x</m> pour calculer <m>u</m> dans l'intervalle <m>\left(0, \frac{1}{\pi}\right)</m>, on trouve
+            <md>
+                <mrow>u = \frac{1}{K\pi - \frac{\pi}{2}} + \frac{2}{2K\pi - \frac{\pi}{2}} + \frac{2}{3K\pi - \frac{\pi}{2}} + \dots.</mrow>
+            </md>
+            et la fonction est à variation non bornée bien qu'elle soit continue.
+        </p>
+
+        <p>
+            Pour une fonction continue nulle pour <m>x</m> négatif, égale à <m>x\sin\frac{1}{x}</m>
+            <!-- page 56 (PDF 70) -->
+            pour <m>x</m> positif, la variation totale de <m>-1</m> à <m>x</m> saute brusquement de <m>0</m> à <m>\infty</m> quand <m>x</m> dépasse la valeur <m>0</m>.
+        </p>
+
+        <p>
+            La fonction <m>x\sin\frac{1}{x}</m> a une infinité de maxima et de minima, mais cette condition ne suffit pas pour qu'une fonction soit à variation non bornée. La fonction <m>x^2\sin\frac{1}{x^{\frac{4}{3}}}</m> admet un maximum ou un minimum, et un seul, dans chaque intervalle <m>\left(\frac{1}{(K\pi)^{\frac{3}{4}}}, \frac{1}{[(K + 1)\pi]^{\frac{3}{4}}}\right)</m>; si l'on remarque que la valeur absolue de ce maximum ou de ce minimum est au plus <m>\frac{1}{(K\pi)^{\frac{3}{2}}}</m>, on voit que la fonction est à variation totale finie au plus égale à <m>2\sum\frac{1}{(K\pi)^{\frac{3}{2}}}</m>.
+        </p>
+
+        <p>
+            Les deux fonctions précédentes n'ont une infinité de maxima et de minima que dans le voisinage de l'origine; si l'on veut qu'il en soit ainsi autour de tout point, il faut appliquer le principe de condensation des singularités. Il est nécessaire d'employer ce principe d'une façon assez particulière parce que la limite vers laquelle tendent uniformément des fonctions à variation bornée peut être à variation non bornée et parce que les maxima et minima ne se conservent pas dans l'addition.
+        </p>
+
+        <p>
+            Considérons les deux fonctions, définies dans <m>(-1, +1)</m>,
+            <md>
+                <mrow>a(x) = x\sin\frac{\pi}{x}, \qquad b(x) = x^2\sin\frac{\pi}{x^{\frac{4}{3}}};</mrow>
+            </md>
+            l'une et l'autre s'annulent pour <m>-1</m> et <m>+1</m>, la première est à variation totale <m>V</m> infinie, la seconde à variation totale <m>V</m> bornée. <m>f_1(x)</m> désignera l'une ou l'autre de ces deux fonctions.
+        </p>
+
+        <p>
+            <m>f_1(x)</m> a une infinité de maxima et de minima qui se présentent quand <m>x</m> appartient à un certain ensemble <m>E_1</m>.
+        </p>
+
+        <p>
+            <m>f_2(x)</m> est une fonction continue qui s'annule aux points de <m>E_1</m> et qui, dans l'intervalle <m>(\alpha, \beta)</m> de deux maxima et minima consécutifs, est égale à
+            <md>
+                <mrow>\frac{(\beta - \alpha)}{2} f_1\left[\frac{2}{\beta - \alpha}\left(x - \frac{\alpha + \beta}{2}\right)\right].</mrow>
+            </md>
+            <m>f_2(x)</m> a même variation totale que <m>f_1(x)</m> parce que, dans <m>(\alpha, \beta)</m>, la variation totale de <m>f_2(x)</m> est <m>\frac{\beta - \alpha}{2}V</m>.
+        </p>
+
+        <!-- page 57 (PDF 71) -->
+        <p>
+            La fonction <m>f_1 + \frac{1}{2^2}f_2</m> a, dans chaque intervalle <m>(\alpha, \beta)</m>, une infinité de maxima et de minima; en effet, si <m>f_1 = a</m>, elle est à variation non bornée dans <m>(\alpha, \beta)</m> et si <m>f_1 = b</m>, <m>f_1</m> a une dérivée bornée dans <m>(\alpha, \beta)</m>, tandis que la dérivée de <m>f_2</m> prend toutes les valeurs positives et négatives. Soit <m>E_2</m> l'ensemble des valeurs de <m>x</m> pour lesquelles <m>f_1 + \frac{1}{2^2}f_2</m> est maximum ou minimum.
+        </p>
+
+        <p>
+            En opérant, à partir de <m>E_1 + E_2</m>, comme à partir de <m>E_1</m>, on formera <m>f_3</m>, d'où <m>f_1 + \frac{1}{2^2}f_2 + \frac{1}{3^2}f_3</m> et <m>E_3</m><!-- Original: footnote 1, p. 57 --><fn>Pour être tout à fait rigoureux, il faudrait démontrer que la somme des longueurs des intervalles contigus à <m>E_1 + E_2</m>, intervalles qui jouent le rôle des <m>(\alpha, \beta)</m>, est égale à <m>2</m> comme la somme des différences <m>\beta - \alpha</m>. Cela est presque évident et résulte, si l'on veut, de ce que <m>E_1 + E_2</m> est d'étendue extérieure nulle.</fn>.
+        </p>
+
+        <p>
+            En continuant ainsi, on définit les différents termes de la série
+            <md>
+                <mrow>f(x) = f_1(x) + \frac{1}{2^2}f_2(x) + \frac{1}{3^2}f_3(x) + \dots,</mrow>
+            </md>
+            qui est uniformément convergente, car <m>|f_i|</m> est inférieure à <m>1</m>.
+        </p>
+
+        <p>
+            La fonction continue <m>f(x)</m> a des maxima et des minima dans tout intervalle. Dans un intervalle quelconque <m>(l, m)</m>, en effet, pourvu que <m>n</m> soit assez grand, il y a plus de deux points de <m>E_n</m>. Supposons qu'il y ait les trois points consécutifs <m>r</m>, <m>s</m>, <m>t</m> de <m>E_n</m>, <m>f</m> étant égale à <m>f_n</m> pour ces trois points, <m>f</m> aura un maximum ou un minimum, au moins, entre <m>r</m> et <m>t</m>, suivant que <m>s</m> correspond à un maximum ou à un minimum.
+        </p>
+
+        <p>
+            De là résulte aussi que la variation totale de <m>f</m> est au moins égale à celle de <m>s_n = f_1 + \frac{1}{2^2}f_2 + \dots + \frac{1}{n^2}f_n</m>, donc <m>f</m> est à variation non bornée dans tout intervalle si <m>f_1 = a</m>. Au contraire, si <m>f_1 = b</m>, la variation totale de <m>s_n</m> étant finie et inférieure à <m>V\left(1 + \frac{1}{2^2} + \dots + \frac{1}{n^2}\right)</m>, <m>f</m> est à variation bornée dans tout intervalle (<em>voir</em> <xref ref="ch4-theorem-limite-variation" text="custom">p. 51</xref>).
+        </p>
+
+        <p>
+            Occupons-nous maintenant des fonctions discontinues à variation bornée.
+        </p>
+
+        <p>
+            Voici une propriété des points singuliers, qu'il était facile d'ailleurs de mettre directement en évidence, et qui résulte immédiatement de la construction de la fonction à variation bornée la
+            <!-- page 58 (PDF 72) -->
+            plus générale à partir de deux fonctions croissantes&#xa0;: <em>tous les points de discontinuité d'une fonction à variation bornée sont de première espèce</em>.
+        </p>
+
+        <p>
+            Soit <m>x_0</m> un point de discontinuité; la quantité
+            <md>
+                <mrow>s_g(x_0) = f(x_0) - f(x_0 - 0)</mrow>
+            </md>
+            est le saut de la fonction à gauche de <m>x_0</m>;
+            <md>
+                <mrow>s_d(x_0) = f(x_0 + 0) - f(x_0)</mrow>
+            </md>
+            est le saut à droite de <m>x_0</m>, enfin
+            <md>
+                <!-- The minus sign is faint (PDF 72). -->
+                <mrow>s(x_0) = f(x_0 + 0) - f(x_0 - 0)</mrow>
+            </md>
+            est le saut au point <m>x_0</m>.
+        </p>
+
+        <p>
+            Ceci posé, considérons la <em>fonction des sauts de <m>f(x)</m></em>
+            <md>
+                <mrow>\varphi(x) = \sum_{a \leqq x_i \lt x} s_d(x_i) + \sum_{a \lt x_i \leqq x} s_g(x_i),</mrow>
+            </md>
+            où chacune des séries contient tous les <m>x_i</m> qui satisfont à l'inégalité placée au-dessous du signe <m>\Sigma</m> correspondant. On verra aisément que ces deux séries sont absolument convergentes et que, si l'on pose
+            <md>
+                <mrow>f(x) = \varphi(x) + \psi(x),</mrow>
+            </md>
+            <m>\psi(x)</m> est une fonction continue à variation bornée; la variation totale de <m>f</m> étant la somme de celles de <m>\varphi</m> et de <m>\psi</m>.
+        </p>
+
+        <p>
+            La fonction discontinue la plus générale qui soit à variation bornée s'obtient donc, soit en faisant la différence de deux fonctions discontinues croissantes, soit en ajoutant à une fonction continue à variation bornée la fonction des sauts <m>\varphi(x)</m>. Cette seconde méthode montre qu'on peut choisir à volonté l'ensemble dénombrable des points de discontinuité, et même les sauts de droite et de gauche <m>s_d</m> et <m>s_g</m>, pourvu que les séries <m>\Sigma s_d(x)</m>, <m>\Sigma s_g(x)</m> soient absolument convergentes.
+        </p>
+
+        <p>
+            Par exemple, l'ensemble des points de discontinuité pourra être l'ensemble des nombres rationnels, les sauts étant, quand <m>x</m> s'écrit <m>\frac{a}{b}</m> sous forme irréductible,
+            <md>
+                <mrow>s_d = (-1)^a\frac{1}{a^2b^2}, \qquad s_g = (-1)^b\frac{1}{a^3b^3}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 59 (PDF 73) -->
+    <!-- Original: II. — Les courbes rectifiables. (Section II, p. 59) -->
+    <section xml:id="ch4-section-courbes-rectifiables">
+        <title>Les courbes rectifiables</title>
+
+        <p>
+            Soit une courbe <m>C</m> définie dans <m>(a, b)</m>
+            <md>
+                <mrow>x = x(t), \qquad y = y(t), \qquad z = z(t).</mrow>
+            </md>
+            <!-- As printed: the vertices are given as "a, α₁, α₂, ..., α_p, b" (Greek α, zoomed at 600 dpi, PDF 73), and the next sentence has "a, t₁, t₂, ..., t_p, b". -->
+            Considérons un polygone <m>P</m> inscrit dans cette courbe et dont les sommets, dans l'ordre où ils se rencontrent sur <m>P</m>, correspondent à des valeurs croissantes de <m>t</m><!-- Original: footnote 1, p. 59 --><fn>Quand nous parlerons d'un polygone inscrit dans une courbe, nous supposerons toujours cette dernière condition remplie.</fn>, <m>a</m>, <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\dots</m>, <m>\alpha_p</m>, <m>b</m>. On peut considérer <m>P</m> comme une courbe définie dans <m>(a, b)</m> à l'aide de fonctions <m>\xi(t)</m>, <m>\eta(t)</m>, <m>\zeta(t)</m> égales à <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> pour les valeurs <m>a</m>, <m>t_1</m>, <m>t_2</m>, <m>\dots</m>, <m>t_p</m>, <m>b</m> de <m>t</m>.
+        </p>
+
+        <p>
+            Ceci posé, soient deux suites de polygones inscrits dans <m>C</m>, <m>P_i</m> et <m>\pi_i</m>, et tels que le maximum des différences telles que <m>t_k - t_{k-1}</m> tende vers zéro avec <m>\frac{1}{i}</m> d'une part, avec <m>\frac{1}{j}</m> d'autre part. La longueur d'un polygone étant la somme des longueurs de ses côtés, nous allons comparer la longueur <m>s_i</m> de <m>P_i</m> à celle <m>\sigma_j</m> de <m>\pi_j</m>.
+        </p>
+
+        <p>
+            Supposons que deux sommets consécutifs <m>m_1</m>, <m>m_2</m> de <m>P_i</m> correspondent à <m>t = \theta_1</m> et <m>t = \theta_2</m>. Les points de <m>\pi_j</m>, <m>\mu_1</m>, <m>\mu_2</m>, qui correspondent à ces valeurs de <m>t</m> tendent, quand <m>j</m> augmente indéfiniment, vers <m>m_1</m>, <m>m_2</m>; la plus petite des limites, pour <m>j</m> infini, de la longueur de l'arc <m>\mu_1\mu_2</m> est donc au moins égale à la longueur du côté <m>m_1m_2</m>. Mais ceci est vrai pour chaque côté, et la plus petite limite des <m>\sigma_j</m> est au moins égale à <m>s_i</m>. Par suite les longueurs <m>s_i</m> et <m>\sigma_j</m> tendent vers la même limite quand <m>i</m> et <m>j</m> augmentent indéfiniment, et elles sont toujours inférieures à leur limite.
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 59 (PDF 73); the words "longueur de la courbe" are set in roman in the italic text. -->
+        <theorem xml:id="ch4-theorem-longueur-courbe">
+            <statement>
+                <p>
+                    Lorsque le maximum de la longueur des côtés d'un polygone inscrit dans une courbe tend vers zéro, la longueur de ce polygone tend vers la limite supérieure des longueurs des polygones inscrits dans la courbe. C'est cette limite que l'on appelle la <em>longueur de la courbe</em>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Une courbe est dite <em>rectifiable</em> si elle est de longueur finie. L'étude des courbes rectifiables a été entreprise par Ludwig
+            <!-- page 60 (PDF 74) -->
+            Scheeffer<!-- Original: footnote 1, p. 60 --><fn><articletitle>Allgemeine Untersuchungen über Rectification der Curven</articletitle> (<pubtitle>Acta mathematica</pubtitle>, t. V).</fn>, puis continuée par M. Jordan<!-- Original: footnote 2, p. 60 --><fn><pubtitle>Cours d'Analyse</pubtitle>, t. I, 2e édition. Scheeffer et M. Jordan ont aussi examiné le cas où <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> ne sont pas continues.</fn> à qui l'on doit le résultat suivant&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 60 (PDF 74) -->
+        <theorem xml:id="ch4-theorem-rectifiable">
+            <statement>
+                <p>
+                    Pour qu'une courbe soit rectifiable, il faut et il suffit que les fonctions <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> qui la définissent soient à variation bornée.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <!-- The projections δ_x, δ_y, δ_z (and δ on PDF 75-77) are printed with this typeface's curled δ, which resembles ∂. -->
+            En effet, un côté quelconque d'un polygone inscrit dans la courbe est de longueur au moins égale à chacune des projections <m>\delta_x</m>, <m>\delta_y</m>, <m>\delta_z</m> de ce côté sur les axes, et de longueur au plus égale à <m>\delta_x + \delta_y + \delta_z</m>. Mais la somme des projections <m>\delta_x</m> est la variation <m>v_x</m> de la fonction <m>x(t)</m> pour les valeurs de <m>t</m> correspondant aux sommets<!-- Original: footnote 3, p. 60 --><fn>La <!-- The o of "courbe" is broken in the print (PDF 74). -->courbe <m>x = x(t)</m>, <m>y = 0</m>, <m>z = 0</m>, qui sert dans ce raisonnement, est dite la <em>projection sur <m>ox</m> de la courbe donnée;</em> la projection sur <m>xoy</m> est <m>x = x(t)</m>, <m>y = y(t)</m>, <m>z = 0</m>.</fn>. La longueur du polygone est donc supérieure à <m>v_x</m>, <m>v_y</m> et <m>v_z</m> et inférieure à <m>v_x + v_y + v_z</m>; la propriété est démontrée.
+        </p>
+
+        <p>
+            De plus <em>la longueur de l'arc de <m>t_0</m> à <m>t</m> (<m>t \gt t_0</m>) d'une courbe rectifiable est une fonction continue non décroissante de <m>t</m></em>, puisque l'accroissement de cet arc, dans un intervalle quelconque, est compris entre les accroissements de <m>v_x</m> et <m>v_x + v_y + v_z</m>.
+        </p>
+
+        <p>
+            Pour calculer la longueur d'une courbe, on pourra se servir de polygones ayant une infinité de sommets correspondant à des valeurs de <m>t</m> formant un ensemble réductible; car le raisonnement du début s'applique à ces polygones.
+        </p>
+
+        <p>
+            <em>Une courbe rectifiable plane est quarrable,</em> car si on la divise en <m>n</m> morceaux de longueur égale à <m>\frac{s}{n}</m>, chacun d'eux peut être enfermé dans une circonférence de rayon <m>\frac{s}{2n}</m>, et la somme <m>\frac{\pi s^2}{4n}</m> des aires de ces cercles tend vers zéro avec <m>\frac{1}{n}</m>.
+        </p>
+
+        <p>
+            Supposons que <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> aient des dérivées intégrables&#xa0;: alors <m>|x'(t)|</m>, <m>|y'(t)|</m>, <m>|z'(t)|</m> sont aussi intégrables, car on peut écrire
+            <md>
+                <mrow>x'^2 = u, \qquad |x'| = +\sqrt{u},</mrow>
+            </md>
+            <!-- page 61 (PDF 75) -->
+            et si l'on élève au carré ou si l'on prend la racine carrée arithmétique d'une fonction intégrable on ne cesse pas d'avoir des fonctions intégrables.
+        </p>
+
+        <p>
+            Si <m>l</m>, <m>m</m>, <m>n</m>, <m>L</m>, <m>M</m>, <m>N</m> sont les limites inférieures et supérieures de <m>|x'|</m>, <m>|y'|</m>, <m>|z'|</m> dans un intervalle <m>(t_1, t_2)</m>, les sommes telles que <m>\Sigma(t_2 - t_1)(L - l)</m>, étendues à une division quelconque de <m>(a, b)</m> en intervalles partiels, tendent vers zéro quand les intervalles employés tendent vers zéro.
+        </p>
+
+        <p>
+            La corde <m>(t_1, t_2)</m> a une longueur <m>\delta</m> qui vérifie les inégalités
+            <md>
+                <mrow>a = (t_2 - t_1)\sqrt{l^2 + m^2 + n^2} \leqq \delta \leqq (t_2 - t_1)\sqrt{L^2 + M^2 + N^2} = A.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Donc un polygone inscrit a une longueur comprise entre les sommes <m>\Sigma a</m>, <m>\Sigma A</m> correspondantes. Si l'on fait tendre vers zéro, les longueurs des côtés du polygone <m>\Sigma A</m> et <m>\Sigma a</m> tendent vers une même limite, car l'on a
+            <md>
+                <mrow>\Sigma A - \Sigma a \leqq \Sigma(t_2 - t_1)(L - l) + \Sigma(t_2 - t_1)(M - m)</mrow>
+                <mrow>{} + \Sigma(t_2 - t_1)(N - n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            La limite de <m>\Sigma A</m> et <m>\Sigma a</m> est la longueur de la courbe. Mais, puisque l'intégrale <m>\int_a^b \sqrt{x'^2 + y'^2 + z'^2}\,dt</m>, qui existe d'après nos hypothèses, est toujours comprise entre <m>\Sigma a</m> et <m>\Sigma A</m>, nous pouvons conclure que, <em>si <m>x'</m>, <m>y'</m>, <m>z'</m> existent et sont intégrables, la longueur de l'arc <m>(a, b)</m> est</em>
+            <md>
+                <mrow>\int_a^b \sqrt{x'^2 + y'^2 + z'^2}\,dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Le raisonnement précédent montre aussi que si <m>f'(x)</m> existe sans être intégrable, et nous verrons que cela est possible, la longueur de la courbe <m>y = f(x)</m> est comprise entre les intégrales par défaut et par excès de <m>\sqrt{1 + f'^2}</m>.
+        </p>
+
+        <p>
+            Nous obtiendrons la généralisation de cette proposition, ainsi qu'un résultat relatif au cas où <m>\sqrt{x'^2 + y'^2 + z'^2}</m> est une dérivée, à l'aide des considérations qui suivent.
+        </p>
+
+        <p>
+            On suppose que <m>x'</m>, <m>y'</m>, <m>z'</m> existent; alors, du point <m>x_0</m>, <m>y_0</m>, <m>z_0</m>, <m>t_0</m>, quel qu'il soit, comme origine, on peut tracer une corde dont la longueur <m>\sqrt{\delta x_0^2 + \delta y_0^2 + \delta z_0^2}</m> diffère de <m>\varepsilon\,\delta t_0</m> au plus de la quantité
+            <!-- page 62 (PDF 76) -->
+            <m>\delta t_0\sqrt{x_0'^2 + y_0'^2 + z_0'^2}</m>; et nous pouvons même assujettir <m>\delta t_0</m> à être inférieure à une certaine quantité donnée à l'avance <m>\lambda</m>.
+        </p>
+
+        <p>
+            La courbe étant définie dans <m>(a, b)</m>, du point <m>a = t_1</m> comme origine, nous pouvons tracer une corde remplissant les conditions indiquées; elle correspond à <m>(t_1, t_2)</m>. De <m>t_2</m> nous pouvons tracer une nouvelle corde qui correspond à <m>(t_2, t_3)</m> et ainsi de suite. Si après un nombre fini d'opérations on arrive en <m>b</m>, la construction est ainsi achevée. Sinon les <m>t_n</m> ont un point limite <m>t_\omega</m> duquel, comme origine, on peut tracer une corde <m>(t_\omega, t_{\omega+1})</m>, puis de <m>t_{\omega+1}</m> on trace <m>(t_{\omega+1}, t_{\omega+2})</m> et ainsi de suite. Si l'on n'atteint pas <m>b</m>, on se rapproche d'un point limite <m>t_{2\omega}</m>, à partir duquel on opère de même qu'à partir de <m>t_\omega</m>.
+        </p>
+
+        <p>
+            On a ainsi des intervalles dont les origines <m>t_\alpha</m> ont pour indices les différents nombres finis et transfinis <m>\alpha</m>. Il faut démontrer qu'on arrivera en <m>b</m> avant d'avoir épuisé la suite des nombres transfinis, c'est-à-dire à l'aide d'une infinité dénombrable d'intervalles. Cela est tout à fait évident, car il n'y a pas plus de <m>\frac{b - a}{\varepsilon}</m> intervalles de longueur supérieure à <m>\varepsilon</m>, et tous les intervalles, étant supérieurs en longueur à l'un des nombres <m>\varepsilon</m>, <m>\frac{\varepsilon}{2}</m>, <m>\frac{\varepsilon}{3}</m>, <m>\dots</m>, forment un ensemble fini ou dénombrable.
+        </p>
+
+        <p>
+            L'ensemble des valeurs <m>t_1</m>, <m>t_2</m>, <m>\dots</m> est réductible, puisqu'il est fermé et dénombrable; donc on peut se servir des cordes tracées pour évaluer la longueur de la courbe. La somme des longueurs de ces cordes diffère de la somme
+            <md>
+                <mrow>I = \Sigma(t_{\alpha+1} - t_\alpha)\sqrt{x'^2(t_\alpha) + y'^2(t_\alpha) + z'^2(t_\alpha)},</mrow>
+            </md>
+            au plus de
+            <md>
+                <mrow>\varepsilon\Sigma(t_{\alpha+1} - t_\alpha) = \varepsilon(b - a).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si nous faisons tendre simultanément <m>\varepsilon</m> et <m>\lambda</m> vers zéro, <m>\varepsilon(b - a)</m> tend vers zéro, la somme des longueurs des cordes tend vers la longueur <m>s</m> de la courbe, <m>I</m> tend donc vers <m>s</m>. Mais, d'après la forme de <m>I</m>, on peut écrire, si <m>\sqrt{x'^2 + y'^2 + z'^2}</m> est bornée,
+            <md>
+                <mrow>\underline{\int_a^b} \sqrt{x'^2 + y'^2 + z'^2}\,dt \leqq s \leqq \overline{\int_a^b} \sqrt{x'^2 + y'^2 + z'^2}\,dt.</mrow>
+            </md>
+        </p>
+
+        <p>
+            <em>Supposons maintenant que <m>\sqrt{x'^2 + y'^2 + z'^2}</m>, bornée ou non,
+            <!-- page 63 (PDF 77) -->
+            soit la dérivée d'une fonction <m>\sigma(t)</m>.</em> Si nous avons choisi chaque intervalle <m>(t_\alpha, t_{\alpha+1})</m> de manière qu'il satisfasse, non seulement aux conditions précédemment indiquées, mais encore, ce qui est possible, à l'inégalité
+            <md>
+                <!-- The relation sign is faint (PDF 77): an angle opening to the left over a double bar, read as ≧. -->
+                <mrow>\varepsilon\,\delta t_\alpha \geqq \left|\delta\sigma(t_\alpha) - \delta t_\alpha\sqrt{x'^2(t_\alpha) + y'^2(t_\alpha) + z'^2(t_\alpha)}\right|,</mrow>
+            </md>
+            <m>I</m> tend vers l'accroissement <m>\sigma(b) - \sigma(a)</m> de <m>\sigma(t)</m> dans <m>(a, b)</m> quand <m>\varepsilon</m> et <m>\lambda</m> tendent simultanément vers zéro. On a donc
+            <md>
+                <mrow>s = \sigma(b) - \sigma(a).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 63 (PDF 77) -->
+        <theorem xml:id="ch4-theorem-longueur-accroissement">
+            <statement>
+                <p>
+                    La longueur de l'arc est l'accroissement de la fonction <m>\sigma</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            J'appelle l'attention sur la construction employée dans la démonstration précédente.
+        </p>
+
+        <p xml:id="ch4-p-chaine-intervalles">
+            Je suppose qu'un procédé, permettant de construire un ou plusieurs intervalles ayant pour origine un point quelconque <m>t_0</m>, ait été indiqué. Je dirai qu'un intervalle <m>(a, b)</m> a été couvert, à partir de <m>a</m>, par une chaîne d'intervalles choisis parmi les intervalles définis par le procédé donné, lorsqu'on aura construit par ce procédé un intervalle <m>(t_1, t_2)</m> d'origine <m>t_1 = a</m>, puis un intervalle <m>(t_2, t_3)</m> d'origine <m>t_2</m>, etc., puis, si cela est nécessaire, un intervalle <m>(t_\omega, t_{\omega+1})</m> dont l'origine est la limite de <m>t_1</m>, <m>t_2</m>, <m>\dots</m>, et ainsi de suite. Il a été démontré qu'on arrive ainsi nécessairement à atteindre <m>b</m> au bout d'un nombre fini ou d'une infinité dénombrable d'opérations, de sorte que la chaîne construite couvrira bien tout <m>(a, b)</m><!-- Original: footnote 1, p. 63 --><fn>Lorsque le procédé donné fait correspondre plusieurs intervalles à une même origine <m>t_\alpha</m>, il faut choisir entre tous ces intervalles celui qu'on appellera <m>(t_\alpha, t_{\alpha+1})</m>. Ce choix peut être fait arbitrairement si la nécessité de choisir ne se présente qu'un nombre fini de fois. Si elle se présente un nombre infini de fois, pour éviter les difficultés qui surgissent de l'emploi des mots <q>choisir une infinité de fois</q>, il vaut mieux supprimer le choix en indiquant suivant quelle loi on déterminera <!-- The first subscript is faint (PDF 77): read as α. --><m>(t_\alpha, t_{\alpha+1})</m> parmi tous les intervalles possibles. Dans la démonstration précédente, on pourra assujettir chaque intervalle <m>(t_\alpha, t_{\alpha+1})</m> à être le plus grand qui satisfasse aux conditions imposées; il y a bien d'ailleurs, dans l'ensemble de ces intervalles, un intervalle plus grand que tous les autres.</fn>.
+        </p>
+    </section>
 </chapter>
