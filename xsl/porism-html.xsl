@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Porism house style for the web edition ("pretext build web").              -->
+<!-- Two additions: a list of sections under each chapter heading, and the     -->
+<!-- page and entry in each page's "Report a problem" link (at the end).       -->
 <!-- The CLI puts PreTeXt's own stylesheets in ./core next to this file.        -->
 <!--                                                                            -->
 <!-- Chapter section list: when a chapter (or appendix) is a page of its own,   -->
@@ -75,6 +77,57 @@
     <xsl:if test="not($label = 'yes')">
         <xsl:apply-imports/>
     </xsl:if>
+</xsl:template>
+
+<!-- ================================================================== -->
+<!-- Printed article numbers (porism.section-number = printed).         -->
+<!-- Some books number their articles straight through the book (§ 1   -->
+<!-- to § 300 in Dickson) and cite them that way, so a section's        -->
+<!-- heading, sidebar entry and chapter list show "§ 29" rather than    -->
+<!-- PreTeXt's 3.1.  The number is the one in the division's xml:id,    -->
+<!-- <entry>-art-<n>, which entry jobs give each printed article.  A    -->
+<!-- division without such an id keeps PreTeXt's number.  Every         -->
+<!-- reference to an article is custom text ("§ 29"), so no reference   -->
+<!-- is changed by this.  The default, pretext, changes nothing.        -->
+<!-- ================================================================== -->
+<xsl:param name="porism.section-number" select="'pretext'"/>
+
+<xsl:template match="section|exercises|subsection" mode="number">
+    <xsl:variable name="art" select="substring-after(@xml:id, '-art-')"/>
+    <xsl:choose>
+        <xsl:when test="$porism.section-number = 'printed' and $art != '' and translate($art, '0123456789', '') = ''">
+            <xsl:text>§&#xa0;</xsl:text>
+            <xsl:value-of select="$art"/>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:apply-imports/>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
+<!-- An article of a journal volume is not a chapter: it has no number   -->
+<!-- and no "Chapter" label, in its heading, the contents or a reference; -->
+<!-- its title (and authors) stand alone, as in the printed volume.       -->
+<xsl:template match="chapter" mode="serial-number">
+    <xsl:choose>
+        <xsl:when test="$porism.numbering = 'article'"/>
+        <xsl:otherwise>
+            <xsl:apply-imports/>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
+<xsl:template match="chapter" mode="heading-content">
+    <xsl:choose>
+        <xsl:when test="$porism.numbering = 'article'">
+            <span class="title">
+                <xsl:apply-templates select="." mode="title-full"/>
+            </span>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:apply-imports/>
+        </xsl:otherwise>
+    </xsl:choose>
 </xsl:template>
 
 <!-- A block numbered by its printed numeral: "Theorem I."  (Matched by  -->
@@ -155,6 +208,51 @@
             </xsl:if>
         </a>
     </li>
+</xsl:template>
+
+<!-- The "Report a problem" link at the foot of every page (publication file:    -->
+<!-- html/feedback/@href, the book repository's issue form).  PreTeXt gives      -->
+<!-- every page the same link; this one also names the page and its entry        -->
+<!-- (the chapter, article, appendix or preface it belongs to), which fill in    -->
+<!-- the form's `entry` and `page` fields, so a report says where it came from.  -->
+<xsl:template match="*" mode="feedback-button">
+    <xsl:if test="$b-has-feedback-button">
+        <xsl:variable name="entry" select="ancestor-or-self::*[parent::book or parent::part or parent::frontmatter or parent::backmatter][not(self::part)][1]/@xml:id"/>
+        <xsl:variable name="file">
+            <xsl:apply-templates select="." mode="containing-filename"/>
+        </xsl:variable>
+        <xsl:variable name="separator">
+            <xsl:choose>
+                <xsl:when test="contains($feedback-button-href, '?')">&amp;</xsl:when>
+                <xsl:otherwise>?</xsl:otherwise>
+            </xsl:choose>
+        </xsl:variable>
+        <a class="feedback-link" target="_blank" href="{$feedback-button-href}{$separator}entry={$entry}&amp;page={$file}">
+            <xsl:choose>
+                <xsl:when test="not($feedback-button-text = '')">
+                    <xsl:value-of select="$feedback-button-text"/>
+                </xsl:when>
+                <xsl:otherwise>
+                    <xsl:apply-templates select="." mode="type-name">
+                        <xsl:with-param name="string-id" select="'feedback'"/>
+                    </xsl:apply-templates>
+                </xsl:otherwise>
+            </xsl:choose>
+        </a>
+    </xsl:if>
+</xsl:template>
+
+<!-- ================================================================== -->
+<!-- Dark mode and PreFigure diagrams.  An explorable PreFigure diagram  -->
+<!-- (diagcess) is drawn inline on a white ground, and its MathJax       -->
+<!-- labels are painted in the text colour, which dark mode makes pale.  -->
+<!-- Keep the diagram's ink black, as on paper, in either mode.          -->
+<!-- ================================================================== -->
+<xsl:template name="diagcess-header">
+    <xsl:if test="$b-has-prefigure-annotations">
+        <script src="{$html.js.dir}/diagcess/diagcess.js"></script>
+        <style>.ChemAccess-element { color: #000; }</style>
+    </xsl:if>
 </xsl:template>
 
 </xsl:stylesheet>
