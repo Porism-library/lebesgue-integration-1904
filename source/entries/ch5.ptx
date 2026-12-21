@@ -52,7 +52,7 @@
         </p>
 
         <p>
-            L'intégration fournit des fonctions qui n'ont pas toujours une dérivée. Par une méthode toute différente, Weierstrass a construit une fonction n'ayant jamais de dérivée<!-- Original: footnote 2, p. 65 --><fn>Voir <pubtitle>Journal de Crelle</pubtitle>, vol. 79, ou Jordan, <pubtitle>Cours d'analyse</pubtitle>, 2e édition, t. I, p. 316. La fonction de Weierstrass est à variation non bornée dans tout intervalle.</fn>; il est évident que l'intégration ne peut pas donner de telles fonctions&#xa0;: <em>Les points en lesquels une intégrale indéfinie n'admet pas de dérivée forment un ensemble de mesure nulle,</em> puisque ces points appartiennent
+            L'intégration fournit des fonctions qui n'ont pas toujours une dérivée. Par une méthode toute différente, Weierstrass a construit une fonction n'ayant jamais de dérivée<!-- Original: footnote 2, p. 65 --><fn>Voir <pubtitle>Journal de Crelle</pubtitle>, vol. 79, ou Jordan, <pubtitle>Cours d'analyse</pubtitle>, 2e édition. t. I, p. 316. La fonction de Weierstrass est à variation non bornée dans tout intervalle.</fn>; il est évident que l'intégration ne peut pas donner de telles fonctions&#xa0;: <em>Les points en lesquels une intégrale indéfinie n'admet pas de dérivée forment un ensemble de mesure nulle,</em> puisque ces points appartiennent
             <!-- page 66 (PDF 80) -->
             à l'ensemble des points de discontinuité de la fonction intégrée <m>f(x)</m>.
         </p>
@@ -70,7 +70,7 @@
         </p>
 
         <p>
-            À la notion d'intégrale indéfinie se rattache une généralisation importante de l'intégrale définie.
+            A la notion d'intégrale indéfinie se rattache une généralisation importante de l'intégrale définie.
         </p>
 
         <p xml:id="ch5-p-generalisation">
