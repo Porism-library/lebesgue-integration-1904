@@ -2,7 +2,624 @@
 <!-- Original: II. La définition de l'intégrale donnée par Riemann -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>La définition de l'intégrale donnée par Riemann</title>
-    <p>
-        Not yet transcribed (printed pages 15-35).
-    </p>
+
+    <!-- page 15 (PDF 29) -->
+    <!-- Original: I. — Propriétés relatives aux fonctions. (Section I, p. 15) -->
+    <section xml:id="ch2-section-proprietes-fonctions">
+        <title>Propriétés relatives aux fonctions</title>
+
+        <p xml:id="ch2-p-dirichlet">
+            Les fonctions auxquelles s'appliquent les définitions précédentes peuvent avoir une infinité de points de discontinuité; mais ces points sont encore exceptionnels, en ce sens qu'ils forment un ensemble non dense. Dirichlet a rencontré incidemment la fonction
+            <md>
+                <mrow>\chi(x) = \lim_{m=\infty}\left[\lim_{n=\infty}(\cos m!\,\pi x)^{2n}\right],</mrow>
+            </md>
+            dont tous les points sont des points de discontinuité, puisqu'elle est nulle pour <m>x</m> irrationnel, égale à <m>1</m> pour <m>x</m> rationnel. Les considérations de Cauchy et de Dirichlet ne s'appliquent donc pas à toutes les fonctions au sens de Cauchy. Riemann<!-- Original: footnote 1, p. 15 --><fn><articletitle>Sur la possibilité de représenter une fonction par une série trigonométrique</articletitle>. (<pubtitle>Bulletin des Sciences mathématiques</pubtitle>, 1873 et <pubtitle>Œuvres de Riemann</pubtitle>.)</fn> a montré, sur un exemple, comment l'emploi des séries permettait de construire des fonctions dont les points de discontinuité forment un ensemble partout dense, fonctions auxquelles les définitions précédentes ne peuvent donc s'appliquer.
+        </p>
+
+        <p>
+            Soit <m>(x)</m> la différence entre <m>x</m> et l'entier le plus voisin; si <m>x</m> est égal à un entier plus <m>\frac{1}{2}</m>, on prend <m>(x) = 0</m>. La fonction ainsi définie se nomme <em>excès de <m>x</m></em>; c'est une fonction au sens de Cauchy, car elle admet un développement de Fourier, procédant suivant les lignes trigonométriques des multiples de <m>2\pi x</m>, qui est partout convergent. Considérons la fonction, au sens de Cauchy,
+            <md>
+                <mrow>f(x) = \frac{(x)}{1^2} + \frac{(2x)}{2^2} + \frac{(3x)}{3^2} + \dots;</mrow>
+            </md>
+            <!-- page 16 (PDF 30) -->
+            on voit immédiatement que si <m>x</m> n'est pas de la forme <m>\frac{2p+1}{2n}</m> (<m>n</m> et <m>2p+1</m> étant premiers entre eux) <m>f(x)</m> est continue<!-- Original: footnote 1, p. 16 --><fn>On s'appuiera sur la convergence uniforme de la série <m>f(x)</m>.</fn>. Au contraire, si <m>x</m> est de la forme indiquée, quand <m>x</m> tend en croissant vers <m>\frac{2p+1}{2n}</m>, <m>f(x)</m> tend vers une limite que l'on note
+            <md>
+                <mrow>f\left(\frac{2p+1}{2n} - 0\right)</mrow>
+            </md>
+            <!-- The footnote mark (2) is printed inside the display, after the formula; a display holds no footnote, so the note hangs here, just after it. -->
+            <!-- Original: footnote 2, p. 16 --><fn>Cette notation est due à Dirichlet.</fn>
+            et qui est
+            <md>
+                <mrow>f\left(\frac{2p+1}{2n} - 0\right) = f\left(\frac{2p+1}{2n}\right) + \frac{\pi^2}{16n^2};</mrow>
+            </md>
+            quand <m>x</m> tend vers <m>\frac{2p+1}{2n}</m> en décroissant, <m>f(x)</m> tend vers
+            <md>
+                <mrow>f\left(\frac{2p+1}{2n} + 0\right) = f\left(\frac{2p+1}{2n}\right) - \frac{\pi^2}{16n^2}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Dans tout intervalle, <m>f(x)</m> a des points de discontinuité; les considérations du Chapitre précédent ne sont pas applicables à <m>f(x)</m>.
+        </p>
+
+        <p>
+            En employant un procédé analogue à celui de Riemann, il était possible de former de nombreux exemples de fonctions très discontinues. En utilisant la notion maintenant classique de série uniformément convergente, il est facile de donner un énoncé général&#xa0;: une série uniformément convergente de fonctions discontinues <m>f_n</m> définit une fonction <m>f</m> qui admet pour points de discontinuité tous les points de discontinuité des fonctions <m>f_n</m>, pourvu que chacun de ces points ne soit point de discontinuité que pour une seule fonction <m>f_n</m>. Lorsqu'il n'en est pas ainsi, comme dans l'exemple de Riemann, il faut rechercher si les différentes discontinuités, que l'on rencontre pour la valeur considérée, ne se compensent pas de telle manière que <m>f</m> soit continue.
+        </p>
+
+        <p>
+            On a souvent l'occasion d'appliquer un procédé analogue, quand, connaissant des fonctions <m>f_n</m> qui présentent une certaine singularité en des points isolés <m>A_n</m>, on veut construire une fonction présentant cette singularité dans tout intervalle. On essaie si l'on n'obtiendrait pas le résultat désiré en prenant une série uniformément
+            <!-- page 17 (PDF 31) -->
+            convergente de fonctions <m>f_n</m>, telles que les <m>A_n</m> correspondants forment un ensemble partout dense. C'est cette méthode de construction qui a reçu le nom de <em>principe de condensation des singularités</em><!-- Original: footnote 1, p. 17 --><fn>Cette dénomination est due à Hankel. Hankel avait cru pouvoir faire des raisonnements généraux au sujet de cette méthode, mais ce qu'il y a d'exact dans ses raisonnements se réduit à des applications immédiates des propriétés connues des séries uniformément convergentes.</fn>.
+        </p>
+
+        <p>
+            Les exemples de Riemann montrent que les fonctions, auxquelles les procédés de définition examinés dans le Chapitre précédent ne peuvent s'appliquer, ne forment pas une classe très particulière dans l'ensemble des fonctions au sens de Cauchy. Et comme la restriction<!-- Original: footnote 2, p. 17 --><fn>J'ai déja dit (note 2, p. 4)<!-- XREF: page 4 (PDF 18), footnote 2 of Chapter I (ch1) --> que cette restriction est peut-être illusoire.</fn> que nous avons imposée, avec Cauchy, aux fonctions <m>f(x)</m>, savoir que la relation entre <m>f(x)</m> et <m>x</m> soit exprimable analytiquement, n'est jamais intervenue dans nos raisonnements, elle n'a simplifié ni les énoncés, ni les solutions des problèmes que nous nous sommes proposés. Il n'y a donc aucun inconvénient à dire, avec Riemann&#xa0;: <em><m>y</m> est fonction de <m>x</m> si, à chaque valeur de <m>x</m>, correspond une valeur de <m>y</m> bien déterminée, quel que soit le procédé qui permet d'établir cette correspondance</em>. C'est cette définition que nous adopterons maintenant; seulement, au lieu de supposer toujours que <m>x</m> peut être pris quelconque dans un intervalle <m>(a, b)</m>, nous supposerons quelquefois que <m>x</m> doit être pris dans un certain ensemble <m>E</m> pour les points duquel la fonction <m>y</m> sera ainsi définie, sans l'être pour tous les points d'un intervalle. Par exemple, la fonction <m>\left[\frac{1}{x}\right]!</m> est définie pour l'ensemble des inverses des entiers positifs.
+        </p>
+
+        <p>
+            Avant d'entreprendre l'étude de l'intégration des fonctions au sens de Riemann je vais donner celles de leurs propriétés qui nous seront utiles dans la suite.
+        </p>
+
+        <p>
+            Si l'on sait qu'une fonction reste toujours comprise entre deux nombres finis <m>A</m> et <m>B</m>, on dit qu'elle est bornée<!-- Original: footnote 3, p. 17 --><fn>Il est bien entendu qu'une fonction non bornée peut être cependant toujours finie; c'est le cas de la fonction <m>f(x)</m> telle que <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display (md is refused there by the schema). --><m>f(0) = 0, \quad f(x) = \frac{1}{x} \quad \text{pour} \quad x \neq 0</m>.</fn>. C'est à l'étude
+            <!-- page 18 (PDF 32) -->
+            des fonctions bornées que l'on s'est le plus souvent limité<!-- Original: footnote 1, p. 18 --><fn>On constate souvent que des questions très simples à traiter lorsqu'on se limite aux fonctions bornées sont, au contraire, très compliquées pour les fonctions les plus générales. Aussi j'ai indiqué soigneusement dans la suite si les théorèmes obtenus sont valables pour toutes les fonctions ou seulement pour des fonctions bornées; tandis que, le plus souvent, on omet d'indiquer explicitement que les fonctions dont on s'occupe sont bornées.</fn>. Lorsqu'une fonction est bornée, elle admet une <em>limite supérieure</em> <m>L</m> et une <em>limite inférieure</em> <m>l</m>; ces nombres sont définis, on le sait, par la condition que <m>(l, L)</m> soit le plus petit intervalle contenant toutes les valeurs de <m>f(x)</m>. <m>\omega = L - l</m> est dit l'<em>oscillation de <m>f(x)</m></em>.
+        </p>
+
+        <p>
+            Soit <m>A</m> un point limite de l'ensemble <m>E</m> dans lequel <m>f(x)</m> est définie<!-- Original: footnote 2, p. 18 --><fn><m>A</m> ne fait pas nécessairement partie de <m>E</m>.</fn>. Soit <m>\delta_1</m> un intervalle contenant <m>A</m>; dans cet intervalle il existe des points de <m>E</m>; ils forment un ensemble <m>e_1</m>. La fonction <m>f(x)</m> définie sur <m>e_1</m> admet des limites supérieure et inférieure, <m>L_1</m>, <m>l_1</m>, une oscillation <m>\omega_1</m>. Soit <m>\delta_2</m> un intervalle contenant <m>A</m> et compris dans <m>\delta_1</m>, il lui correspond les nombres <m>L_2</m>, <m>l_2</m>, <m>\omega_2</m>; et l'on a évidemment
+            <md>
+                <mrow>l_1 \leqq l_2 \leqq L_2 \leqq L_1, \qquad L_2 - l_2 = \omega_2 \leqq \omega_1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Si nous considérons des intervalles <m>\delta_1</m>, <m>\delta_2</m>, <m>\delta_3</m>, <m>\dots</m> contenant tous <m>A</m> et compris les uns dans les autres, nous avons une suite de limites supérieures et inférieures vérifiant les inégalités
+            <md>
+                <mrow>l_1 \leqq l_2 \leqq l_3 \leqq \dots \leqq L_3 \leqq L_2 \leqq L_1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Les <m>l_i</m> d'une part, les <m>L_i</m> d'autre part, tendent donc vers deux limites <m>l</m> et <m>L</m> (<m>l \leqq L</m>) et les <m>\omega_i</m> tendent vers
+            <md>
+                <mrow>\omega = L - l.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nous allons voir que les nombres ainsi obtenus, <m>L</m>, <m>l</m>, <m>\omega</m>, sont aussi les limites des nombres <m>L'_i</m>, <m>l'_i</m>, <m>\omega'_i</m> correspondant à des intervalles <m>\delta'_i</m> contenant <m>A</m> et dont les deux extrémités tendent vers <m>A</m> quand <m>i</m> augmente indéfiniment; en d'autres termes, ils sont indépendants du choix des intervalles <m>\delta_i</m> et l'on peut supposer que ces intervalles ne sont pas contenus nécessairement les uns dans les autres. En effet, <m>i</m> étant choisi arbitrairement, si <m>j</m> est assez grand, <m>\delta'_j</m> est contenu dans <m>\delta_i</m>, si <m>k</m> est assez grand, <!-- As printed: "δ_i;" (zoomed, PDF 32); the argument and the next display call for δ_k. --><m>\delta_i</m>; est contenu dans <m>\delta'_j</m>
+            <!-- page 19 (PDF 33) -->
+            donc on a
+            <md>
+                <mrow>l_i \leqq l'_j \leqq l_k \leqq L_k \leqq L'_j \leqq L_i,</mrow>
+            </md>
+            ce qui suffit à démontrer la propriété.
+        </p>
+
+        <p>
+            <em>Les nombres <m>L</m>, <m>l</m>, <m>\omega</m> sont appelés le maximum ou limite supérieure, le minimum ou limite inférieure et l'oscillation de la fonction en <m>A</m></em>. <m>A</m> est un point de continuité ou de discontinuité, suivant que <m>\omega</m> est nul ou positif, c'est-à-dire suivant que <m>L</m> et <m>l</m> sont égaux ou inégaux.
+        </p>
+
+        <p>
+            Si <m>x_0</m> est l'abscisse de <m>A</m> et si l'on convient de ne considérer que les valeurs de <m>x</m> supérieures à <m>x_0</m> (<m>x \gt x_0</m>), on obtient le maximum <m>M_d</m>, le minimum <m>m_d</m> et l'oscillation <m>\omega_d</m> à droite en <m>A</m>. Si <m>\omega_d = 0</m>, c'est-à-dire si <m>M_d = m_d</m>, <m>f(x_0 + 0)</m> existe et est égale à <m>M_d</m>. Si <m>M_d = m_d = f(x_0)</m>, la fonction <m>f(x)</m> est dite <em>continue à droite</em>. On définit de même les nombres <m>M_g</m>, <m>m_g</m>, <m>\omega_g</m><!-- Original: footnote 1, p. 19 --><fn xml:id="ch2-fn-droite">La définition précédente est celle des maximum, minimum, oscillation de <m>f(x)</m> à droite de <m>x_0</m>, <m>x_0</m> étant exclu. On considère aussi souvent les mêmes nombres, <m>x_0</m> n'étant pas exclu; il faut alors prendre les valeurs de <m>x</m> égales ou supérieures à <m>x_0</m> (<m>x \geqq x_0</m>). Sauf avis contraire, je me servirai toujours de la définition du texte.</fn>.
+        </p>
+
+        <p>
+            Si <m>\omega_d</m> et <m>\omega_g</m> sont nuls, c'est-à-dire si <m>f(x_0 + 0)</m> et <m>f(x_0 - 0)</m> existent, la discontinuité est dite <em>de première espèce</em>, sinon elle est dite <em>de seconde espèce</em>.
+        </p>
+
+        <p>
+            Toutes ces définitions pourraient être données pour des fonctions non bornées; rien ne serait changé, sauf que les nombres définis ne seraient plus nécessairement finis.
+        </p>
+
+        <p>
+            Aux notions précédentes, on peut rattacher la notion de <em>limite d'indétermination</em> qui nous sera souvent utile; cette notion est due à P. du Bois-Reymond.
+        </p>
+
+        <p>
+            Un procédé de calcul fournit, dans certaines conditions, un nombre déterminé <m>\varphi</m>; dans d'autres conditions, au contraire, il ne fournit plus un nombre déterminé, mais, suivant la manière dont on l'applique, il fournit différents nombres qui forment un ensemble <m>A</m>. On peut alors, ou dire que le procédé ne fournit plus aucun nombre, ou dire que le procédé donne pour nombre <m>\varphi</m> l'un quelconque des nombres de <m>A</m>. Le nombre <m>\varphi</m> est ainsi considéré comme indéterminé. Le plus petit intervalle qui contient tous les points de <m>A</m>, soit à son intérieur, soit confondus avec ses
+            <!-- page 20 (PDF 34) -->
+            extrémités, a pour origine et pour extrémités <em>les limites inférieure et supérieure d'indétermination</em> du nombre <m>\varphi</m>. Ces limites sont finies ou infinies, elles ne font pas nécessairement partie de <m>A</m>.
+        </p>
+
+        <p>
+            Par exemple, on donne l'expression
+            <md>
+                <mrow>\varphi = \lim_{n=\infty} x^n,</mrow>
+            </md>
+            où <m>n</m> est entier. <m>\varphi</m> est nul pour <m>|x| \lt 1</m>; pour calculer <m>\varphi</m> dans ce cas on peut choisir arbitrairement une suite d'entiers croissant <m>n_1</m>, <m>n_2</m>, <m>\dots</m> et prendre la limite de la suite <m>x^{n_i}</m> correspondante. Si <m>x</m> n'est plus compris entre <m>-1</m> et <m>+1</m>, en opérant ainsi et en choisissant convenablement les <m>n_i</m>, on aura encore une limite, mais cette limite dépendra en général du choix des <m>n_i</m>. Pour <m>x = -1</m>, l'ensemble <m>A</m> de ces limites contient les deux seuls nombres <m>-1</m> et <m>+1</m> qui sont les limites d'indétermination. Pour <m>x \lt -1</m>, l'ensemble <m>A</m> ne contient que <m>+\infty</m> et <m>-\infty</m> qui sont les deux limites d'indétermination.
+        </p>
+
+        <p>
+            Pour <m>x = 1</m>, <m>\varphi</m> est égal à <m>1</m>. Pour <m>x \gt 1</m>, <m>\varphi</m> est égal à <m>+\infty</m>.
+        </p>
+
+        <p>
+            La notion des limites d'indétermination peut souvent être remplacée par la notion plus simple de <em>plus petite</em> et de <em>plus grande limite</em>, notion que l'on doit à Cauchy.
+        </p>
+
+        <p>
+            Supposons que le nombre <m>\varphi</m> soit défini comme la limite pour <m>\lambda = \lambda_0</m> d'un nombre <m>\psi(\lambda)</m>; <m>\lambda</m> prendra toutes les valeurs possibles ou seulement celles d'un certain ensemble dont <m>\lambda_0</m> est un point limite (l'exemple précédent se ramène à ce cas si l'on prend <m>\lambda = \frac{1}{n}</m>, où <m>n</m> est entier, et <m>\lambda_0 = 0</m>). La fonction <m>\psi(\lambda)</m> n'est pas définie pour <m>\lambda = \lambda_0</m>, mais nous savons qu'<em>elle a pour <m>\lambda = \lambda_0</m> une limite inférieure <m>l</m> et une limite supérieure <m>L</m></em><!-- Original: footnote 1, p. 20 --><fn>Ces dénominations sont celles qu'adopte M. J. Hadamard.</fn>; ces nombres, finis ou non, sont respectivement <em>la plus petite et la plus grande des limites</em> que l'on peut obtenir quand, dans <m>\psi(\lambda)</m>, on fait tendre <m>\lambda</m> vers <m>\lambda_0</m>. <m>l</m> et <m>L</m> sont les deux limites d'indétermination précédemment définies; mais, dans le cas qui nous occupe, ces nombres sont compris dans l'ensemble <m>A</m> des valeurs limites, tandis que, dans le cas général, ils font seulement partie de <m>A</m> ou du dérivé <m>A'</m> de <m>A</m>.
+        </p>
+
+        <!-- page 21 (PDF 35) -->
+        <p xml:id="ch2-p-plusieurs-determinations">
+            Mais il se peut aussi, et l'on en verra bientôt des exemples, que la fonction <m>\psi(\lambda)</m> ne soit plus une fonction bien déterminée, mais soit une <em>fonction à plusieurs déterminations</em>.
+        </p>
+
+        <p>
+            On dit que l'on a une telle fonction si, à chaque valeur de <m>\lambda</m>, prise dans un certain ensemble où la fonction est définie, on fait correspondre un ensemble de nombres; chacun de ces nombres est représenté par la notation <m>\psi(\lambda)</m>. Ce qui a été dit relativement aux limites supérieure et inférieure pour les fonctions à une seule détermination, s'applique sans aucun changement aux fonctions à déterminations multiples. <m>\psi(\lambda)</m> a donc une <em>limite inférieure <m>l</m> et une limite supérieure <m>L</m> pour <m>\lambda = \lambda_0</m></em>, qui sont, respectivement, <em>la plus petite et la plus grande des limites</em> que l'on peut atteindre en choisissant une suite de nombres <m>\lambda_i</m> tendant vers <m>\lambda_0</m> et en choisissant convenablement les nombres <m>\psi(\lambda_i)</m> correspondants. Ces deux nombres sont <em>les limites d'indétermination de la limite de <m>\psi(\lambda)</m> quand <m>\lambda</m> tend vers <m>\lambda_0</m></em><!-- Original: footnote 1, p. 21 --><fn>Du Bois-Reymond dit simplement <q>les limites d'indétermination de <m>\psi(\lambda)</m> pour <m>\lambda = \lambda_0</m></q>. Cela tient à l'idée que se faisait du Bois-Reymond de la valeur d'une fonction en un point de discontinuité (note 1, p. 9)<!-- XREF: page 9 (PDF 23), footnote 1 of Chapter I (ch1) -->. Je crois qu'il vaut mieux adopter le langage du texte, plus conforme aux idées modernes sur la détermination des fonctions.</fn>.
+        </p>
+
+        <p>
+            Revenons maintenant à l'étude des fonctions.
+        </p>
+
+        <p>
+            Il y a une relation très simple entre les oscillations relatives aux intervalles contenus dans <m>(a, b)</m> et les oscillations aux divers points de <m>(a, b)</m>. On peut l'exprimer ainsi&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 21 (PDF 35) -->
+        <theorem xml:id="ch2-theorem-oscillation-intervalles">
+            <statement>
+                <p>
+                    Si, en tous les points de <m>(a, b)</m>, l'oscillation est au plus égale à <m>\omega</m>, dans tout intervalle intérieur à <m>(a, b)</m> et de longueur <m>\lambda</m>, l'oscillation est inférieure à <m>\omega + \varepsilon</m> dès que <m>\lambda</m> est assez petit, <m>\varepsilon</m> étant un nombre positif quelconque.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            S'il en était autrement, <!-- As printed: "ou pourrait" (zoomed, PDF 35), for "on pourrait". -->ou pourrait trouver des couples de points <m>a_p</m>, <m>b_p</m>, tels que <m>b_p - a_p</m> tende vers zéro et que l'on ait
+            <md>
+                <mrow>|f(b_p) - f(a_p)| \gt \omega + \varepsilon.</mrow>
+            </md>
+            L'ensemble des <m>a_p</m> a, au moins, un point limite <m>\alpha</m>. Si l'on prend une suite de valeurs <m>a_p</m> tendant vers <m>\alpha</m>, les <m>b_p</m> tendent aussi vers <m>\alpha</m>, donc en <m>\alpha</m> l'oscillation est au moins <m>\omega + \varepsilon</m>. Il y a là une contradiction avec l'hypothèse.
+        </p>
+
+        <!-- page 22 (PDF 36) -->
+        <p>
+            La propriété est démontrée. Dans le cas où <m>\omega = 0</m>, elle se réduit à ce fait bien connu&#xa0;: une fonction continue en tous les points d'un intervalle est continue dans cet intervalle<!-- Original: footnote 1, p. 22 --><fn>C'est cette propriété que l'on énonce&#xa0;: la continuité est uniforme. On exprime par là que la quantité <m>\eta(\varepsilon)</m> peut être choisie uniformément dans l'intervalle considéré, c'est-à-dire indépendamment de la variable <m>x</m>.</fn>.
+        </p>
+
+        <p>
+            La réciproque de cette propriété n'est pas vraie. Soit une fonction égale à <m>-1</m> pour <m>x</m> négatif, à <m>+1</m> pour <m>x</m> positif, nulle pour <m>x</m> nul. Son oscillation pour <m>x = 0</m> est <m>2</m> et, cependant, si l'on emploie le point de division <m>x = 0</m>, la fonction a une oscillation seulement égale à <m>1</m> dans chacun des deux intervalles obtenus.
+        </p>
+
+        <p xml:id="ch2-p-oscillation-moyenne">
+            Nous allons maintenant définir l'<em>oscillation moyenne</em> d'une fonction bornée <m>f(x)</m> définie dans un intervalle fini <m>(a, b)</m>. Partageons <m>(a, b)</m> en intervalles partiels <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m>. Soit <m>\omega_i</m> l'oscillation de <m>f(x)</m> dans l'intervalle <m>\delta_i</m>, les extrémités de <m>\delta_i</m> étant ou non considérées comme faisant partie de l'intervalle. Et formons la quantité
+            <md>
+                <mrow>A = \frac{\delta_1\omega_1 + \delta_2\omega_2 + \dots + \delta_n\omega_n}{b - a}.</mrow>
+            </md>
+            Si <m>\Omega</m> est l'oscillation de <m>f(x)</m> dans <m>(a, b)</m>, <m>\omega_1</m>, <m>\omega_2</m>, <m>\dots</m>, <m>\omega_n</m> étant au plus égaux à <m>\Omega</m>, <m>A</m> est au plus égale à <m>\Omega</m>. Si donc nous divisons <m>\delta_i</m> en intervalles partiels <m>\delta_i^1</m>, <m>\delta_i^2</m>, <m>\dots</m>, <m>\delta_i^{p_i}</m>, auxquels correspondent les oscillations <m>\omega_i^1</m>, <m>\omega_i^2</m>, <m>\dots</m>, <m>\omega_i^{p_i}</m>, on a
+            <md>
+                <mrow>\delta_i\omega_i \geqq \sum_{j=1}^{j=p_i} \delta_i^j\omega_i^j.</mrow>
+            </md>
+        </p>
+
+        <p>
+            En subdivisant les intervalles <m>\delta_i</m> on remplace donc <m>A</m> par un nombre plus petit.
+        </p>
+
+        <p>
+            Considérons deux séries de divisions de <m>(a, b)</m> en intervalles partiels; aux divisions de la première série correspondent les nombres <m>A_1</m>, <m>A_2</m>, <m>\dots</m>, à celles de la seconde les nombres <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\dots</m>. Nous supposons que, pour chacune des deux séries, le maximum de la longueur des intervalles employés dans la <m>i^{\text{ième}}</m> division tend vers zéro avec <m>\frac{1}{i}</m><!-- Original: footnote 2, p. 22 (runs onto p. 23) --><fn>Les points de division employés dans la <m>i^{\text{ième}}</m> division ne sont pas nécessairement employés dans la <m>i + 1^{\text{ième}}</m>; en d'autres termes, pour passer d'une division à la suivante, on ne subdivise pas les intervalles de cette division, on marque de nouveaux intervalles sans s'occuper de ceux précédemment employés.</fn>; dans ces conditions nous allons voir que les <m>A_i</m> et <m>\alpha_i</m> ont une même limite.
+        </p>
+
+        <!-- page 23 (PDF 37) -->
+        <p xml:id="ch2-p-comparons">
+            Comparons <m>A_i</m> et <m>\alpha_j</m>; les intervalles qui seront dans la division <m>\Delta_j</m> qui donne <m>\alpha_j</m> sont de deux espèces&#xa0;: les uns, les intervalles <m>d</m>, contiennent à leur intérieur des points de la division <m>D_i</m> qui donne <m>A_i</m>; les autres, les intervalles <m>d'</m>, sont compris dans des intervalles de <m>D_i</m>. La contribution des intervalles <m>d</m> au numérateur de <m>\alpha_j</m> est au plus <!-- The first n is broken in the print (PDF 37). --><m>n\lambda_j\Omega</m>, si <m>n</m> est le nombre des points de division de <m>D_i</m> et <m>\lambda_j</m> le maximum de la longueur des intervalles de <m>\Delta_j</m>. Les intervalles <m>d'</m> font partie de la division <m>\Delta'_j</m> obtenue en réunissant les points de division de <m>D_i</m> et <m>\Delta_j</m>, donc ils fournissent au numérateur de <m>\alpha_j</m> une contribution au plus égale à <m>(b - a)A'_j</m>, où <m>A'_j</m> est le nombre analogue à <m>A</m> et relatif à <m>\Delta'_j</m>. Mais, puisque l'on sait que <m>A'_j</m> est au plus égal à <m>A_i</m>, on en déduit
+            <md>
+                <mrow>\alpha_j \leqq A_i + n\lambda_j\Omega.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Tous les <m>\alpha_j</m>, à partir d'un certain indice, sont inférieurs à <m>A_i + \varepsilon</m> (<m>\varepsilon \gt 0</m>); donc leur plus grande limite est au plus <m>A_i + \varepsilon</m> et, puisque <m>i</m> et <m>\varepsilon</m> sont quelconques, la plus grande limite de <m>\alpha_j</m> est au plus égale à la plus petite des <m>A_i</m>. Rien n'empêche d'échanger dans le raisonnement <m>A_i</m> et <m>\alpha_j</m>; donc, toutes les limites des <m>A_i</m> et des <m>\alpha_j</m> sont égales, <m>A_i</m> tend vers une limite déterminée. Cette limite <m>\omega</m> est l'<em>oscillation moyenne de la fonction dans <m>(a, b)</m></em>.
+        </p>
+
+        <p>
+            Il faut remarquer ce que nous avons démontré&#xa0;: <m>A_i</m> tend uniformément vers <m>\omega</m>; c'est-à-dire que, dès que tous les intervalles sont inférieurs à un certain nombre <m>\lambda</m>, le nombre <m>A</m> ne diffère de <m>\omega</m> que d'une quantité inférieure à <m>\varepsilon</m> choisi à l'avance.
+        </p>
+    </section>
+
+    <!-- Original: II. — Conditions d'intégrabilité. (Section II, p. 23) -->
+    <section xml:id="ch2-section-conditions-integrabilite">
+        <title>Conditions d'intégrabilité</title>
+
+        <p>
+            Ces définitions posées, j'arrive à la définition de l'intégrale telle que l'a donnée Riemann.
+        </p>
+
+        <p>
+            Riemann porte son attention sur le procédé opératoire qui permet, dans le cas des fonctions continues, de calculer l'intégrale avec telle approximation que l'on veut, et il se demande dans quels
+            <!-- page 24 (PDF 38) -->
+            cas ce procédé, appliqué à des fonctions discontinues, donne un nombre déterminé.
+        </p>
+
+        <p>
+            Soit une fonction bornée <m>f(x)</m> définie dans un intervalle fini <m>(a, b)</m>. Divisons <m>(a, b)</m> en intervalles partiels <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m> et choisissons arbitrairement, quel que soit <m>i</m>, un point <m>x_i</m> dans <m>\delta_i</m> ou confondu avec l'une des extrémités de <m>\delta_i</m>. Considérons la somme
+            <md>
+                <mrow>S = \delta_1 f(x_1) + \delta_2 f(x_2) + \dots + \delta_n f(x_n).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Augmentons constamment le nombre des intervalles <m>\delta</m> et choisissons-les de telle manière que le maximum de leur longueur tende vers zéro<!-- Original: footnote 1, p. 24 --><fn>Il est bien entendu que, pour passer d'une division à la suivante, on n'est pas obligé de se servir des points de division déjà employés.</fn>. Alors, si <m>S</m> tend vers une limite déterminée, indépendante des intervalles et des points <m>x_i</m> choisis, Riemann dit que la fonction <m>f(x)</m> est <em>intégrable</em> et a pour intégrale, dans <m>(a, b)</m>, la limite de <m>S</m>.
+        </p>
+
+        <p>
+            Lorsque <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m> sont choisis, le nombre <m>S</m> n'est pas entièrement déterminé; ses limites inférieure et supérieure d'indétermination sont&#xa0;:
+            <md>
+                <mrow>\underline{S} = \Sigma\, l_i\delta_i, \qquad \overline{S} = \Sigma\, L_i\delta_i,</mrow>
+            </md>
+            où <m>l_i</m> et <m>L_i</m> représentent les limites inférieure et supérieure de <m>f(x)</m> dans <m>\delta_i</m>. Posons <m>L_i - l_i = \omega_i</m>, alors
+            <md>
+                <mrow>\overline{S} - \underline{S} = \Sigma\,\delta_i\omega_i.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Pour que <!-- As printed: "L" (zoomed, PDF 38); the argument is about the sum S. --><m>L</m> tende vers une limite déterminée, il faut d'abord que <m>\overline{S} - \underline{S}</m> tende vers zéro; mais <m>\Sigma\,\delta_i\omega_i</m> tend vers <m>(b - a)\omega</m>, où <m>\omega</m> est l'oscillation moyenne de <m>f(x)</m>; donc, <em>pour que <m>f(x)</m> soit intégrable, il faut qu'elle soit à oscillation moyenne nulle</em>.
+        </p>
+
+        <p>
+            <em>Cette condition est suffisante</em>. Pour le démontrer, il suffit de prouver que <m>\overline{S}</m> a une limite bien déterminée, puisque <!-- As printed: the second S has no bar (zoomed, PDF 38). --><m>\overline{S} - S</m> tend vers zéro. Supposons, pour faire cette étude, que l'on raisonne non sur la fonction <m>f</m>, mais sur <m>f + k</m>, <m>k</m> étant une constante telle que <m>f + k</m> ne <em>soit jamais négative</em>.
+        </p>
+
+        <p>
+            Soient les divisions <m>D_1</m>, <m>D_2</m>, <m>\dots</m>; <m>\Delta_1</m>, <m>\Delta_2</m>, <m>\dots</m>, telles que le maximum de la longueur des intervalles partiels tende vers zéro, ce maximum
+            <!-- page 25 (PDF 39) -->
+            est <m>\lambda_j</m> pour <m>\Delta_j</m>. Soient <m>\overline{S_1}</m>, <m>\overline{S_2}</m>, <m>\dots</m>; <m>\overline{\Sigma_1}</m>, <m>\overline{\Sigma_2}</m>, <m>\dots</m>, les nombres analogues à <m>\overline{S}</m> et correspondant à ces divisions.
+        </p>
+
+        <p xml:id="ch2-p-comparons-s">
+            Comparons <m>\overline{S_i}</m> et <m>\overline{\Sigma_j}</m>. Partageons les intervalles de <m>\Delta_j</m> en deux espèces, comme il a été dit dans l'étude de l'oscillation moyenne (<xref ref="ch2-p-comparons" text="custom">p. 23</xref>). Les intervalles <m>d</m> fournissent, dans <m>\overline{\Sigma_j}</m>, une contribution au plus égale à <m>n\lambda_j L</m>, où <m>L</m> est le maximum de <m>f(x)</m> dans <m>(a, b)</m>. Les intervalles <m>d'</m> figurent tous dans <m>\Delta'_j</m> à laquelle correspond <m>\overline{\Sigma'_j}</m>; donc, la contribution des intervalles <m>d'</m> dans <m>\overline{\Sigma_j}</m> est au plus égale à <m>\overline{\Sigma'_j}</m>. Mais <m>\Delta'_j</m> s'obtient en morcelant les intervalles de <m>D_i</m>; il est évident, dans ces conditions, que <m>\overline{\Sigma'_j}</m> est au plus égale à <m>\overline{S_i}</m>. De tout cela on tire
+            <md>
+                <mrow>\overline{\Sigma_j} \leqq \overline{S_i} + nL\lambda_j.</mrow>
+            </md>
+        </p>
+
+        <p>
+            De cette inégalité on conclut, comme précédemment, que <m>\overline{S_i}</m> et <m>\overline{\Sigma_j}</m> ont la même limite et même qu'ils tendent uniformément vers cette limite.
+        </p>
+
+        <p>
+            La propriété est démontrée pour <m>f + k</m>, donc elle est vraie pour <m>f</m>, car, en passant de <m>f</m> à <m>f + k</m>, on augmente toutes les sommes <m>\overline{S}</m> de <m>k(b - a)</m>.
+        </p>
+
+        <p>
+            Il est important, pour la suite, de remarquer que nous avons démontré l'existence d'une limite pour <m>\overline{S}</m> sans faire aucune hypothèse sur la fonction bornée <m>f(x)</m>. La condition que <m>f(x)</m> est à oscillation moyenne nulle est intervenue seulement lorsque, de l'existence d'une limite pour <m>\overline{S}</m>, nous avons déduit l'existence d'une limite pour <m>S</m>.
+        </p>
+
+        <p>
+            On peut transformer la condition d'intégrabilité obtenue&#xa0;: il faut et il suffit que la somme <m>\Sigma\,\delta_i\omega_i</m> tende vers zéro. Cela revient à dire que les intervalles <m>\delta_i</m>, dans lesquels <m>\omega_i</m> est supérieure à un nombre positif <m>\varepsilon</m> arbitrairement choisi, ont pour <m>i</m> assez grand une longueur totale <m>\lambda</m> aussi petite que l'on veut, car on a&#xa0;:
+            <md>
+                <mrow>\lambda\varepsilon \leqq \Sigma\,\delta_i\omega_i \leqq (b - a - \lambda)\varepsilon + \lambda\Omega,</mrow>
+            </md>
+            <m>\Omega</m> étant l'oscillation de <m>f(x)</m> dans <m>(a, b)</m>. On a ainsi l'énoncé donné par Riemann&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, pp. 25-26 (PDF 39-40) -->
+        <theorem xml:id="ch2-theorem-criterium-riemann">
+            <statement>
+                <p>
+                    Pour qu'une fonction bornée soit intégrable dans <m>(a, b)</m>, il faut et il suffit qu'on puisse diviser <m>(a, b)</m> en intervalles
+                    <!-- page 26 (PDF 40) -->
+                    partiels tels que la somme des longueurs de ceux de ces intervalles dans lesquels l'oscillation est plus grande que <m>\varepsilon</m>, quel que soit <m>\varepsilon \gt 0</m>, soit aussi petite que l'on veut.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Si une telle division est possible, il s'en trouve une dans toute suite de divisions telles que le maximum de la longueur des intervalles partiels tende vers zéro, puisque, quelle que soit cette suite, <m>\Sigma\,\delta_i\omega_i</m> tend toujours vers le même nombre.
+        </p>
+
+        <p>
+            De cette propriété de <m>\Sigma\,\delta_i\omega_i</m> résulte aussi que, si à une suite de divisions de la nature considérée correspondent des nombres <m>\underline{S}</m> et <m>\overline{S}</m> ayant la même limite, nous pouvons affirmer l'intégrabilité de la fonction considérée.
+        </p>
+
+        <p>
+            La forme donnée par Riemann à la condition d'intégrabilité montre bien que les fonctions continues sont intégrables, mais <!-- As printed: "elles ne met" (PDF 40). -->elles ne met pas en évidence le rôle des points de discontinuité de la fonction. Paul du Bois-Reymond a mis ce rôle en évidence par une transformation de la condition d'intégrabilité. L'énoncé de du Bois-Reymond suppose connue la définition des <em>groupes intégrables</em>.
+        </p>
+
+        <p>
+            Un ensemble de points d'une droite constitue un groupe intégrable, si les points de l'ensemble peuvent être enfermés dans un nombre <em>fini</em> de segments dont la somme des longueurs est aussi petite que l'on veut<!-- Original: footnote 1, p. 26 --><fn>On peut, à volonté, considérer qu'un point est enfermé dans un intervalle, soit s'il est intérieur à cet intervalle ou confondu avec ses extrémités; soit, s'il est intérieur à l'intervalle, les extrémités exclues. Les deux définitions correspondantes des groupes intégrables sont évidemment identiques.</fn>.
+        </p>
+
+        <p>
+            Un nombre fini de points constitue un groupe intégrable, mais la réciproque n'est pas vraie.
+        </p>
+
+        <p xml:id="ch2-p-ensemble-z">
+            Considérons l'ensemble <m>Z</m> des points dont les abscisses sont données par la formule
+            <md>
+                <mrow>x = \frac{a_1}{3} + \frac{a_2}{3^2} + \frac{a_3}{3^3} + \dots,</mrow>
+            </md>
+            dans laquelle tous les <m>a</m> sont égaux à <m>0</m> ou <m>2</m>. Cet ensemble s'obtient en retranchant de l'intervalle <m>(0, 1)</m> d'abord les points intérieurs à l'intervalle <m>\left(\frac{1}{3}, \frac{2}{3}\right)</m>, puis les points intérieurs aux
+            <!-- page 27 (PDF 41) -->
+            intervalles <m>\left(\frac{1}{3^2}, \frac{2}{3^2}\right)</m>, <m>\left(\frac{2}{3} + \frac{1}{3^2}, \frac{2}{3} + \frac{2}{3^2}\right)</m>, puis les points intérieurs aux intervalles <m>\left(\frac{1}{3^3}, \frac{2}{3^3}\right)</m>, <m>\left(\frac{2}{3^2} + \frac{1}{3^3}, \frac{2}{3^2} + \frac{2}{3^3}\right)</m>, <m>\left(\frac{2}{3} + \frac{1}{3^3}, \frac{2}{3} + \frac{2}{3^3}\right)</m>, <m>\left(\frac{2}{3} + \frac{2}{3^2} + \frac{1}{3^3}, \frac{2}{3} + \frac{2}{3^2} + \frac{2}{3^3}\right)</m>, <m>\dots</m> On divise donc toujours chaque intervalle restant en trois parties égales et l'on enlève la partie du milieu. Après <m>n</m> de ces opérations, il reste <m>2^n</m> intervalles; ces <m>2^n</m> intervalles peuvent servir à enfermer<!-- Original: footnote 1, p. 27 --><fn>Enfermer est pris ici au sens large.</fn> les points de <m>Z</m>; or, ils ont une longueur totale <m>\frac{2^n}{3^n}</m>, <m>Z</m> est donc un groupe intégrable. Cette construction de <m>Z</m> montre de plus qu'il est parfait, donc il a la puissance du continu<!-- Original: footnote 2, p. 27 --><fn>On peut dire aussi que <m>Z</m> a la puissance du continu parce qu'il dépend d'une infinité dénombrable de constantes entières <m>a_1</m>, <m>a_2</m>, <m>\dots</m>.</fn>.
+        </p>
+
+        <p>
+            Il est évident que l'ensemble formé par la réunion des points de deux groupes intégrables est un groupe intégrable.
+        </p>
+
+        <p>
+            Voici maintenant l'énoncé de du Bois-Reymond&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 27 (PDF 41) -->
+        <theorem xml:id="ch2-theorem-du-bois-reymond">
+            <statement>
+                <p>
+                    Pour qu'une fonction bornée soit intégrable, il faut et il suffit que, quel que soit <m>\varepsilon \gt 0</m>, les points où l'oscillation est supérieure à <m>\varepsilon</m> forment un groupe intégrable.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Supposons <m>f</m> intégrable, alors on peut diviser <m>(a, b)</m> en intervalles partiels tels que ceux dans lesquels l'oscillation est supérieure à <m>\varepsilon</m> aient une longueur totale inférieure à <m>\eta</m>. Un point où l'oscillation est supérieure à <m>\varepsilon</m> ne peut être contenu dans un intervalle où l'oscillation n'est pas supérieure à <m>\varepsilon</m>, donc un tel point est nécessairement l'un des points qui ont servi à la division de <m>(a, b)</m>, ou bien il est dans les intervalles de longueur <m>\eta</m>. Les points de divisions étant en nombre fini, les points où l'oscillation est supérieure à <m>\varepsilon</m> peuvent être enfermés dans un nombre fini d'intervalles de longueur totale <m>2\eta</m>, et, comme <m>\eta</m> est quelconque, ils forment un groupe intégrable.
+        </p>
+
+        <p>
+            Réciproquement, nous supposons que les points d'oscillation plus grande que <m>\varepsilon</m> forment un groupe intégrable. On peut donc les enfermer dans un nombre fini d'intervalles de longueur totale <m>\eta</m>. Employons ces intervalles <m>I</m> à la division de <m>(a, b)</m> et soient <m>I'</m> les
+            <!-- page 28 (PDF 42) -->
+            autres intervalles. Dans chaque <m>I'</m>, il n'y a plus de points d'oscillation plus grande que <m>\varepsilon</m>, chacun de ces intervalles peut donc être divisé en intervalles partiels <m>I''</m> dans chacun desquels l'oscillation est au plus <m>2\varepsilon</m>. Les seuls intervalles, à oscillation plus grande que <m>2\varepsilon</m>, sont donc certains des intervalles <m>I</m>; leur longueur totale est au plus <m>\eta</m> et cela suffit, d'après le <em>criterium</em> de Riemann, pour affirmer que <m>f</m> est intégrable.
+        </p>
+
+        <p>
+            Dans l'énoncé précédent, on peut remplacer l'ensemble <m>G(\varepsilon)</m> des points où l'oscillation est supérieure à <m>\varepsilon</m> par l'ensemble <m>G_1(\varepsilon)</m> des points où l'oscillation n'est pas inférieure à <m>\varepsilon</m>, car <m>G\left(\frac{\varepsilon}{2}\right)</m> contient <m>G_1(\varepsilon)</m> qui contient lui-même <m>G(\varepsilon)</m>.
+        </p>
+
+        <p>
+            L'ensemble <m>G_1(\varepsilon)</m> jouit d'une propriété qui va nous permettre une dernière transformation de la condition d'intégrabilité&#xa0;: <m>G_1(\varepsilon)</m> est fermé. En effet, si <m>A</m> est un point limite de <m>G_1(\varepsilon)</m>, tout intervalle contenant <m>A</m> contient des points de <m>G_1(\varepsilon)</m> et <m>f</m> a une oscillation au moins égale à <m>\varepsilon</m> dans cet intervalle.
+        </p>
+
+        <p>
+            Pour le nouvel énoncé de la condition d'intégrabilité, je vais faire appel à une notion qu'on retrouvera dans la suite&#xa0;: celle d'ensemble de mesure nulle. C'est un ensemble dont les points peuvent être enfermés dans un nombre fini ou <em>une infinité dénombrable</em> d'intervalles dont la longueur totale est aussi petite que l'on veut.
+        </p>
+
+        <p>
+            Un point, un groupe intégrable sont des exemples d'ensembles de mesure nulle. L'ensemble <m>E</m> formé par la réunion d'un nombre fini ou d'une infinité dénombrable d'ensembles <m>E_n</m> de mesure nulle est évidemment aussi de mesure nulle<!-- Original: footnote 1, p. 28 --><fn>Car on peut enfermer <m>E_n</m> dans une infinité dénombrable d'intervalles <m>\alpha_n</m> de longueur totale <m>\frac{\varepsilon}{2^{n+1}}</m> et l'ensemble <m>E</m>, somme des <m>E_n</m>, peut être enfermé dans l'infinité dénombrable d'intervalles <m>\alpha_1 + \alpha_2 + \dots</m> de longueur totale <m>\sum \frac{\varepsilon}{2^{n+1}} = \varepsilon</m>.</fn>; tout ensemble dénombrable de points est de mesure nulle. Ceci suffit pour montrer la différence qu'il y a entre un ensemble de mesure nulle et un groupe intégrable&#xa0;: le premier peut être partout dense, le second est toujours non dense.
+        </p>
+
+        <p>
+            Soit <m>f(x)</m> une fonction intégrable, ses points de discontinuité sont ceux de l'ensemble obtenu par la réunion des groupes intégrables
+            <!-- page 29 (PDF 43) -->
+            <m>G(1)</m>, <m>G\left(\frac{1}{2}\right)</m>, <m>G\left(\frac{1}{3}\right)</m>, <m>\dots</m>; ils forment donc un ensemble de mesure nulle.
+        </p>
+
+        <p>
+            Soit maintenant une fonction bornée <m>f(x)</m> dont les points de discontinuité forment un ensemble de mesure nulle. <m>G_1(\varepsilon)</m> faisant partie de cet ensemble est de mesure nulle, et il est fermé; nous démontrerons plus tard que cela suffit pour affirmer que <m>G_1(\varepsilon)</m> est un groupe intégrable<!-- Original: footnote 1, p. 29 --><fn><em>Voir</em> p. 109<!-- XREF: page 109 (PDF 123), Chapter VII (ch7), on closed sets of measure zero -->.</fn>. <m>f</m> est intégrable.
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 29 (PDF 43) -->
+        <theorem xml:id="ch2-theorem-mesure-nulle">
+            <statement>
+                <p>
+                    Pour qu'une fonction bornée <m>f(x)</m> soit intégrable, il faut et il suffit que l'ensemble de ses points de discontinuité soit de mesure nulle.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Comme exemple de fonction discontinue intégrable, Riemann cite la fonction
+            <md>
+                <!-- The first and third signs are worn: a bar with a dot where the upright stroke was (zoomed at 1200 dpi, PDF 43); read as +. -->
+                <mrow>f(x) = \frac{(x)}{1} + \frac{(2x)}{4} + \frac{(3x)}{9} + \dots.</mrow>
+            </md>
+            Son intégrabilité résulte du fait que les seuls points de discontinuité, étant de la forme <m>x = \frac{2p+1}{2n}</m>, forment un ensemble dénombrable, donc de mesure nulle; ou encore, du fait que, l'oscillation étant <m>\frac{\pi^2}{8n^2}</m> pour <m>x = \frac{2p+1}{2n}</m>, les points en lesquels l'oscillation est supérieure à <m>\varepsilon</m> sont en nombre fini.
+        </p>
+
+        <p>
+            Pour avoir une fonction intégrable ayant une infinité non dénombrable de points de discontinuité, reprenons l'ensemble <m>Z</m> qui a été défini précédemment (<xref ref="ch2-p-ensemble-z" text="custom">p. 26</xref>). La fonction <m>f(x)</m> admettant la période <m>1</m>, qui entre <m>0</m> et <m>1</m> est nulle pour tous les points, sauf pour les points de <m>Z</m> où elle est égale à <m>1</m>, est intégrable. Ses points de discontinuité forment en effet le groupe intégrable <m>Z</m>; <m>Z</m> étant parfait a la puissance du continu<!-- Original: footnote 2, p. 29 --><fn>Les deux fonctions qui précèdent ne sont pas intégrables par le procédé de Cauchy-Dirichlet, puisque l'ensemble de leurs points de discontinuité n'est pas réductible.</fn>.
+        </p>
+
+        <p>
+            Si l'on veut maintenant que, dans tout intervalle, il y ait un ensemble non dénombrable de points de discontinuité, il suffira d'appliquer le principe de condensation des singularités. On pourra
+            <!-- page 30 (PDF 44) -->
+            considérer, par exemple, la fonction
+            <md>
+                <mrow>\varphi(x) = \frac{f(x)}{1} + \frac{f\left(\frac{x}{2}\right)}{2^2} + \frac{f\left(\frac{x}{3}\right)}{3^2} + \dots.</mrow>
+            </md>
+            Ses seuls points de discontinuité sont, d'après les propriétés des séries uniformément convergentes, ceux des fonctions <m>f(x)</m>, <m>f\left(\frac{x}{2}\right)</m>, <m>\dots</m>; donc ils forment un ensemble de mesure nulle et <m>\varphi</m> est intégrable.
+        </p>
+    </section>
+
+    <!-- Original: III. — Propriétés de l'intégrale. (Section III, p. 30) -->
+    <section xml:id="ch2-section-proprietes-integrale">
+        <title>Propriétés de l'intégrale</title>
+
+        <p>
+            Le raisonnement qui précède est général, il permet de démontrer que&#xa0;:
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 30 (PDF 44) -->
+        <theorem xml:id="ch2-theorem-serie-integrable">
+            <statement>
+                <p>
+                    Une série uniformément convergente de fonctions intégrables est une fonction intégrable.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            En effet les points de discontinuité de la fonction somme sont compris dans l'ensemble <m>E</m> formé des points de discontinuité des différents termes. Les points singuliers d'un terme forment un ensemble de mesure nulle, donc <m>E</m> est de mesure nulle et la série représente une fonction intégrable.
+        </p>
+
+        <p>
+            En particulier <em>la somme de deux fonctions intégrables est une fonction intégrable</em>. De même <em>le produit de deux fonctions intégrables est une fonction intégrable</em>, car les points de discontinuité du produit sont points de discontinuité pour l'un au moins des facteurs.
+        </p>
+
+        <p>
+            De même aussi, <em>si <m>f</m> est intégrable et que <m>\frac{1}{f}</m> soit bornée, <m>\frac{1}{f}</m> est intégrable; si <m>f</m> est intégrable, la racine <m>m^{\text{ième}}</m> arithmétique de <m>f</m>, si elle existe, est intégrable; si <m>f</m> est positive et intégrable et <m>\varphi</m> intégrable, <m>f^{\varphi}</m> est intégrable;</em> etc.
+        </p>
+
+        <p>
+            L'opération <m>f(\varphi)</m>, appliquée à des fonctions intégrables, peut au contraire donner des fonctions non intégrables.
+        </p>
+
+        <p>
+            Prenons pour <m>f</m> une fonction partout égale à <m>1</m>, sauf pour <m>x = 0</m>, où elle est nulle. <m>f</m> n'ayant qu'un point de discontinuité est intégrable. <m>\varphi</m> sera nulle pour <m>x</m> irrationnel et égale à <m>\frac{1}{q}</m> pour <m>x</m> rationnel
+            <!-- page 31 (PDF 45) -->
+            et égal à <m>\frac{p}{q}</m> (<m>p</m> et <m>q</m> premiers entre eux). <m>\varphi</m> est intégrable puisque ses points de discontinuité, étant ceux d'abscisses rationnelles, forment un ensemble dénombrable.
+        </p>
+
+        <p>
+            La fonction <m>f(\varphi)</m> est ici la fonction <m>\chi(x)</m> de Dirichlet (<xref ref="ch2-p-dirichlet" text="custom">p. 15</xref>), fonction non intégrable puisque tous ses points sont des points de discontinuité.
+        </p>
+
+        <p xml:id="ch2-p-somme-integrales">
+            On peut préciser les deux premiers théorèmes qui viennent d'être obtenus. Soient <m>f</m> et <m>\varphi</m> deux fonctions intégrables; partageons l'intervalle où elles sont données en parties <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m> dans lesquelles nous choisissons des valeurs <m>x_1</m>, <m>x_2</m>, <m>\dots</m>, <m>x_n</m>. On a
+            <md>
+                <mrow>\sum \delta_i[f(x_i) + \varphi(x_i)] = \sum \delta_i f(x_i) + \sum \delta_i\varphi(x_i);</mrow>
+            </md>
+            or les trois sommes qui figurent dans cette égalité sont des valeurs approchées des intégrales de <m>f + \varphi</m>, <m>f</m>, <m>\varphi</m>; donc l'intégrale de <m>f + \varphi</m> est la somme des intégrales de <m>f</m> et de <m>\varphi</m><!-- Original: footnote 1, p. 31 --><fn>Il suffit de modifier légèrement la rédaction pour démontrer en même temps l'intégrabilité de <m>f + \varphi</m>, laquelle est supposée antérieurement démontrée dans le texte.</fn>.
+        </p>
+
+        <p>
+            <em>L'intégrale d'une somme est la somme des intégrales</em>. On suppose, bien entendu, qu'il s'agisse d'une véritable somme, c'est-à-dire de la somme d'un nombre fini de termes et non pas d'une série.
+        </p>
+
+        <p>
+            Pour arriver au cas des séries uniformément convergentes, il nous sera commode de nous servir du <em>théorème de la moyenne</em>.
+        </p>
+
+        <p>
+            Soit <m>f(x)</m> une fonction comprise entre <m>l</m> et <m>L</m> dans <m>(a, b)</m>. L'intégrale de <m>f</m> est, on le sait, la limite de la somme <m>S = \Sigma\,\delta_i f(x_i)</m>, mais on a
+            <md>
+                <mrow>(b - a)l = \Sigma\,\delta_i l \leqq \Sigma\,\delta_i f(x_i) \leqq \Sigma\,\delta_i L = (b - a)L.</mrow>
+            </md>
+            Donc <m>S</m>, et par suite sa limite, l'intégrale, est comprise entre <m>(b - a)l</m> et <m>(b - a)L</m>; elle est donc de la forme <m>(b - a)\mu</m>, où <m>\mu</m> est compris entre <m>l</m> et <m>L</m>, c'est le théorème de la moyenne.
+        </p>
+
+        <p>
+            Ce qui le distingue du théorème des accroissements finis, démontré pour les fonctions continues, c'est qu'il nous est impossible d'affirmer que <m>\mu</m> est l'une des valeurs que prend <m>f</m> dans <m>(a, b)</m>.
+        </p>
+
+        <!-- page 32 (PDF 46) -->
+        <p>
+            De ce théorème il résulte que, si le module de <m>f</m> est inférieur à <m>\varepsilon</m>, l'intégrale de <m>f</m> est en module inférieure à <m>|b - a|\varepsilon</m>.
+        </p>
+
+        <p>
+            Ceci posé, soit une fonction <m>f</m> somme d'une série uniformément convergente de fonctions intégrables
+            <md>
+                <mrow>f = u_1 + u_2 + \dots + u_n + \dots.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Soient <m>s_n</m> la somme des <m>n</m> premiers termes, <m>r_n</m> le reste correspondant, <m>F</m>, <m>U_n</m>, <m>S_n</m>, <m>R_n</m> les intégrales de <m>f</m>, <m>u_n</m>, <m>s_n</m>, <m>r_n</m>. <m>S_n</m> est la somme des <m>n</m> premiers termes de la série
+            <md>
+                <mrow>U_1 + U_2 + \dots + U_n + \dots,</mrow>
+            </md>
+            d'après le théorème sur l'intégration d'une somme. Ce même théorème montre que
+            <md>
+                <mrow>F = S_n + R_n.</mrow>
+            </md>
+            Or, dès que <m>n</m> est plus grand que <m>n_1</m>, <m>r_n</m> est en module inférieur à <m>\varepsilon</m>, donc <m>R_n</m> est en module inférieur à <m>|b - a|\varepsilon</m>. Dès que <m>n</m> est plus grand que <m>n_1</m>, <m>|F - S_n|</m> est inférieur à <m>|b - a|\varepsilon</m>. La série <m>\Sigma\,U_n</m> est donc convergente et de somme <m>F</m>.
+        </p>
+
+        <!-- Original: unnumbered italic statement, p. 32 (PDF 46) -->
+        <theorem xml:id="ch2-theorem-terme-a-terme">
+            <statement>
+                <p>
+                    Une série uniformément convergente de fonctions intégrables est intégrable terme à terme.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Les théorèmes précédents ne sont démontrés que dans le cas où l'intervalle <m>(a, b)</m> est un intervalle positif (<m>b \gt a</m>), puisque l'intégrale n'a été définie que dans ce cas. On complète la définition comme précédemment.
+        </p>
+
+        <p>
+            L'intégrale dans <m>(a, b)</m> se notant toujours <m>\int_a^b f(x)\,dx</m>, la définition complémentaire s'exprime par l'égalité
+            <md>
+                <mrow>\int_a^b f(x)\,dx + \int_b^a f(x)\,dx = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il est évident que les théorèmes précédemment démontrés pour les intervalles positifs sont vrais aussi pour les intervalles négatifs.
+        </p>
+
+        <p>
+            J'ajoute qu'on vérifie immédiatement que
+            <md>
+                <mrow>\int_a^b f(x)\,dx + \int_b^c f(x)\,dx + \int_c^a f(x)\,dx = 0.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 33 (PDF 47) -->
+    <!-- Original: IV. — Intégrales par défaut et par excès. (Section IV, p. 33) -->
+    <section xml:id="ch2-section-integrales-defaut-exces">
+        <title>Intégrales par défaut et par excès</title>
+
+        <p>
+            La définition qui vient de nous occuper a été obtenue en appliquant, à des fonctions discontinues, le procédé de calcul des intégrales de fonctions continues. Nous savons qu'il existe des fonctions bornées, les fonctions non intégrables, pour lesquelles ce procédé ne conduit pas à un nombre déterminé. Mais on peut cependant, à l'aide de ce procédé, attacher à chaque fonction bornée deux nombres parfaitement définis.
+        </p>
+
+        <p>
+            Nous avons vu (<xref ref="ch2-p-comparons-s" text="custom">p. 25</xref>) que les sommes <m>\overline{S} = \Sigma\,\delta_i L_i</m> tendent vers une limite parfaitement déterminée quand les <m>\delta_i</m> tendent vers zéro d'une manière quelconque, cette limite est l'un des deux nombres dont il s'agit; on l'appelle l'<em>intégrale par excès</em> et on le représente par le symbole <m>\overline{\int_a^b} f(x)\,dx</m>, qui s'énonce&#xa0;: intégrale par excès de <m>a</m> à <m>b</m> de <m>f(x)</m>.
+        </p>
+
+        <p>
+            De la même manière, on peut démontrer l'existence d'une limite pour les sommes <m>\underline{S} = \Sigma\,\delta_i l_i</m>. D'ailleurs, en étudiant l'oscillation moyenne (<xref ref="ch2-p-oscillation-moyenne" text="custom">p. 22</xref>), nous avons vu que <m>\Sigma\,\delta_i\omega_i</m> tend vers une limite parfaitement déterminée <m>(b - a)\omega</m> et comme l'on a
+            <md>
+                <mrow>\overline{S} - \underline{S} = \Sigma\,\delta_i\omega_i,</mrow>
+            </md>
+            l'existence de la limite de <m>\underline{S}</m> est démontrée<!-- Original: footnote 1, p. 33 --><fn>On pourrait aussi déduire l'existence de cette limite de l'existence de l'intégrale par excès pour <m>-f</m>.</fn>. C'est l'<em>intégrale par défaut</em> qu'on note <m>\underline{\int_a^b} f(x)\,dx</m>.
+        </p>
+
+        <p>
+            Ces deux nombres ont été définis pour la première fois, d'une façon précise, par M. Darboux.
+        </p>
+
+        <p>
+            Pour compléter leurs définitions, données seulement pour <m>b \gt a</m>, on pose
+            <md>
+                <mrow>\overline{\int_a^b} + \overline{\int_b^a} = 0, \qquad \underline{\int_a^b} + \underline{\int_b^a} = 0.</mrow>
+            </md>
+        </p>
+
+        <!-- page 34 (PDF 48) -->
+        <p>
+            Il faut remarquer que, dans un intervalle négatif, l'intégrale par excès est plus petite que l'intégrale par défaut.
+        </p>
+
+        <p>
+            On a toujours
+            <md>
+                <mrow>\overline{\int_a^b} + \overline{\int_b^c} + \overline{\int_c^a} = 0, \qquad \underline{\int_a^b} + \underline{\int_b^c} + \underline{\int_c^a} = 0;</mrow>
+            </md>
+            mais, si l'intervalle d'intégration étant positif, on a
+            <md>
+                <mrow>\overline{\int}(f + \varphi) \leqq \overline{\int} f + \overline{\int}\varphi, \qquad \underline{\int}(f + \varphi) \geqq \underline{\int} f + \underline{\int}\varphi,</mrow>
+            </md>
+            comme on le voit par un raisonnement analogue à celui de la <xref ref="ch2-p-somme-integrales" text="custom">page 31</xref>, et non pas les mêmes relations où les signes d'inégalité sont remplacés par des signes d'égalité; les signes d'inégalité sont indispensables; par exemple, prenons <m>f(x) = \chi(x)</m> (<xref ref="ch2-p-dirichlet" text="custom">p. 15</xref>), et <m>\varphi(x) = -\chi(x)</m>; nous aurons, dans <m>(0, 1)</m>,
+            <md>
+                <!-- The bars over "∫ f + φ" run over the whole of f + φ, with no parentheses printed; written with the bar over the whole expression to keep its reach. -->
+                <mrow>\overline{\int} f = 1, \quad \overline{\int}\varphi = \overline{\int f + \varphi} = 0, \quad \underline{\int} f = \underline{\int f + \varphi} = 0, \quad \underline{\int}\varphi = -1</mrow>
+            </md>
+            <!-- The footnote mark (1) is printed inside the display, after -1; a display holds no footnote, so the note hangs here, just after it. -->
+            <!-- Original: footnote 1, p. 34 --><fn>Si l'on remplace <m>\chi(x)</m> par une fonction non intégrable quelconque, les signes d'inégalité sont indispensables.</fn>.
+        </p>
+
+        <p>
+            L'intégrale a été définie comme la limite du nombre
+            <md>
+                <mrow>S = \Sigma\,\delta_i f(x_i)</mrow>
+            </md>
+            quand le maximum <m>\lambda</m> des <m>\delta_i</m> tend vers zéro. Posons <m>S = \psi(\lambda)</m>, nous définissons ainsi une fonction à déterminations multiples (<xref ref="ch2-p-plusieurs-determinations" text="custom">p. 21</xref>). Les limites d'indétermination de la limite de <m>\psi(\lambda)</m> pour <m>\lambda = 0</m> sont les deux intégrales par excès et par défaut. Ceci fait prévoir que ces deux intégrales nous feront souvent connaître des limites inférieure et supérieure d'un nombre quand on saura que ce nombre est donné par une intégrale <m>\int f\,dx</m> toutes les fois que <m>f</m> est intégrable.
+        </p>
+
+        <p>
+            Pour mieux étudier l'indétermination de la limite de <m>S</m>, il faudrait déterminer l'ensemble <m>A</m> de toutes les valeurs limites de <m>S</m><!-- Original: footnote 2, p. 34 --><fn>Dans certains cas, on a déterminé non seulement l'ensemble des limites d'une fonction <m>\psi(\lambda)</m>, mais encore la <em>fréquence</em> de chacune de ces limites. Cela a été fait notamment pour la sommation de certaines séries divergentes. (<em>Voir</em> Borel, <pubtitle>Leçons sur les séries divergentes</pubtitle>, p. 5<!-- A small mark like a comma follows the 5 (zoomed, PDF 48); left out. -->).</fn>.
+            <!-- page 35 (PDF 49) -->
+            Pour le cas de l'intégrale, on a cette propriété que je me contenterai d'énoncer&#xa0;: Tout nombre compris entre les intégrales par excès et par défaut est l'une des limites des sommes <m>S</m>, quand <m>\lambda</m> tend vers zéro<!-- Original: footnote 1, p. 35 --><fn>A titre d'exercice concernant les intégrales par excès et par défaut, on pourra démontrer que, <m>f(x)</m> étant une fonction bornée d'oscillation moyenne <m>\omega</m> dans <m>(a, b)</m> et dont les limites inférieure, supérieure et l'oscillation en <m>x</m> sont <m>L(x)</m>, <m>l(x)</m> et <m>\omega(x)</m>, on a <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display. --><m>(b - a)\omega = \overline{\int} f(x)\,dx - \underline{\int} f(x)\,dx = \overline{\int} L(x)\,dx - \underline{\int} l(x)\,dx = \overline{\int}\omega(x)\,dx</m>. Les mêmes relations sont vraies si, dans la définition de <m>L(x)</m>, <m>l(x)</m>, <m>\omega(x)</m>, on exclut la valeur <m>x</m> de la variable, ou si, par ces notations, on désigne les limites supérieure, inférieure et l'oscillation à droite ou à gauche, <m>x</m> étant exclu ou non. (<em>Voir</em> la <xref ref="ch2-fn-droite" text="custom">note 1, p. 19</xref>).</fn>.
+        </p>
+    </section>
 </chapter>
