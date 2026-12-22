@@ -1,0 +1,24 @@
+entry: ch1
+decisions:
+  - pdf_page: 16
+    where: "Fig. 1, figure description: segment 'cC'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "'cC' is not a word but the label of the vertical segment from c to C in Fig. 1; the figure prints both letters and the text speaks of the area bBCc."
+  - pdf_page: 18
+    where: "p. 4, last body line, Cauchy's definition of continuity: 'pour la valeur x_0 si'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints no comma after x₀ at the line end (zoomed at 300 dpi); the comma was removed."
+  - pdf_page: 18
+    where: "p. 4, footnote 2, line 2: 'on ne connait actuellement'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the i of 'connait' carries a plain dot, with no circumflex; kept as printed with a sic comment."
+summary: "Of three findings, two on p. 18 were confirmed and fixed: a comma the page does not print, and 'connait', which is printed without its circumflex and is now kept as printed with a comment. The 'cC' flagged by the checks is a segment label in the Fig. 1 description and was right."
