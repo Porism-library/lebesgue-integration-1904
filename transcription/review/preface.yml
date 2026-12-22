@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 11
+    where: "p. [v], third paragraph, 'quand il s'agit d'un Cours élémentaire; mais'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints a semicolon set tight against 'élémentaire' (like 'Leçons;' above), not a spaced colon; changed '&#xa0;:' to ';'. Checked on the 150 dpi page image only: Bash, and so ./scan zoom, was denied in this session."
+summary: "One finding, from a single reviewer: a semicolon on p. [v] had been transcribed as a colon. Fixed. The rest of the file was left as it was."
