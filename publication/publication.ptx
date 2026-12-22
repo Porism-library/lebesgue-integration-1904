@@ -5,7 +5,8 @@
         <directories generated="../generated-assets"/>
     </source>
     <common>
-        <!-- Web pages: 1 = one page per chapter (or article), 2 = one page per section. Chosen per book. -->
+        <!-- Web pages: one page per chapter (or article), or one page per section, chosen per book. -->
+        <!-- PreTeXt counts parts as a level, so in a book with parts every level here is one higher. -->
         <chunking level="2"/>
     </common>
     <numbering>
@@ -15,6 +16,10 @@
         <figures level="1" distinct="yes"/>
         <footnotes level="0"/>
     </numbering>
+    <html>
+        <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
+        <feedback href="https://github.com/porism-library/lebesgue-integration-1904/issues/new?template=report.yml">Report a problem</feedback>
+    </html>
     <latex>
         <page>
             <!-- Count the running head inside the 9in text block, so it sits a full inch below the page edge. -->
