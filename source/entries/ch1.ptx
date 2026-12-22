@@ -2,7 +2,336 @@
 <!-- Original: I. L'intégrale avant Riemann -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>L'intégrale avant Riemann</title>
-    <p>
-        Not yet transcribed (printed pages 1-7).
-    </p>
+
+    <!-- page 1 (PDF 15) -->
+    <!-- Above the chapter heading, p. 1 repeats the book's title ("Leçons sur l'intégration et la recherche des fonctions primitives."); it belongs to the book, not to the chapter, and is left out here. -->
+    <!-- Original: 1. — L'intégration des fonctions continues. (Section I, p. 1; the heading prints "1." for "I.") -->
+    <section xml:id="ch1-section-fonctions-continues">
+        <title>L'intégration des fonctions continues</title>
+
+        <p>
+            L'intégration a été définie tout d'abord comme l'opération inverse de la dérivation; c'est l'opération permettant de résoudre le problème des fonctions primitives&#xa0;:
+        </p>
+
+        <p>
+            <em>Trouver les fonctions <m>F(x)</m> qui admettent pour dérivée une fonction donnée <m>f(x)</m>.</em>
+        </p>
+
+        <p>
+            On sait que, si ce problème est possible, il l'est d'une infinité de manières, et que toutes les fonctions primitives <m>F(x)</m> d'une même fonction <m>f(x)</m> ne diffèrent que par une constante additive. Ce qu'on se propose, c'est de trouver l'une quelconque des fonctions <m>F(x)</m>.
+        </p>
+
+        <p>
+            A l'époque où le problème des fonctions primitives fut posé sous la forme que j'indique, c'est-à-dire à l'époque de Newton et de Leibnitz, le mot <em>fonction</em> avait un sens assez mal défini. On appelait ainsi, le plus souvent, une quantité <m>y</m> liée à la variable <m>x</m> par une équation où intervenait un certain nombre des symboles
+            <!-- page 2 (PDF 16) -->
+            d'opérations que l'on avait l'habitude de considérer. Les principales de ces opérations étaient&#xa0;: les opérations arithmétiques (addition, soustraction, multiplication, division, extraction de racines), les opérations trigonométriques (avec les signes sin, cos, tang, arc sin, arc cos, arc tang), les opérations logarithmiques et exponentielles (avec les signes log, <m>a^x</m>).
+        </p>
+
+        <p>
+            Pour un grand nombre de fonctions exprimées de cette manière on avait pu exprimer, de la même manière, les fonctions primitives, de sorte qu'il apparaissait comme certain que toute fonction admet une fonction primitive. D'ailleurs on pouvait répondre à qui doutait de cette proposition.
+        </p>
+
+        <p>
+            Soit (<xref ref="ch1-figure-1" text="custom"><em>fig.</em> 1</xref>) la courbe <m>\Gamma</m>, <m>y = f(x)</m>, représentant la fonction donnée <m>f(x)</m>; les axes sont rectangulaires. Supposons pour simplifier <m>f(x)</m> positive; soient <m>aA</m>, <m>bB</m> deux parallèles à l'axe des <m>y</m>, d'abscisses <m>a</m> et <m>x</m>. Ces deux parallèles, l'arc <m>AB</m> de <m>\Gamma</m>, le segment <m>ab</m> de <m>Ox</m>, limitent un domaine d'aire <m>S(x)</m>. En évaluant l'accroissement <m>bBCc</m> de cette aire, on voit que <m>f(x)</m> est la dérivée de <m>S(x)</m><!-- Original: footnote 1, p. 2 --><fn xml:id="ch1-fn-p2-1">Pour la démonstration et pour le cas où <m>f(x)</m> n'est pas toujours positive <em>voir</em> Goursat, <pubtitle>Cours d'Analyse mathématique</pubtitle>, t. I, Chap. IV, ou Humbert, <pubtitle>Cours d'Analyse professé à l'École Polytechnique</pubtitle>, t. I, 2e Partie, Chap. III.</fn>.
+        </p>
+
+        <!-- Original: Fig. 1., p. 2 (PDF 16); no caption beyond the label. The page prints the figure in the middle of the preceding sentence, between "représentant la fonction" and "donnée f(x)"; a figure cannot stand inside a paragraph, so it follows the paragraph. -->
+        <figure xml:id="ch1-figure-1">
+            <caption/>
+            <image source="ch1-figure-1" width="45%">
+                <description><p>Axes rectangulaires O x et O y. Une courbe Γ, y = f(x), monte du point A, au-dessus de l'abscisse a, passe par un maximum puis un minimum, et continue en montant par les points B et C, au-dessus des abscisses b et c. Les segments verticaux aA, bB et cC joignent l'axe des x à la courbe. Entre a et b, une bande verticale de base δ indice i est tracée en pointillé; deux flèches y marquent les hauteurs l indice i (jusqu'au minimum de la courbe dans la bande) et L indice i (jusqu'à son maximum).</p></description>
+            </image>
+        </figure>
+
+        <p>
+            Remarquons que dans les considérations précédentes le mot <em>fonction</em> a déjà reçu une extension considérable. La relation entre <m>S(x)</m> et <m>x</m> est en effet une relation géométrique et non plus une
+            <!-- page 3 (PDF 17) -->
+            relation algébrique-trigonométrique-logarithmique. De telles relations étaient encore considérées comme définissant des fonctions; seulement, on distinguait soigneusement entre les figures géométriques définies à l'aide de lois exprimables par des égalités géométriques et les figures qui n'étaient pas définies ainsi. Les courbes <m>y = f(x)</m> de la première espèce ou courbes géométriques définissaient des fonctions <m>f(x)</m>; les courbes de la seconde espèce ou courbes arbitraires ne définissaient pas de vraies fonctions. Lorsqu'on employait le mot <em>fonction</em> pour ces deux espèces de correspondance entre <m>y</m> et <m>x</m>, on distinguait les premières en les appelant <em>fonctions continues</em><!-- Original: footnote 1, p. 3 --><fn xml:id="ch1-fn-p3-1">Cette continuité est connue sous le nom de <em>continuité eulérienne</em>.</fn>.
+        </p>
+
+        <p>
+            Il y avait aussi une catégorie intermédiaire de fonctions, celles qui étaient représentées à l'aide de plusieurs arcs de courbes géométriques; on les considérait plus volontiers comme formées de parties de fonctions.
+        </p>
+
+        <p>
+            Les fonctions <em>continues</em> étaient les vraies fonctions. On donnait ainsi au mot <em>fonction</em> un sens assez restreint parce qu'on croyait que toute fonction continue, définie géométriquement ou non, était susceptible d'une définition analytique, de la nature de celles dont il a été parlé précédemment, et qu'on croyait cela impossible pour les fonctions non continues.
+        </p>
+
+        <p>
+            Mais Fourier montra que les séries trigonométriques, qui pouvaient être employées dans des cas étendus à la représentation des fonctions continues, pouvaient servir aussi à la représentation de fonctions non continues formées de parties de fonctions. En particulier une fonction nulle de <m>0</m> à <m>\pi</m>, égale à <m>1</m> de <m>\pi</m> à <m>2\pi</m>, admet un développement trigonométrique convergent. Le seul critère, permettant de distinguer les vraies fonctions des fausses, disparaissait. Il fallait, ou bien étendre le sens du mot <em>fonction</em>, ou bien restreindre la catégorie des expressions algébriques, trigonométriques, exponentielles qui pouvaient servir à définir des fonctions.
+        </p>
+
+        <p>
+            Cauchy remarqua que les difficultés qui résultent des recherches de Fourier se présentent même lorsqu'on ne se sert que d'expressions très simples, c'est-à-dire que, suivant le procédé employé pour donner une fonction, elle apparaît comme continue ou
+            <!-- page 4 (PDF 18) -->
+            non. Cauchy cite, comme exemple, la fonction égale à <m>+x</m> pour <m>x</m> positif, à <m>-x</m> pour <m>x</m> négatif. Cette fonction n'est pas continue, elle est formée de parties des deux fonctions continues <m>+x</m> et <m>-x</m>; elle apparaît au contraire comme continue quand on la note <m>+\sqrt{x^2}</m>.
+        </p>
+
+        <p>
+            Pour conserver aux mots <em>fonction continue</em> leur sens primitif, il aurait donc fallu ne considérer que des expressions analytiques très particulières<!-- Original: footnote 1, p. 4 (two paragraphs in the original, joined, since a footnote holds no paragraphs) --><fn xml:id="ch1-fn-p4-1">C'est ce que fait M. Méray qui donne au mot <em>fonction</em> un sens très voisin de celui qu'on donnait autrefois aux mots <em>fonction continue</em>. M. Méray définit les fonctions par les séries de Taylor et le prolongement analytique; lorsqu'on adopte les définitions de M. Méray, l'existence des fonctions primitives résulte immédiatement des propriétés des séries entières. Mais, si l'on applique les définitions de M. Méray aux fonctions de la variable complexe, on se trouve conduit nécessairement, comme me l'a fait remarquer M. Borel, à considérer des fonctions discontinues d'une variable réelle. Par exemple, lorsqu'une série de Taylor est convergente sur son cercle de convergence, ses valeurs, sur ce cercle, peuvent définir deux fonctions réelles discontinues de l'argument.</fn>; Cauchy préféra modifier considérablement les définitions.
+        </p>
+
+        <p>
+            Pour Cauchy <em><m>y</m> est fonction de <m>x</m> quand, à chacun des états de grandeur de <m>x</m>, correspond un état de grandeur parfaitement déterminé de <m>y</m></em>.
+        </p>
+
+        <p>
+            Cette définition paraît la même que celle donnée plus tard par Riemann, mais en réalité les correspondances que Cauchy considère sont encore celles qu'on peut établir à l'aide d'expressions analytiques, car, après avoir défini les fonctions, Cauchy ajoute&#xa0;: les fonctions sont dites explicites si l'équation qui lie <m>x</m> à <m>y</m> est résolue en <m>y</m>, et implicites si cela n'a pas lieu. Le fait que les correspondances sont établies à l'aide d'expressions analytiques n'intervient jamais dans les raisonnements de Cauchy, de sorte que les propriétés obtenues par Cauchy s'appliquent immédiatement ainsi que leurs démonstrations aux fonctions satisfaisant à la définition de Riemann<!-- Original: footnote 2, p. 4 --><fn xml:id="ch1-fn-p4-2">Je ne veux pas dire que la définition de Cauchy soit moins générale que celle de Riemann; on ne connaît actuellement aucune fonction riemannienne qui n'admette pas de représentation analytique. Seulement, s'il existe des fonctions qui satisfont à la définition de Riemann, sans satisfaire à celle de Cauchy, elles ne seront pas exclues des raisonnements.</fn>.
+        </p>
+
+        <p>
+            Pour Cauchy <em>une fonction <m>f(x)</m> est continue pour la valeur <m>x_0</m>, si, quel que soit le nombre positif <m>\varepsilon</m>, on peut trouver un nombre
+            <!-- page 5 (PDF 19) -->
+            <m>\eta(\varepsilon)</m> tel que l'inégalité <m>|h| \leqq \eta(\varepsilon)</m> entraîne</em>
+            <md>
+                <mrow>|f(x_0 + h) - f(x_0)| \leqq \varepsilon;</mrow>
+            </md>
+            <em>la fonction <m>f(x)</m> est continue dans <m>(a, b)</m> si la correspondance entre <m>\varepsilon</m> et <m>\eta(\varepsilon)</m> peut être choisie indépendamment du nombre <m>x_0</m>, quelconque dans <m>(a, b)</m></em>.
+        </p>
+
+        <p>
+            On reconnaît là les définitions aujourd'hui classiques.
+        </p>
+
+        <p>
+            Pour démontrer l'existence des fonctions primitives des fonctions continues, il suffit de reprendre la démonstration géométrique indiquée précédemment. Dans cette démonstration on a fait appel à la notion d'aire. Cette notion, déjà assez peu claire lorsqu'il s'agit de domaines limités par des courbes géométriques simples comme le cercle ou l'ellipse, le devient moins encore lorsqu'il s'agit des domaines intervenant dans la démonstration qui nous occupe.
+        </p>
+
+        <p>
+            Les courbes <m>\Gamma</m> qui limitent ces domaines ne sont plus nécessairement des courbes géométriques, elles peuvent être formées de parties de courbes géométriques (<m>y = +\sqrt{x^2}</m>); on sait donc qu'elles peuvent être compliquées sans savoir où s'arrête cette complication. Aussi Cauchy crut devoir préciser ce que l'on doit entendre par le nombre <m>S(x)</m> de la démonstration précédente<!-- Original: footnote 1, p. 5 --><fn xml:id="ch1-fn-p5-1">C'est-à-dire qu'il crut devoir définir l'aire d'une façon précise.</fn>; il lui suffit pour cela de reprendre les opérations qui servaient ordinairement à calculer des valeurs approchées de <m>S(x)</m> considérée comme aire et de démontrer que ces calculs conduisaient à un nombre limite. On a ainsi la démonstration maintenant classique de l'existence des fonctions primitives.
+        </p>
+
+        <p>
+            Soit <m>(a, X)</m> l'intervalle que nous considérons. Divisons <m>(a, X)</m> en intervalles partiels à l'aide des nombres croissants
+            <md>
+                <mrow>a_0 = a,\ a_1,\ a_2,\ \dots,\ a_{n-1},\ a_n = X;</mrow>
+            </md>
+            et formons la somme
+            <md>
+                <mrow>S = (a_1 - a_0)f(x_1) + (a_2 - a_1)f(x_2) + \dots + (a_n - a_{n-1})f(x_n),</mrow>
+            </md>
+            où <m>x_i</m> est un nombre quelconque compris entre <m>a_{i-1}</m> et <m>a_i</m>. On démontre que <m>S</m> tend vers un nombre déterminé <m>S(X)</m> quand le
+            <!-- page 6 (PDF 20) -->
+            <!-- As printed: a_{i-1} - a_i (in that order). -->
+            maximum de <m>a_{i-1} - a_i</m> tend vers zéro d'une manière quelconque<!-- Original: footnote 1, p. 6 --><fn xml:id="ch1-fn-p6-1"><em>Voir</em>, par exemple, les deux Ouvrages cités <xref ref="ch1-fn-p2-1" text="custom">page 2</xref> ou le Tome I du <pubtitle>Traité d'Analyse</pubtitle> de M. Picard.</fn>.
+        </p>
+
+        <p>
+            Le nombre <m>S(X)</m> ainsi obtenu s'appelle l'<em>intégrale définie</em> de la fonction <m>f(x)</m> dans l'intervalle <m>(a, X)</m>. Depuis Fourier, on le représente par la notation <m>\int_a^X f(x)\,dx</m>.
+        </p>
+
+        <p>
+            Ce symbole n'a jusqu'à présent de sens que dans les intervalles positifs <m>(a, X)</m>, <m>(X \geqq a)</m>; par définition, on pose
+            <md>
+                <mrow>\int_a^X f(x)\,dx + \int_X^a f(x)\,dx = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Il est évident que l'on a, quels que soient <m>a</m>, <m>b</m>, <m>c</m>,
+            <md>
+                <mrow>\int_a^b + \int_b^c + \int_c^a = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Remarquons encore que si <m>L</m> et <m>l</m> sont les limites supérieure et inférieure de <m>f(x)</m> dans <m>(a, b)</m>, <m>\int_a^b f(x)\,dx</m> est comprise entre <m>L(b - a)</m> et <m>l(b - a)</m>. La fonction continue <m>f(x)</m> prenant toutes les valeurs entre <m>l</m> et <m>L</m>, y compris les valeurs <m>l</m> et <m>L</m>, on peut écrire
+            <md>
+                <mrow>\int_a^b f(x)\,dx = (b - a)f(\xi),</mrow>
+            </md>
+            <m>\xi</m> étant compris entre <m>a</m> et <m>b</m><!-- Original: footnote 2, p. 6 --><fn xml:id="ch1-fn-p6-2">Cette démonstration n'exclut pas les égalités <m>\xi = a</m>, <m>\xi = b</m>. Dans certains cas il est bon de prévoir qu'on peut choisir <m>\xi</m> différent de <m>a</m> et <m>b</m>; la démonstration est immédiate.</fn>, c'est le théorème des accroissements finis.
+        </p>
+
+        <p>
+            Le nombre <m>S(X)</m> étant maintenant défini d'une manière précise, on démontre l'existence de la fonction primitive de <m>f(x)</m> sans difficulté. En effet, on a
+            <md>
+                <mrow>\frac{S(x_0 + h) - S(x_0)}{h} = \frac{1}{h}\int_{x_0}^{x_0 + h} f(x)\,dx = f(x_0 + \theta h),</mrow>
+            </md>
+            égalité qui démontre que la fonction <m>S(x)</m> est continue et a pour dérivée <m>f(x)</m>.
+        </p>
+
+        <!-- page 7 (PDF 21) -->
+        <p>
+            La fonction <m>S(X)</m> qui figure dans la démonstration précédente ou plus exactement la fonction
+            <md>
+                <mrow>S(X) + K = K + \int_a^X f(x)\,dx = K_1 + \int_\alpha^X f(x)\,dx,</mrow>
+            </md>
+            dans laquelle <m>K</m> et <m>K_1</m> sont des constantes quelconques et <m>\alpha</m> une valeur de <m>x</m> prise dans l'intervalle où <m>f(x)</m> est définie, s'appelle l'<em>intégrale indéfinie</em> de la fonction <m>f(x)</m> et se note <m>\int f(x)\,dx</m>. On voit que l'intégrale indéfinie d'une fonction <m>f(x)</m> est la fonction <m>F(x)</m> la plus générale telle que l'on ait, quels que soient <m>\alpha</m> et <m>\beta</m> dans l'intervalle où <m>f(x)</m> est définie,
+            <md>
+                <!-- Original: equation (1), p. 7 -->
+                <mrow xml:id="ch1-eq-1" number="yes">F(\beta) - F(\alpha) = \int_\alpha^\beta f(x)\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            On voit aussi que, pour les fonctions continues, il y a identité entre les intégrales indéfinies et les fonctions primitives<!-- Original: footnote 1, p. 7 --><fn xml:id="ch1-fn-p7-1">Cela ne serait plus vrai si l'on n'introduisait pas la constante <m>K</m> dans la définition de l'intégrale indéfinie.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: II. — L'intégration des fonctions discontinues. (Section II, p. 7) -->
+    <section xml:id="ch1-section-fonctions-discontinues">
+        <title>L'intégration des fonctions discontinues</title>
+
+        <p>
+            Dans ce qui précède, l'intégrale définie apparaît comme un élément permettant de calculer la fonction primitive; dans la pratique, les fonctions primitives servent, au contraire, au calcul des intégrales définies. Ces intégrales définies, qui sont des limites de sommes dont le nombre des termes augmente indéfiniment tandis que la valeur absolue de ces termes tend vers zéro, se rencontrent dans un grand nombre de questions d'Analyse, de Géométrie et de Mécanique<!-- Original: footnote 2, p. 7 --><fn xml:id="ch1-fn-p7-2">L'application la plus simple de la notion d'intégrale est la quadrature des domaines plans. A cause de cette application, on a fait souvent remonter la notion d'intégrale définie à Archimède et à la quadrature de la parabole. Il est vrai que beaucoup de quadratures ont été effectuées avant l'introduction du Calcul intégral, mais les géomètres n'attachaient aucune importance particulière aux domaines bien spéciaux dont il faut calculer les aires pour avoir des intégrales définies. L'importance de ces domaines n'est apparue qu'après l'introduction de la notion de dérivée.</fn>. Pour le calcul de certaines de ces
+            <!-- page 8 (PDF 22) -->
+            limites de sommes, par exemple pour la définition et le calcul de l'aire comprise entre une courbe et son asymptote, l'intégration des fonctions continues ne suffisait plus; on a été ainsi conduit à s'occuper de l'intégration des fonctions qui sont infinies en certains points ou au voisinage de certains points. D'autre part, pour certaines applications des intégrales définies, par exemple pour le calcul des coefficients de la série trigonométrique représentant une fonction donnée, il semblait y avoir avantage à définir l'intégrale d'une fonction qui, tout en restant finie, est discontinue en certains points. Aussi, dès l'introduction de la notion d'intégrale définie, a-t-on étendu cette notion à certaines fonctions discontinues.
+        </p>
+
+        <p>
+            On a été conduit à la définition qui sera donnée plus loin en posant en principe l'identité, constatée dans le cas des fonctions continues, de l'intégrale indéfinie et de la fonction primitive. Considérons la fonction <m>f(x)</m> qui, pour <m>x \neq 0</m>, est égale à <m>\frac{1}{\sqrt[3]{x}}</m>. Les seules fonctions <em>continues</em> qui admettent, sauf pour <m>x = 0</m>, une dérivée égale à <m>f(x)</m> sont données par la formule <m>K + \frac{3}{2}\sqrt[3]{x^2}</m>; on a dit que <m>F(x) = K + \frac{3}{2}\sqrt[3]{x^2}</m> était l'intégrale indéfinie de <m>f(x)</m>, et la formule <xref ref="ch1-eq-1"/> donnait l'intégrale définie de <m>f(x)</m> dans un intervalle quelconque <m>(\alpha, \beta)</m>.
+        </p>
+
+        <p>
+            Soit encore la fonction <m>f(x)</m> (considérée par Fourier) égale à <m>-1</m> pour <m>x</m> négatif, à <m>+1</m> pour <m>x</m> positif<!-- Original: footnote 1, p. 8 --><fn xml:id="ch1-fn-p8-1">Cette fonction, non définie pour <m>x = 0</m>, admet, comme on sait, un développement trigonométrique; on peut aussi la noter <!-- The radical's bar is printed over the x only, with the exponent 2 outside it; read as the square root of x squared, as printed with a full bar on p. 4, 5 and 8 of the text (the square of the root would not give -1 for x negative). --><m>\frac{+\sqrt{x^2}}{x}</m>.</fn>. Les seules fonctions <em>continues</em> qui admettent <m>f(x)</m> pour dérivée, sauf pour la valeur singulière <m>x = 0</m>, sont les fonctions (considérées par Cauchy) <m>K + \sqrt{x^2}</m>; si l'on considère ces fonctions comme des intégrales indéfinies, on en déduit la valeur de l'intégrale définie de <m>f(x)</m> dans tout intervalle<!-- Original: footnote 2, p. 8 --><fn xml:id="ch1-fn-p8-2">Il est bon d'ajouter que les intégrales définies, que l'on peut ainsi attacher aux deux espèces de fonctions discontinues que l'on vient de considérer, permettent d'exprimer les coefficients du développement trigonométrique des fonctions à l'aide des formules d'Euler et de Fourier qui servent dans le cas des fonctions continues.</fn>.
+        </p>
+
+        <!-- page 9 (PDF 23) -->
+        <p>
+            Cauchy énonce d'une manière très précise la définition dont on vient de voir deux applications. Pour lui, <em>si une fonction <m>f(x)</m> est continue dans un intervalle <m>(a, b)</m>, sauf en un point <m>c</m>, au voisinage duquel <m>f(x)</m> est bornée ou non</em><!-- Original: footnote 1, p. 9 --><fn xml:id="ch1-fn-p9-1">Cauchy ne se préoccupe pas de la valeur de la fonction pour <m>x = c</m>. D'ailleurs, pour lui, si <m>f(x)</m> tend vers une valeur déterminée quand <m>x</m> tend vers <m>c</m>, cette valeur limite est <m>f(c)</m>; s'il n'en est pas ainsi, <m>f(c)</m> est l'une quelconque des valeurs comprises entre la plus petite et la plus grande des limites de <m>f(x)</m>. Dans quelques Mémoires, P. du Bois-Reymond a repris ces conventions.</fn><em>, on peut définir l'intégrale de <m>f(x)</m> dans <m>(a, b)</m> si les deux intégrales</em>
+            <md>
+                <mrow>\int_a^{c-h} f(x)\,dx \quad \text{et} \quad \int_{c+h}^b f(x)\,dx</mrow>
+            </md>
+            <em>tendent vers des limites déterminées quand <m>h</m> tend vers zéro; alors on a par définition</em>
+            <md>
+                <mrow>\int_a^b f(x)\,dx = \lim_{h=0}\left[\int_a^{c-h} f(x)\,dx + \int_{c+h}^b f(x)\,dx\right]</mrow>
+            </md>
+            <!-- The footnote mark (2) and the final period are printed inside the display, after the formula; a display holds no footnote, so the note hangs here, just after it. -->
+            <!-- Original: footnote 2, p. 9 --><fn xml:id="ch1-fn-p9-2">Cauchy s'occupe aussi du cas où le second membre de cette égalité aurait un sens, sans que les deux intégrales qui y figurent aient des limites. Dans ce cas, il appelle ce second membre la <em>valeur principale de l'intégrale</em> <m>\int_a^b f(x)\,dx</m>.</fn>.
+        </p>
+
+        <p>
+            Si dans <m>(a, b)</m> il existe plusieurs points de discontinuité, on partage <m>(a, b)</m> en assez d'intervalles partiels pour que, dans chacun d'eux, il n'existe plus qu'un seul point singulier; on applique à chaque intervalle la définition précédente, si cela est possible; on fait ensuite la somme des nombres ainsi obtenus.
+        </p>
+
+        <p>
+            C'est à ces définitions que se rattachent les critères connus relatifs à l'existence des intégrales des fonctions infinies autour d'un point.
+        </p>
+
+        <p>
+            Pour des recherches relatives à la théorie des fonctions et en particulier pour l'étude des séries trigonométriques, Lejeune-Dirichlet a étendu la notion d'intégrale. Les recherches de Lejeune-Dirichlet, qu'il avait annoncées lui-même, n'ont jamais été publiées; mais, d'après Lipschitz, on peut les résumer comme il suit.
+        </p>
+
+        <p>
+            Soit une fonction <m>f(x)</m> définie dans un intervalle fini <m>(a, b)</m>, dans lequel il faut l'intégrer; soit <m>e</m> l'ensemble des points de
+            <!-- page 10 (PDF 24) -->
+            discontinuité de <m>f(x)</m>. Si <m>e</m> ne contient qu'un nombre fini de points, nous appliquons les définitions de Cauchy.
+        </p>
+
+        <p>
+            D'après Lipschitz, le cas qu'étudie Dirichlet est celui où le dérivé <m>e'</m> de <m>e</m> ne contient qu'un nombre fini de points, comme cela se présente, par exemple, pour la fonction <m>\frac{1}{\sin\frac{1}{x}}</m>, où <m>e'</m> ne contient que <m>x = 0</m>.
+        </p>
+
+        <p>
+            Les points de <m>e'</m> divisent alors <m>(a, b)</m> en un nombre fini d'intervalles partiels, soit <m>(\alpha, \beta)</m> l'un d'eux. Dans <m>(\alpha + h, \beta - k)</m>, il n'y a qu'un nombre fini de points de <m>e</m>. Si dans cet intervalle les définitions de Cauchy ne s'appliquent pas, on dira que la fonction n'a pas d'intégrale dans <m>(a, b)</m>. Si au contraire elles s'appliquent, on considère l'intégrale <m>\int_{\alpha+h}^{\beta-k} f(x)\,dx</m> et l'on fait tendre simultanément <m>h</m> et <m>k</m> vers zéro suivant des lois quelconques. Si l'on n'obtient pas une limite déterminée, <m>f(x)</m> n'a pas d'intégrale dans <m>(a, b)</m>; si au contraire on a une limite déterminée, on pose
+            <md>
+                <mrow>\int_\alpha^\beta f(x)\,dx = \lim_{h=0,\ k=0} \int_{\alpha+h}^{\beta-k} f(x)\,dx.</mrow>
+            </md>
+        </p>
+
+        <p>
+            L'intégrale dans <m>(a, b)</m> est, par définition, la somme des intégrales dans les intervalles <m>(\alpha, \beta)</m>.
+        </p>
+
+        <p>
+            On voit que la définition de Dirichlet repose sur les mêmes principes que celle de Cauchy; la définition générale qui découle de ces principes peut s'énoncer ainsi&#xa0;:
+        </p>
+
+        <!-- Original: no heading; a statement set in italics as its own paragraph. -->
+        <definition xml:id="ch1-definition-integrale">
+            <statement>
+                <p>
+                    Une fonction <m>f(x)</m> a une intégrale dans un intervalle fini <m>(a, b)</m> s'il existe dans <m>(a, b)</m> une fonction continue <m>F(x)</m>, et une seule à une constante additive près, telle que l'on ait
+                    <md>
+                        <!-- Original: equation (1), p. 10, the formula (1) of p. 7 restated with its sides exchanged and printed again with the label (1); PreTeXt numbers that formula 1.1, so the same number is written here by hand. -->
+                        <mrow xml:id="ch1-eq-1-bis">\int_\alpha^\beta f(x)\,dx = F(\beta) - F(\alpha), \tag{1.1}</mrow>
+                    </md>
+                    dans tout intervalle où <m>f(x)</m> est continue. <m>F(x)</m> est l'intégrale indéfinie de <m>f(x)</m> et l'on a
+                    <md>
+                        <mrow>\int_a^b f(x)\,dx = F(b) - F(a).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Pour que cette définition s'applique, il faut d'abord qu'il existe
+            <!-- page 11 (PDF 25) -->
+            une fonction continue <m>F(x)</m> vérifiant la formule <xref ref="ch1-eq-1"/>. Ceci revient, dans les deux cas traités par Cauchy et Dirichlet, à supposer l'existence des limites qui ont servi dans la définition. Nous supposerons cette condition remplie et nous allons chercher comment doivent être distribués les points singuliers de <m>f(x)</m> pour que cette fonction ait une intégrale. Au point de vue qui nous occupe, les points singuliers de <m>f(x)</m> sont ceux qui ne sont intérieurs à aucun intervalle dans lequel <m>f(x)</m> est continue; ce sont donc les points de <m>e</m> et ceux de <m>e'</m>, ces points forment un ensemble que nous désignerons par <m>E</m>. Tout point limite de points de <m>E</m>, par sa définition même, est aussi point de <m>E</m>; <m>E</m> contient donc tous ses points limites. C'est un des ensembles que M. Jordan appelle <em>parfaits</em> et M. Borel <em>relativement parfaits</em>; nous appellerons un tel ensemble un <em>ensemble fermé</em>.
+        </p>
+
+        <p>
+            Pour que la formule <xref ref="ch1-eq-1"/> définisse entièrement <m>F(x)</m>, il faut que, dans tout intervalle, il en existe un autre où <m>f(x)</m> est continue. L'ensemble <m>E</m> doit donc être tel que, dans tout intervalle, s'en trouve un autre qui ne contienne pas de points de <m>E</m>; c'est ce que l'on exprime en disant que <m>E</m> doit être non dense dans tout intervalle<!-- Original: footnote 1, p. 11 --><fn xml:id="ch1-fn-p11-1">P. du Bois-Reymond, auquel est due la distinction des deux classes remarquables d'ensembles, que nous appelons <em>ensembles denses</em> dans tout intervalle d'une part et <em>ensembles non denses</em> dans tout intervalle d'autre part, appelle les premiers <em>systèmes pantachiques</em> ou <em>pantachies</em> et les seconds <em>systèmes apantachiques</em> ou <em>apantachies</em>. C'est aussi du Bois-Reymond qui a donné le procédé général de formation des ensembles fermés et des apantachies, procédé qui consiste à enlever d'un intervalle des intervalles en nombre fini ou dénombrable convenablement choisis. Au sujet des ensembles fermés et des ensembles non denses, <em>voir</em> Borel, <pubtitle>Leçons sur la théorie des fonctions</pubtitle>, Chapitre III.</fn>.
+        </p>
+
+        <p>
+            Cette propriété de <m>E</m> n'est nullement suffisante; pour énoncer la propriété nécessaire et suffisante que doit vérifier <m>E</m>, il faut avoir recours aux propriétés des ensembles dérivés.
+        </p>
+
+        <p>
+            L'ensemble fermé <m>E</m> a des dérivés successifs <m>E'</m>, <m>E''</m>, <m>\dots</m>, <m>E^\omega</m>, <m>\dots</m>; on sait que, si l'un des dérivés est nul, <m>E</m> est dit <em>réductible</em>, c'est un ensemble dénombrable; sinon l'un des dérivés est parfait, <m>E</m> et tous ses dérivés ont la puissance du continu<!-- Original: footnote 2, p. 11 --><fn xml:id="ch1-fn-p11-2"><em>Voir</em> la <xref ref="note" text="custom">Note</xref> placée à la fin du Volume.</fn>.
+        </p>
+
+        <p>
+            Ce sont ces propriétés qui vont nous servir. Supposons qu'il existe une fonction <m>F(x)</m> satisfaisant à l'égalité <xref ref="ch1-eq-1"/> dans tous les
+            <!-- page 12 (PDF 26) -->
+            intervalles où <m>f(x)</m> est continue et recherchons si <m>F(x)</m> est bien déterminée; lorsqu'il en sera ainsi, l'égalité <xref ref="ch1-eq-1"/> servira de définition à l'intégrale.
+        </p>
+
+        <p>
+            Nous nous appuierons sur cette remarque évidente&#xa0;: si l'intégrale <m>\int_\alpha^\beta f(x)\,dx</m>, qui figure au premier membre de <xref ref="ch1-eq-1"/>, a un sens dans tous les intervalles qui ne contiennent aucun des points <m>x_1</m>, <m>x_2</m>, <m>\dots</m>, <m>x_n</m>, en nombre fini, les différentes fonctions continues <m>F(x)</m> satisfaisant toujours à l'égalité <xref ref="ch1-eq-1"/> ne peuvent différer que par une constante.
+        </p>
+
+        <p>
+            Si <m>E</m> ne contient qu'un nombre fini de points, <m>F(x)</m> est donc bien déterminée, d'où la définition de Cauchy.
+        </p>
+
+        <p>
+            Le premier membre de <xref ref="ch1-eq-1"/> a maintenant un sens dans tout intervalle ne contenant pas de points de <m>E'</m>; donc, si <m>E'</m> n'a qu'un nombre fini de points, <m>F(x)</m> est bien déterminée, d'où la définition de Dirichlet-Lipschitz.
+        </p>
+
+        <p>
+            On passe de là au cas où <m>E''</m>, <m>E'''</m>, <m>\dots</m>, <m>E^n</m> ne contient qu'un nombre fini de points.
+        </p>
+
+        <p>
+            Dans tout intervalle où <m>E^\omega</m> n'a pas de points, <m>F(x)</m> est donc bien déterminée<!-- Original: footnote 1, p. 12 --><fn xml:id="ch1-fn-p12-1">Car, dans un tel intervalle, l'un des <m>E^n</m> n'a qu'un nombre fini de points.</fn> et, par suite, le premier membre de <xref ref="ch1-eq-1"/> a un sens dans un tel intervalle; de là on conclut que <m>F(x)</m> est bien déterminée quand <m>E^\omega</m> n'a qu'un nombre fini de points. On passe ensuite au cas où <m>E^{\omega+1}</m>, <m>E^{\omega+2}</m>, <m>\dots</m> n'a qu'un nombre fini de points; puis au cas où c'est <m>E^{2\omega}</m> qui jouit de cette propriété, et ainsi de suite.
+        </p>
+
+        <p>
+            Nous voyons ainsi que, si <m>E</m> est réductible, <m>F(x)</m> est bien déterminée, de sorte que notre définition s'applique; il existe alors une intégrale que l'on obtient par l'application répétée de la méthode de Cauchy-Dirichlet.
+        </p>
+
+        <p>
+            Pour avoir des exemples de fonctions auxquelles s'applique cette méthode, il suffit de prendre un ensemble réductible <m>E</m>, de ranger ses points en suite simplement infinie, <m>x_1</m>, <m>x_2</m>, <m>\dots</m>, et de former la série
+            <md>
+                <mrow>f(x) = \sin\frac{1}{x - x_1} + \frac{1}{2}\sin\frac{1}{x - x_2} + \dots + \frac{1}{2^p}\sin\frac{1}{x - x_{p+1}} + \dots</mrow>
+            </md>
+            <!-- The footnote mark (2) and the final period are printed inside the display, after the formula; a display holds no footnote, so the note hangs here, just after it. -->
+            <!-- Original: footnote 2, p. 12, continued on p. 13 (two paragraphs in the original, joined, since a footnote holds no paragraphs) --><fn xml:id="ch1-fn-p12-2">D'après les propriétés des séries uniformément convergentes, <m>f(x)</m> a tous <!-- page 13 (PDF 27): the footnote continues --> les points de <m>E</m> pour points de discontinuité. On verra facilement que la série précédente est intégrable terme à terme. Pour des exemples d'ensembles réductibles, <em>voir</em> la <xref ref="note" text="custom">Note</xref>.</fn>.
+        </p>
+
+        <!-- page 13 (PDF 27) -->
+        <p>
+            Supposons maintenant que l'ensemble <m>E</m> des points singuliers de <m>f(x)</m> ne soit pas réductible. Nous allons voir que, s'il existe une fonction <m>F(x)</m> satisfaisant à la condition <xref ref="ch1-eq-1"/> dans tout intervalle où <m>f(x)</m> est continue, il en existe une infinité.
+        </p>
+
+        <p>
+            Soit <m>E^\alpha</m> celui des dérivés de <m>E</m> qui est parfait; <m>E^\alpha</m> s'obtient en enlevant de l'intervalle considéré <m>(a, b)</m> les points <em>intérieurs</em> à des intervalles <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, qui forment une suite dénombrable si <m>E</m> est non dense dans tout intervalle, ce qui est le seul cas qui nous intéresse<!-- Original: footnote 1, p. 13 --><fn xml:id="ch1-fn-p13-1">Car si <m>E</m> est dense dans un intervalle, <m>F(x)</m> est certainement indéterminée.</fn>.
+        </p>
+
+        <p xml:id="ch1-p-fonction-phi">
+            Définissons une fonction <m>\varphi(x)</m> par la condition d'être nulle pour <m>x = a</m>, égale à <m>1</m> pour <m>x = b</m>. En tous les points de <m>\delta_1</m>, <m>\varphi(x) = \frac{1}{2}</m>. En tous les points de <m>\delta_2</m>, <m>\varphi(x) = \frac{1}{4}</m>, si <m>\delta_2</m> est entre <m>a</m> et <m>\delta_1</m>; et <m>\varphi(x) = \frac{3}{4}</m>, si <m>\delta_2</m> est entre <m>\delta_1</m> et <m>b</m>. D'une façon générale, ayant attribué à <m>\varphi(x)</m>, dans <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_{n-1}</m>, les valeurs <m>\Delta_1</m>, <m>\Delta_2</m>, <m>\dots</m>, <m>\Delta_{n-1}</m>, on attribue à <m>\varphi(x)</m>, dans <m>\delta_n</m>, la valeur <m>\frac{\Delta_i + \Delta_j}{2}</m>, <m>i</m> et <m>j</m> étant les indices des deux intervalles <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_{n-1}</m> qui comprennent <m>\delta_n</m>.
+        </p>
+
+        <p>
+            Tout point de <m>E^\alpha</m> est limite de points de certains intervalles <m>\delta_n</m>; il est facile de voir que si des points de <m>\delta_{\alpha_1}</m>, <m>\delta_{\alpha_2}</m>, <m>\dots</m> tendent vers <m>x</m>, <m>\Delta_{\alpha_1}</m>, <m>\Delta_{\alpha_2}</m>, <m>\dots</m> tendent vers une limite déterminée; on prend cette limite pour valeur de <m>\varphi(x)</m>. <m>\varphi(x)</m> est ainsi partout déterminée, c'est une fonction continue non constante dans <m>(a, b)</m> et, cependant, constante dans tout intervalle ne contenant pas de points de <m>E</m>. De sorte que, s'il existe une fonction <m>F(x)</m> satisfaisant à l'égalité <xref ref="ch1-eq-1"/>, dans tout intervalle où il n'y a pas de points de <m>E</m>, <m>F(x) + \varphi(x)</m> satisfait aussi à cette condition.
+        </p>
+
+        <p>
+            Maintenant, si l'on remarque que <m>E</m> et <m>e</m> sont réductibles en même temps<!-- Original: footnote 2, p. 13 --><fn xml:id="ch1-fn-p13-2">Il faut bien remarquer que <m>e</m> peut être dénombrable sans que <m>E</m> le soit, <m>e</m> est alors un ensemble dénombrable non réductible; c'est le cas de l'ensemble des nombres rationnels.</fn>, on voit que, <em>pour que la définition adoptée
+            <!-- page 14 (PDF 28) -->
+            s'applique, il faut et il suffit que l'ensemble des points de discontinuité de la fonction à intégrer <m>f(x)</m> soit réductible et qu'il existe une fonction continue <m>F(x)</m> vérifiant <xref ref="ch1-eq-1"/> dans les intervalles où <m>f(x)</m> est continue</em>.
+        </p>
+    </section>
 </chapter>
