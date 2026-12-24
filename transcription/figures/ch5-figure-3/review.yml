@@ -1,0 +1,9 @@
+figure: ch5-figure-3
+findings:
+  - kind: place
+    severity: minor
+    where: "the curve C at its lowest point P, about x = 210 to 235"
+    scan_shows: "The curve comes down from A and passes through its bottom at P in one smooth, even bend, resting on A'B' there, then climbs into the first hump."
+    redraw_shows: "The spline makes P a sharp local minimum: just at P the curve has a small dimple or kink (a short dip, then a slight flattening near x = 230 to 240) before it climbs. It still touches A'B' at P, so the meaning is unchanged, but the bend is less smooth than in the scan."
+    confidence: medium
+summary: "Faithful redraw: the axes, the dotted ordinates at a and b, the chord AB, the line A'B' touching C at P and at both later dips, and all labels match the scan in place and topology. The only flaw is a small kink in the curve at P."

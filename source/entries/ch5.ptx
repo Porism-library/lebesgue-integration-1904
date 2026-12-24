@@ -226,8 +226,69 @@
         <!-- Original: Fig. 2., p. 70 (PDF 84); no caption beyond the label. -->
         <figure xml:id="ch5-figure-2">
             <caption/>
-            <image source="ch5-figure-2" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-2.pdf, which stays beside it. -->
                 <description><p>Axes O x et O y. Une courbe C va du point A, d'abscisse a, au point B, d'abscisse b, en passant au-dessus de la corde AB. Une droite A'B', parallèle à AB et plus haute, coupe la courbe; l'arc PQ de la courbe est au-dessus de A'B', P étant sur A'B'.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch5-figure-2-diagram">
+                    <diagram dimensions="(608,538)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,608,538)">
+                        <definition>A=(171,189.8)</definition>
+                        <definition>B=(516,304)</definition>
+                        <definition>Ap=(214,287.2)</definition>
+                        <definition>Bp=(536,393.2)</definition>
+                        <definition>P=(403.5,349.7)</definition>
+                        <definition>Q=(452,365.6)</definition>
+
+                        <line at="x-axis" endpoints="((62,78.3),(566,71.9))" thickness="2"/>
+                        <line at="y-axis" endpoints="((96.8,32),(102.9,523))" thickness="2"/>
+
+                        <line at="ordinate-a" endpoints="(A,(169.5,77.4))" thickness="2" dash="6 4"/>
+                        <line at="ordinate-b" endpoints="(B,(515,72.5))" thickness="2" dash="3 7"/>
+
+                        <line at="chord-AB" endpoints="(A,B)" thickness="2"/>
+                        <line at="line-ApBp" endpoints="(Ap,Bp)" thickness="2"/>
+
+                        <spline at="curve-C" stroke="black" thickness="3.5"
+                          points="(A,(181,186.3),(193,185),(205,191),(217,207),(230,228.8),(245,259),(260,285),(272,304),(285,318),(300,329.5),(320,334),(340,331),(355,328),(370,326.5),(385,330.5),(395,338),P,(413,364.5),(431,373),Q,(470,352.2),(490,334.8),(508,316),B)"/>
+
+                        <label at="label-O" anchor="(82,62)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="label-x" anchor="(558,58)" alignment="c"><m>x</m></label>
+                        <label at="label-y" anchor="(83,491)" alignment="c"><m>y</m></label>
+                        <label at="label-a" anchor="(170,59)" alignment="c"><m>a</m></label>
+                        <label at="label-b" anchor="(512,58)" alignment="c"><m>b</m></label>
+                        <label at="label-A" anchor="(155,197)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="label-B" anchor="(535,315)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="label-Ap" anchor="(196,297)" alignment="c"><m>\mathrm{A}'</m></label>
+                        <label at="label-Bp" anchor="(558,412)" alignment="c"><m>\mathrm{B}'</m></label>
+                        <label at="label-C" anchor="(262,255)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="label-P" anchor="(408,335)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="label-Q" anchor="(453,340)" alignment="c"><m>\mathrm{Q}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O x and O y. A curve C runs from the point A, of abscissa a, to the point B, of abscissa b, passing above the chord A B. A line A prime B prime, parallel to A B and higher, cuts the curve; the arc P Q of the curve lies above A prime B prime, with P on A prime B prime.">
+                          <annotation ref="x-axis" text="The x axis, through O, labelled x at its right end."/>
+                          <annotation ref="y-axis" text="The y axis, through O, labelled y at its top."/>
+                          <annotation ref="ordinate-a" text="A broken vertical line from A down to the x axis at a."/>
+                          <annotation ref="ordinate-b" text="A dotted vertical line from B down to the x axis at b."/>
+                          <annotation ref="chord-AB" text="The chord A B joining the ends of the curve C."/>
+                          <annotation ref="line-ApBp" text="The line A prime B prime, parallel to A B and higher, cutting the curve C several times, among them at P and Q."/>
+                          <annotation ref="curve-C" text="The curve C representing f of x, from A to B. It dips a little below A B just after A, crosses the chord, rises steeply past the label C, crosses A prime B prime, runs along it with a small wave, comes back up through it at P, forms the arc P Q above it, and descends through Q to B."/>
+                          <annotation ref="label-O" text="O, the origin."/>
+                          <annotation ref="label-x" text="x."/>
+                          <annotation ref="label-y" text="y."/>
+                          <annotation ref="label-a" text="a, the abscissa of A."/>
+                          <annotation ref="label-b" text="b, the abscissa of B."/>
+                          <annotation ref="label-A" text="A, the left end of the curve."/>
+                          <annotation ref="label-B" text="B, the right end of the curve."/>
+                          <annotation ref="label-Ap" text="A prime, the left end of the parallel line."/>
+                          <annotation ref="label-Bp" text="B prime, the right end of the parallel line."/>
+                          <annotation ref="label-C" text="C, the curve."/>
+                          <annotation ref="label-P" text="P, where the curve rises through A prime B prime."/>
+                          <annotation ref="label-Q" text="Q, where the curve comes back down through A prime B prime."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -242,8 +303,64 @@
         <!-- Original: Fig. 3., p. 71 (PDF 85); no caption beyond the label. -->
         <figure xml:id="ch5-figure-3">
             <caption/>
-            <image source="ch5-figure-3" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch5-figure-3.pdf, which stays beside it. -->
                 <description><p>Axes O x et O y. Une courbe C va du point A, d'abscisse a, au point B, d'abscisse b, en restant au-dessous de la corde AB. Une droite A'B', parallèle à AB et plus basse, touche la courbe au point P.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="ch5-figure-3-diagram">
+                    <diagram dimensions="(625,517)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,625,517)">
+                        <definition>A=(129.5,235)</definition>
+                        <definition>B=(509.5,352)</definition>
+                        <definition>P=(220,176.5)</definition>
+
+                        <line at="x-axis" endpoints="((38,79),(556,81.5))" thickness="2"/>
+                        <line at="y-axis" endpoints="((73.2,33),(68.2,494))" thickness="2"/>
+
+                        <line at="ordinate-a" endpoints="((131,80),A)" thickness="2" dash="2.5 6.5"/>
+                        <line at="ordinate-b" endpoints="((510.5,81.5),B)" thickness="2" dash="2.5 6.5"/>
+
+                        <line at="chord-AB" endpoints="(A,B)" thickness="1.5"/>
+                        <line at="line-AprimeBprime" endpoints="((161,157.6),(479,256))" thickness="1.5"/>
+
+                        <spline at="curve-C" stroke="black" thickness="3"
+                          points="(A,(150,210.8),(180,188.2),P,(240,188.5),(260,212.2),(275,220),(290,214.2),(307,203.5),(330,218.8),(350,244.2),(370,257.5),(390,243),(408,234),(430,246.5),(460,276.5),(490,315.5),B)"/>
+
+                        <label at="label-O" anchor="(55,60)" alignment="c"><m>\mathrm{O}</m></label>
+                        <label at="label-x" anchor="(548,63)" alignment="c"><m>x</m></label>
+                        <label at="label-y" anchor="(55,480)" alignment="c"><m>y</m></label>
+                        <label at="label-a" anchor="(128,60)" alignment="c"><m>a</m></label>
+                        <label at="label-b" anchor="(507,60)" alignment="c"><m>b</m></label>
+                        <label at="label-A" anchor="(118,253)" alignment="c"><m>\mathrm{A}</m></label>
+                        <label at="label-B" anchor="(530,360)" alignment="c"><m>\mathrm{B}</m></label>
+                        <label at="label-C" anchor="(453,296)" alignment="c"><m>\mathrm{C}</m></label>
+                        <label at="label-P" anchor="(238,160)" alignment="c"><m>\mathrm{P}</m></label>
+                        <label at="label-Aprime" anchor="(168,140)" alignment="c"><m>\mathrm{A}'</m></label>
+                        <label at="label-Bprime" anchor="(484,240)" alignment="c"><m>\mathrm{B}'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Axes O x and O y. A curve C runs from the point A, of abscissa a, to the point B, of abscissa b, staying below the chord A B. A line A prime B prime, parallel to A B and lower, touches the curve at the point P.">
+                          <annotation ref="x-axis" text="The x axis, with origin O at the left."/>
+                          <annotation ref="y-axis" text="The y axis, rising from O."/>
+                          <annotation ref="ordinate-a" text="A dotted ordinate from a on the x axis up to A."/>
+                          <annotation ref="ordinate-b" text="A dotted ordinate from b on the x axis up to B."/>
+                          <annotation ref="chord-AB" text="The chord A B joining the ends of the curve."/>
+                          <annotation ref="line-AprimeBprime" text="The line A prime B prime, parallel to A B and below it, the last position of A B moved downward that still meets C; it touches C at P and again at two other low points of the curve."/>
+                          <annotation ref="curve-C" text="The curve C, from A down to its lowest point near P, then waving up and down with two humps, touching A prime B prime at each dip, and rising steeply to B; it lies wholly below the chord A B."/>
+                          <annotation ref="label-O" text="O, the origin."/>
+                          <annotation ref="label-x" text="x, the x axis."/>
+                          <annotation ref="label-y" text="y, the y axis."/>
+                          <annotation ref="label-a" text="a, the abscissa of A."/>
+                          <annotation ref="label-b" text="b, the abscissa of B."/>
+                          <annotation ref="label-A" text="A, the left end of the curve."/>
+                          <annotation ref="label-B" text="B, the right end of the curve."/>
+                          <annotation ref="label-C" text="C, the curve."/>
+                          <annotation ref="label-P" text="P, where A prime B prime touches the curve."/>
+                          <annotation ref="label-Aprime" text="A prime, the left end of the lower line."/>
+                          <annotation ref="label-Bprime" text="B prime, the right end of the lower line."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

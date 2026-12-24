@@ -1,0 +1,77 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 3
+settled: 3
+figures:
+  ch1-figure-1:
+    entry: ch1
+    original: Fig. 1., p. 2 (PDF 16); no caption beyond the label. The page prints the figure in the middle of the preceding sentence, between "représentant la fonction" and "donnée f(x)"; a figure cannot stand inside a paragraph, so it follows the paragraph.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.23.2322+g6e1331f
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.65
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: label
+          where: label L_i on the arrow L_i, near (386, 256)
+          what: "scan shows: The dashed arrow L_i stops at about y = 265, picks up again at about y = 230, and leaves a gap where L_i is printed. The L sits just left of the line and the subscript i sits in the gap, so both are clear. redraw shows: arrow-L runs straight through the label. The subscript i lands on the dashed line and is hidden by it, so the label reads as a bare 'L' with a mark on the line."
+        - job: 1
+          round: 1
+          kind: label
+          where: label l_i on the arrow l_i, near (290, 240)
+          what: "scan shows: The dashed arrow l_i stops at about y = 265, starts again at about y = 210, and leaves a clean gap where l_i is printed. redraw shows: arrow-l is drawn through the label, so the dashed line strikes through the l of l_i and makes it hard to read. The arrow should be split around the label, or the label given a white background, to match the scan's gap."
+    match:
+      scan_ink_matched: 0.901
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: "I found nothing to fix. Checked against the scan: the axes, the curve Gamma (maximum on the strip's top, minimum on the lower dotted horizontal), the segments aA, bB and cC, the dotted strip, the three dashed arrows with their arrowheads and the gaps where the labels sit, the small speck above the L_i arrowhead, and all labels (O, a, b, c, x, y, A, B, C, Gamma, l_i, L_i, delta_i) are in the right place, cross where the scan's do, and are drawn in the right style. The annotations agree with the r"
+  ch5-figure-2:
+    entry: ch5
+    original: Fig. 2., p. 70 (PDF 84); no caption beyond the label.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.23.2322+g6e1331f
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.82
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.919
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful in geometry, topology and labels. The curve dips under A B after A, crosses it, and crosses A'B' near x = 270 and x = 345, with P and Q at the right crossings. The only differences are that the two ordinates have different dash patterns, and are described differently in the annotations, where the scan prints one style, and that a probable ink blemish below the curve near A is left out.
+  ch5-figure-3:
+    entry: ch5
+    original: Fig. 3., p. 71 (PDF 85); no caption beyond the label.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.23.2322+g6e1331f
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.75
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.93
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "Faithful redraw: the axes, the dotted ordinates at a and b, the chord AB, the line A'B' touching C at P and at both later dips, and all labels match the scan in place and topology. The only flaw is a small kink in the curve at P."

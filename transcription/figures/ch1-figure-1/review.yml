@@ -1,0 +1,3 @@
+figure: ch1-figure-1
+findings: []
+summary: "I found nothing to fix. Checked against the scan: the axes, the curve Gamma (maximum on the strip's top, minimum on the lower dotted horizontal), the segments aA, bB and cC, the dotted strip, the three dashed arrows with their arrowheads and the gaps where the labels sit, the small speck above the L_i arrowhead, and all labels (O, a, b, c, x, y, A, B, C, Gamma, l_i, L_i, delta_i) are in the right place, cross where the scan's do, and are drawn in the right style. The annotations agree with the redraw and with the text."
