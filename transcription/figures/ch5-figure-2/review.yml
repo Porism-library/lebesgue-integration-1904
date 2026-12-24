@@ -1,0 +1,21 @@
+figure: ch5-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "the two vertical ordinates, from A to a (x = 170) and from B to b (x = 515)"
+    scan_shows: "Both ordinates are printed in the same style: short dashes, about 3-5 units long, every 10 units or so. The dashes under A are perhaps a little longer, but the two lines clearly belong together."
+    redraw_shows: "Two different styles: the line under A is dash=\"6 4\" (long, close dashes, reads as a dense broken line), and the line under B is dash=\"3 7\" (dots). Side by side, the line under A looks visibly heavier and more solid than in the scan. Both should share one short-dash pattern, about \"3 7\" or \"4 6\"."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotations ordinate-a and ordinate-b"
+    scan_shows: "Both ordinates are the same kind of short-dashed line."
+    redraw_shows: "The annotations call the line under A 'a broken vertical line' and the line under B 'a dotted vertical line', so a screen reader hears a difference the printed figure does not have. Describe both the same way, for example 'a dotted vertical line'."
+    confidence: medium
+  - kind: missing
+    severity: minor
+    where: "just below curve C near its lowest point after A, about (194, 181)"
+    scan_shows: "A small round dot of ink touching the underside of the curve, just below where it dips under A B. Neither the text nor the description names a point here, so it is most likely a printing blemish, but it is clearly drawn and attached to the curve."
+    redraw_shows: "No dot. (Leaving it out is probably right. This entry records that the redraw drops it, in case it was meant as a point.)"
+    confidence: low
+summary: "The redraw is faithful in geometry, topology and labels. The curve dips under A B after A, crosses it, and crosses A'B' near x = 270 and x = 345, with P and Q at the right crossings. The only differences are that the two ordinates have different dash patterns, and are described differently in the annotations, where the scan prints one style, and that a probable ink blemish below the curve near A is left out."
