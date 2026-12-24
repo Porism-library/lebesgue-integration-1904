@@ -15,12 +15,14 @@
         <title>Leçons sur l'intégration et la recherche des fonctions primitives</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Henri Lebesgue</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Préface, printed pages [v]-vii -->
             <xi:include href="entries/preface.ptx"/>
             <!-- index: Index, made by PreTeXt -->
