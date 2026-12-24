@@ -68,7 +68,7 @@
                 <!-- The relation sign is faint (PDF 53): an angle with a double bar under it, read as ≦. -->
                 <mrow>\alpha_j \leqq A_i + 2l\lambda_j,</mrow>
             </md>
-            et cela suffit<!-- Original: footnote 1, p. 39 --><fn>Comparez avec le raisonnement de la page 23<!-- XREF: page 23 (PDF 37), the argument of Chapter II (ch2), paragraph ch2-p-comparons -->.</fn> pour démontrer que <m>\alpha_j</m> et <m>A_i</m> tendent vers une même limite <m>\mathcal{A}</m>.
+            et cela suffit<!-- Original: footnote 1, p. 39 --><fn>Comparez avec le raisonnement de la <xref ref="ch2-p-comparons" text="custom">page 23</xref>.</fn> pour démontrer que <m>\alpha_j</m> et <m>A_i</m> tendent vers une même limite <m>\mathcal{A}</m>.
         </p>
 
         <p>
@@ -143,7 +143,7 @@
         </p>
 
         <p>
-            Les groupes intégrables nous fournissent un premier exemple d'ensembles mesurables J linéairement. En particulier, l'ensemble <m>Z</m> (p. 26)<!-- XREF: page 26 (PDF 40), the set Z of Chapter II (ch2), paragraph ch2-p-ensemble-z --> est d'étendue extérieure nulle. Il en sera de même, <em>a fortiori</em>, de tout ensemble formé à l'aide des points de <m>Z</m>; tous ces ensembles sont donc mesurables J et d'étendue nulle. Comme <m>Z</m> a la puissance du continu, il est possible d'établir une correspondance bi-univoque entre les points de <m>Z</m> et ceux d'un intervalle, de sorte qu'à tout ensemble de points de cet intervalle correspond un ensemble de points de <m>Z</m>; donc l'ensemble des ensembles mesurables J a une puissance au moins égale à celle de
+            Les groupes intégrables nous fournissent un premier exemple d'ensembles mesurables J linéairement. En particulier, l'ensemble <m>Z</m> (<xref ref="ch2-p-ensemble-z" text="custom">p. 26</xref>) est d'étendue extérieure nulle. Il en sera de même, <em>a fortiori</em>, de tout ensemble formé à l'aide des points de <m>Z</m>; tous ces ensembles sont donc mesurables J et d'étendue nulle. Comme <m>Z</m> a la puissance du continu, il est possible d'établir une correspondance bi-univoque entre les points de <m>Z</m> et ceux d'un intervalle, de sorte qu'à tout ensemble de points de cet intervalle correspond un ensemble de points de <m>Z</m>; donc l'ensemble des ensembles mesurables J a une puissance au moins égale à celle de
             <!-- page 42 (PDF 56) -->
             l'ensemble des ensembles de points et, comme il ne peut évidemment avoir une puissance supérieure, il a exactement cette puissance<!-- Original: footnote 1, p. 42 --><fn>Il est fait usage ici d'un théorème très important sur la comparaison des puissances dont on trouvera dans la Note I des <pubtitle>Leçons sur la théorie des fonctions</pubtitle> de M. Borel une démonstration due à M. Bernstein. Ce théorème est souvent utile; on peut l'énoncer ainsi&#xa0;: <!-- The original sets this statement in italics as a paragraph of its own inside the footnote; a footnote holds no block. --><em>Si un ensemble <m>E</m> contient un ensemble <m>E_1</m> et est contenu dans un ensemble <m>E_2</m>, <m>E_1</m> et <m>E_2</m> ayant même puissance, <m>E</m>, <m>E_1</m>, <m>E_2</m> ont même puissance.</em></fn>.
         </p>
@@ -205,7 +205,7 @@
             <md>
                 <mrow>t = \frac{a_1}{3} + \frac{a_2}{3^2} + \dots + \frac{a_n}{3^n} + \dots,</mrow>
             </md>
-            où les <m>a_i</m> sont égaux à <m>0</m> ou <m>2</m>. Alors <m>t</m> fait partie de l'ensemble <m>Z</m> de la page 26<!-- XREF: page 26 (PDF 40), the set Z of Chapter II (ch2), paragraph ch2-p-ensemble-z -->.
+            où les <m>a_i</m> sont égaux à <m>0</m> ou <m>2</m>. Alors <m>t</m> fait partie de l'ensemble <m>Z</m> de la <xref ref="ch2-p-ensemble-z" text="custom">page 26</xref>.
         </p>
 
         <p>
@@ -240,7 +240,7 @@
         <title>Définition de l'intégrale</title>
 
         <p>
-            Soit une fonction <m>f(x)</m> continue positive, définie dans un intervalle positif <m>(a, b)</m>, et le domaine <m>abBA</m> que nous lui avons attaché (<em>fig.</em> 1, p. 2)<!-- XREF: page 2 (PDF 16), Fig. 1 of Chapter I (ch1) -->. Cherchons si ce domaine est quarrable. Pour cela, divisons <m>(a, b)</m> en intervalles partiels <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_p</m>. Le plus grand rectangle, de base <m>\delta_i</m> et dont tous les points font partie du domaine <m>abBA</m>, a pour hauteur la limite inférieure <m>l_i</m> de <m>f</m> dans <m>\delta_i</m>. Le plus petit rectangle, de base <m>\delta_i</m> et qui contient tous les points du domaine qui se projettent sur <m>\delta_i</m>, a pour hauteur la limite supérieure <m>L_i</m> de <m>f</m> dans <m>\delta_i</m>.
+            Soit une fonction <m>f(x)</m> continue positive, définie dans un intervalle positif <m>(a, b)</m>, et le domaine <m>abBA</m> que nous lui avons attaché (<em>fig.</em> <xref ref="ch1-figure-1" text="custom">1</xref>, p. 2). Cherchons si ce domaine est quarrable. Pour cela, divisons <m>(a, b)</m> en intervalles partiels <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_p</m>. Le plus grand rectangle, de base <m>\delta_i</m> et dont tous les points font partie du domaine <m>abBA</m>, a pour hauteur la limite inférieure <m>l_i</m> de <m>f</m> dans <m>\delta_i</m>. Le plus petit rectangle, de base <m>\delta_i</m> et qui contient tous les points du domaine qui se projettent sur <m>\delta_i</m>, a pour hauteur la limite supérieure <m>L_i</m> de <m>f</m> dans <m>\delta_i</m>.
         </p>
 
         <p>
