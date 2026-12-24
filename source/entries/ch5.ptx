@@ -32,7 +32,7 @@
                 <!-- The footnote mark (1) is printed inside the display, after the formula; a display holds no footnote, so the note hangs just after it. -->
                 <mrow>f(x) = \sum\frac{(nx)}{n^2}</mrow>
             </md>
-            <!-- Original: footnote 1, p. 65 --><fn><em>Voir</em> p. 15<!-- XREF: page 15 (PDF 29), the excess (x) and Riemann's function f(x) = Σ(nx)/n², ch2-section-proprietes-fonctions -->. L'intégrale indéfinie s'obtient en intégrant terme à terme.</fn>.
+            <!-- Original: footnote 1, p. 65 --><fn><em>Voir</em> <xref ref="ch2-section-proprietes-fonctions" text="custom">p. 15</xref>. L'intégrale indéfinie s'obtient en intégrant terme à terme.</fn>.
         </p>
 
         <p>

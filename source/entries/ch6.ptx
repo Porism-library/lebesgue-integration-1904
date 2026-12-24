@@ -165,7 +165,7 @@
         </p>
 
         <p>
-            Lorsque nous saurons mettre une fonction sous la forme d'une série de fonctions dérivées toutes de même signe, nous aurons un procédé régulier de calcul permettant de reconnaître si <m>f</m> est une dérivée exacte, puisque la fonction primitive de <m>f</m> ne peut être autre que la somme des fonctions primitives des termes de la série donnée (<em>comparez</em> p. 82<!-- XREF: page 82 (PDF 96), the regular procedure for recognizing whether an integrable f is an exact derivative, in ch5-section-recherche-fonction -->).
+            Lorsque nous saurons mettre une fonction sous la forme d'une série de fonctions dérivées toutes de même signe, nous aurons un procédé régulier de calcul permettant de reconnaître si <m>f</m> est une dérivée exacte, puisque la fonction primitive de <m>f</m> ne peut être autre que la somme des fonctions primitives des termes de la série donnée (<em>comparez</em> <xref ref="ch5-section-recherche-fonction" text="custom">p. 82</xref>).
         </p>
 
         <p>
@@ -307,7 +307,7 @@
         </p>
 
         <p>
-            Soit <m>E</m> un ensemble parfait non dense qui ne soit pas un groupe intégrable, page 43<!-- XREF: page 43 (PDF 57), the definition of a groupe intégrable, in ch3-section-mesure-ensembles -->. Soit <m>(a, b)</m> un intervalle contigu à <m>E</m>, considérons la fonction
+            Soit <m>E</m> un ensemble parfait non dense qui ne soit pas un groupe intégrable, <xref ref="ch3-section-mesure-ensembles" text="custom">page 43</xref>. Soit <m>(a, b)</m> un intervalle contigu à <m>E</m>, considérons la fonction
             <md>
                 <mrow>\varphi(x, a) = (x - a)^2\sin\frac{1}{x - a};</mrow>
             </md>
@@ -351,7 +351,7 @@
         <definition xml:id="ch6-definition-sommable">
             <statement>
                 <p>
-                    Une fonction bornée <m>f(x)</m> est dite <term>sommable</term>, s'il existe une fonction à nombres dérivés bornés <m>F(x)</m> telle que <m>F(x)</m> admette <m>f(x)</m> pour dérivée, sauf pour un ensemble de valeurs de <m>x</m> de mesure nulle. L'intégrale dans <m>(a, b)</m> est alors, par définition, <m>F(b) - F(a)</m><!-- Original: footnote 2, p. 94; two paragraphs in the original, one here, since a footnote holds no paragraphs. --><fn><em>Comparez</em> avec la page 83<!-- XREF: page 83 (PDF 97), Volterra's problem and the points where F'(x) = f(x) is required, in ch5-section-integration-riemannienne -->, où, dès que <m>f</m> est donnée, on sait en quels points on n'a pas nécessairement <m>F'(x) = f(x)</m>; ici, au contraire, on ne le sait pas. Les différentes fonctions <m>F(x)</m> correspondant à une même fonction <m>f(x)</m> ne diffèrent que par une constante additive.</fn>.
+                    Une fonction bornée <m>f(x)</m> est dite <term>sommable</term>, s'il existe une fonction à nombres dérivés bornés <m>F(x)</m> telle que <m>F(x)</m> admette <m>f(x)</m> pour dérivée, sauf pour un ensemble de valeurs de <m>x</m> de mesure nulle. L'intégrale dans <m>(a, b)</m> est alors, par définition, <m>F(b) - F(a)</m><!-- Original: footnote 2, p. 94; two paragraphs in the original, one here, since a footnote holds no paragraphs. --><fn><em>Comparez</em> avec la <xref ref="ch5-section-integration-riemannienne" text="custom">page 83</xref>, où, dès que <m>f</m> est donnée, on sait en quels points on n'a pas nécessairement <m>F'(x) = f(x)</m>; ici, au contraire, on ne le sait pas. Les différentes fonctions <m>F(x)</m> correspondant à une même fonction <m>f(x)</m> ne diffèrent que par une constante additive.</fn>.
                 </p>
             </statement>
         </definition>
@@ -412,7 +412,7 @@
         </p>
 
         <p>
-            Le raisonnement de la page 78<!-- XREF: page 78 (PDF 92), the second proof by a chain of intervals δ ("La démonstration précédente est assez artificielle..."), in ch5-section-fonctions-determinees --> montre qu'une intégrale D est une limite de somme; on peut donc espérer se servir de ces intégrales pour le calcul des limites de somme. Nous avons vu, page 63<!-- XREF: page 63 (PDF 77), the length of a curve as an integral, in ch4-section-courbes-rectifiables -->, que cela était effectivement possible, puisqu'il a été démontré que la longueur d'une courbe était l'intégrale D de <m>\sqrt{x'^2 + y'^2 + z'^2}</m>, toutes les fois que cette intégrale existe<!-- Original: footnote 2, p. 96; two paragraphs in the original, one here. --><fn>Je ne puis que signaler une autre application des intégrales D&#xa0;: lorsqu'une fonction dérivée bornée admet un développement trigonométrique, les coefficients de ce développement sont donnés par les formules connues d'Euler et Fourier, les intégrales qui figurent dans ces formules étant des intégrales D. J'ajoute qu'il existe effectivement des fonctions dérivées bornées, non intégrables au sens de Riemann, qui admettent un développement trigonométrique. Pour la démonstration de ces propriétés, on pourra se reporter à un Mémoire <pubtitle>Sur les séries trigonométriques</pubtitle> que j'ai publié dans les <pubtitle>Annales de l'École Normale</pubtitle> (novembre 1903).</fn>.
+            Le raisonnement de la <xref ref="ch5-section-fonctions-determinees" text="custom">page 78</xref> montre qu'une intégrale D est une limite de somme; on peut donc espérer se servir de ces intégrales pour le calcul des limites de somme. Nous avons vu, <xref ref="ch4-section-courbes-rectifiables" text="custom">page 63</xref>, que cela était effectivement possible, puisqu'il a été démontré que la longueur d'une courbe était l'intégrale D de <m>\sqrt{x'^2 + y'^2 + z'^2}</m>, toutes les fois que cette intégrale existe<!-- Original: footnote 2, p. 96; two paragraphs in the original, one here. --><fn>Je ne puis que signaler une autre application des intégrales D&#xa0;: lorsqu'une fonction dérivée bornée admet un développement trigonométrique, les coefficients de ce développement sont donnés par les formules connues d'Euler et Fourier, les intégrales qui figurent dans ces formules étant des intégrales D. J'ajoute qu'il existe effectivement des fonctions dérivées bornées, non intégrables au sens de Riemann, qui admettent un développement trigonométrique. Pour la démonstration de ces propriétés, on pourra se reporter à un Mémoire <pubtitle>Sur les séries trigonométriques</pubtitle> que j'ai publié dans les <pubtitle>Annales de l'École Normale</pubtitle> (novembre 1903).</fn>.
         </p>
 
         <p>
