@@ -94,42 +94,44 @@
                         <label at="label-delta" anchor="(339,124)" alignment="c"><m>\delta_i</m></label>
                       </coordinates>
                       <annotations>
-                        <annotation ref="figure" text="Rectangular axes O x and O y. A curve Gamma, y equals f of x, rises from A over the abscissa a, passes a maximum and a minimum, then rises through B and C over the abscissas b and c. Vertical segments a A, b B, c C join the x axis to the curve. Between a and b, a dotted vertical strip of base delta sub i carries arrows marking the heights l sub i and L sub i.">
-                          <annotation ref="x-axis" text="The x axis, O x, horizontal, labelled x at its right end."/>
-                          <annotation ref="y-axis" text="The y axis, O y, vertical, labelled y at its top."/>
-                          <annotation ref="gamma" text="The curve Gamma, y equals f of x, starting at A, rising to a maximum, falling to a minimum, then rising through B and C to the upper right, where it is labelled Gamma."/>
-                          <annotation ref="aA" text="The segment a A, parallel to the y axis, from the abscissa a on the x axis up to the point A of the curve."/>
-                          <annotation ref="bB" text="The segment b B, parallel to the y axis, from the abscissa b up to the point B of the curve."/>
-                          <annotation ref="cC" text="The segment c C, parallel to the y axis, from the abscissa c up to the point C of the curve."/>
-                          <annotation ref="strip" text="A dotted vertical strip between a and b, standing on the x axis, closed above by a dotted horizontal at the height of the curve's maximum in the strip, and crossed by a dotted horizontal at the height of its minimum.">
-                            <annotation ref="strip-left" text="The left dotted side of the strip."/>
-                            <annotation ref="strip-right" text="The right dotted side of the strip."/>
-                            <annotation ref="strip-top" text="The dotted top of the strip, level with the maximum of the curve in the strip."/>
-                            <annotation ref="strip-min" text="A dotted horizontal across the strip, level with the minimum of the curve in the strip."/>
+                        <annotation ref="figure" text="Une courbe Gamma, y égale f de x, au-dessus de l'axe des x. Trois segments verticaux la joignent à cet axe et limitent deux aires voisines ; une bande pointillée est dressée entre les deux premiers. Quatre parties.">
+                          <annotation ref="axes" text="Les axes rectangulaires, O x et O y.">
+                            <annotation ref="x-axis" text="L'axe O x, horizontal. Il porte, de gauche à droite, petit a, petit b et petit c."><annotation ref="label-x"/>
+                              <annotation ref="foot-a" text="Petit a, abscisse de grand A."><annotation ref="label-a"/></annotation>
+                              <annotation ref="foot-b" text="Petit b, abscisse de grand B ; le texte appelle x cette abscisse."><annotation ref="label-b"/></annotation>
+                              <annotation ref="foot-c" text="Petit c, abscisse de grand C, peu après petit b."><annotation ref="label-c"/></annotation>
+                            </annotation>
+                            <annotation ref="y-axis" text="L'axe O y, vertical, à gauche de toute la courbe."><annotation ref="label-y"/></annotation>
+                            <annotation ref="origin" text="O, l'origine, où les deux axes se coupent."><annotation ref="label-O"/></annotation>
                           </annotation>
-                          <annotation ref="arrow-l" text="A dashed double arrow from the x axis up to the lower dotted horizontal, broken where the label l sub i is printed: the height l sub i.">
-                            <annotation ref="arrow-l-lower" text="The lower part of the arrow l sub i, with its arrowhead on the x axis."/>
-                            <annotation ref="arrow-l-upper" text="The upper part of the arrow l sub i, with its arrowhead on the lower dotted horizontal."/>
+                          <annotation ref="gamma" text="La courbe Gamma, y égale f de x. Elle part de grand A, monte à un maximum, descend à un minimum plus haut que grand A, puis remonte par grand B et grand C et finit plus haut encore."><annotation ref="label-Gamma"/>
+                            <annotation ref="point-A" text="Grand A, au-dessus de petit a : le début de la courbe, son point le plus bas."><annotation ref="label-A"/></annotation>
+                            <annotation ref="point-B" text="Grand B, au-dessus de petit b, sur la partie qui remonte, un peu plus bas que le maximum."><annotation ref="label-B"/></annotation>
+                            <annotation ref="point-C" text="Grand C, au-dessus de petit c, juste après grand B et un peu plus haut."><annotation ref="label-C"/></annotation>
                           </annotation>
-                          <annotation ref="arrow-L" text="A dashed double arrow from the x axis up to the top of the strip, broken where the label L sub i is printed: the height L sub i.">
-                            <annotation ref="arrow-L-lower" text="The lower part of the arrow L sub i, with its arrowhead on the x axis."/>
-                            <annotation ref="arrow-L-upper" text="The upper part of the arrow L sub i, with its arrowhead on the top of the strip."/>
+                          <annotation ref="areas" text="Les deux aires sous la courbe, séparées par le segment petit b grand B.">
+                            <annotation ref="area-S" text="L'aire S de x, limitée par deux parallèles à O y, l'arc grand A grand B de Gamma et le segment petit a petit b de O x.">
+                              <annotation ref="aA" text="Le segment petit a grand A, parallèle à O y : le bord gauche."/>
+                              <annotation ref="bB" text="Le segment petit b grand B, parallèle à O y : le bord droit."/>
+                            </annotation>
+                            <annotation ref="area-increase" text="L'accroissement de cette aire, petit b, grand B, grand C, petit c : une tranche étroite à droite de la première, entre l'arc grand B grand C et le segment petit b petit c.">
+                              <annotation ref="bB" text="Le segment petit b grand B, bord commun avec l'aire S de x."/>
+                              <annotation ref="cC" text="Le segment petit c grand C, parallèle à O y : le bord droit de la tranche."/>
+                            </annotation>
                           </annotation>
-                          <annotation ref="speck" text="A small dot just above the arrowhead of L sub i, as printed."/>
-                          <annotation ref="arrow-delta" text="A dashed double arrow across the foot of the strip, from side to side: the base delta sub i."/>
-                          <annotation ref="label-y" text="Label y."/>
-                          <annotation ref="label-O" text="Label O, the origin."/>
-                          <annotation ref="label-a" text="Label a."/>
-                          <annotation ref="label-b" text="Label b."/>
-                          <annotation ref="label-c" text="Label c."/>
-                          <annotation ref="label-x" text="Label x."/>
-                          <annotation ref="label-A" text="Label A."/>
-                          <annotation ref="label-B" text="Label B."/>
-                          <annotation ref="label-C" text="Label C."/>
-                          <annotation ref="label-Gamma" text="Label Gamma, naming the curve."/>
-                          <annotation ref="label-l" text="Label l sub i."/>
-                          <annotation ref="label-L" text="Label L sub i."/>
-                          <annotation ref="label-delta" text="Label delta sub i."/>
+                          <annotation ref="band" text="La bande verticale, entre petit a et petit b, avec trois flèches à deux pointes, en tirets, qui marquent sa base et deux hauteurs. Le maximum et le minimum de la courbe y sont compris.">
+                            <annotation ref="strip" text="Les quatre lignes pointillées de la bande.">
+                              <annotation ref="strip-left" text="Le côté gauche, de O x au bord supérieur ; il coupe la courbe un peu avant le maximum."/>
+                              <annotation ref="strip-right" text="Le côté droit, de O x au bord supérieur ; il coupe la courbe un peu après le minimum."/>
+                              <annotation ref="strip-min" text="L'horizontale inférieure, d'un côté à l'autre, au niveau du minimum de la courbe."/>
+                              <annotation ref="strip-top" text="L'horizontale supérieure, qui ferme la bande au niveau du maximum de la courbe."/>
+                            </annotation>
+                            <annotation ref="arrow-delta" text="Delta indice i, la base : une flèche horizontale d'un côté à l'autre, un peu au-dessus de O x."><annotation ref="label-delta"/></annotation>
+                            <annotation ref="arrow-l" text="Petit l indice i, la plus petite hauteur : une flèche verticale de O x à l'horizontale inférieure."><annotation ref="label-l"/></annotation>
+                            <annotation ref="arrow-L" text="Grand L indice i, la plus grande hauteur : une flèche verticale de O x à l'horizontale supérieure."><annotation ref="label-L"/>
+                              <annotation ref="speck" text="Un petit point isolé, imprimé juste au-dessus de la flèche ; le texte n'en dit rien."/>
+                            </annotation>
+                          </annotation>
                         </annotation>
                       </annotations>
                     </diagram>
