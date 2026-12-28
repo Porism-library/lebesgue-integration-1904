@@ -35,8 +35,7 @@
         </proposition>
 
         <p>
-            <!-- As printed: "Balzano" (for Bolzano). -->
-            c'est le principe de Balzano-Weierstrass. Pour le démontrer, rangeons en une classe <m>A</m> tous les nombres inférieurs à une infinité de nombres de <m>E</m> et dans la classe <m>B</m> les autres nombres. La division <m>A</m>, <m>B</m> définit un nombre qui est évidemment un point limite de <m>E</m> et même le plus petit de ces points limites.
+            c'est le principe de Bolzano-Weierstrass. Pour<fn xml:id="note-corrected-1">The original prints <q>Balzano</q>, an apparent typo.</fn> le démontrer, rangeons en une classe <m>A</m> tous les nombres inférieurs à une infinité de nombres de <m>E</m> et dans la classe <m>B</m> les autres nombres. La division <m>A</m>, <m>B</m> définit un nombre qui est évidemment un point limite de <m>E</m> et même le plus petit de ces points limites.
         </p>
 
         <p>
@@ -215,7 +214,7 @@
         </proposition>
 
         <p>
-            Cela est évident si l'ensemble contient un intervalle; soit <m>E</m> un ensemble parfait non dense dont les points extrêmes sont <m>A</m> et <m>B</m><!-- Original: footnote 1, p. 135 --><fn>On suppose <m>E</m> borné, sinon on raisonnerait sur une partie bornée de <m>E</m>.</fn>. <m>C_{AB}(E)</m> est un ensemble formé des points intérieurs à l'infinité dénombrable des intervalles contigus à <m>E</m>. Rangeons ces intervalles en suite simplement infinie <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>. A <m>A</m> faisons correspondre le point <m>0</m>, à <m>B</m> le point <m>1</m>, aux deux extrémités de <m>\delta_1</m> le point <!-- The denominator of this fraction is broken on the page; read as 2. --><m>\frac{1}{2}</m>, aux deux extrémités de <m>\delta_2</m> le point <m>\frac{1}{4}</m> ou <m>\frac{3}{4}</m> suivant que <m>\delta_2</m> est entre <m>A</m> et <m>\delta_1</m> ou entre <!-- As printed: δ with subscript i here, a misprint for δ₁ (PDF 149). --><m>\delta_i</m> et <m>B</m>. On continuera ainsi, faisant correspondre aux deux extrémités de <m>\delta_n</m> le milieu de l'un des intervalles, définis par les points correspondant à <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_{n-1}</m>, ce milieu étant complètement défini par la condition que les points correspondant à <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m> se succèdent dans le même ordre que <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m>.
+            Cela est évident si l'ensemble contient un intervalle; soit <m>E</m> un ensemble parfait non dense dont les points extrêmes sont <m>A</m> et <m>B</m><!-- Original: footnote 1, p. 135 --><fn>On suppose <m>E</m> borné, sinon on raisonnerait sur une partie bornée de <m>E</m>.</fn>. <m>C_{AB}(E)</m> est un ensemble formé des points intérieurs à l'infinité dénombrable des intervalles contigus à <m>E</m>. Rangeons ces intervalles en suite simplement infinie <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>. A <m>A</m> faisons correspondre le point <m>0</m>, à <m>B</m> le point <m>1</m>, aux deux extrémités de <m>\delta_1</m> le point <!-- The denominator of this fraction is broken on the page; read as 2. --><m>\frac{1}{2}</m>, aux deux extrémités de <m>\delta_2</m> le point <m>\frac{1}{4}</m> ou <m>\frac{3}{4}</m> suivant que <m>\delta_2</m> est entre <m>A</m> et <m>\delta_1</m> ou entre <m>\delta_1</m><fn xml:id="note-corrected-2">The original prints <m>\delta_i</m>, an apparent misprint. <m>\delta_2</m> lies on one side or the other of <m>\delta_1</m>.</fn> et <m>B</m>. On continuera ainsi, faisant correspondre aux deux extrémités de <m>\delta_n</m> le milieu de l'un des intervalles, définis par les points correspondant à <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_{n-1}</m>, ce milieu étant complètement défini par la condition que les points correspondant à <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m> se succèdent dans le même ordre que <m>A</m>, <m>B</m>, <m>\delta_1</m>, <m>\delta_2</m>, <m>\dots</m>, <m>\delta_n</m>.
         </p>
 
         <p>
@@ -234,8 +233,7 @@
         </p>
 
         <p>
-            <!-- As printed: "iutervalle" (a turned n), PDF 150. -->
-            <m>E^\Omega</m> est parfait. Mais nous voyons de plus que dans tout iutervalle contigu à <m>E^\Omega</m> il n'y a qu'une infinité dénombrable de points de <m>E^1</m>. A chacun de ces points correspond un nombre fini ou transfini, indice du premier dérivé ne contenant pas ce point. Il y a une infinité dénombrable de ces nombres, soit <m>\alpha</m> le plus grand d'entre eux, s'il y en a un plus grand que tous les autres et, s'il n'en est pas ainsi, soit <m>\alpha</m> le plus petit de ceux qui les surpassent. Le dérivé <m>E^\alpha</m> est identique à <m>E^\Omega</m>, donc&#xa0;:
+            <m>E^\Omega</m> est parfait. Mais nous voyons de plus que dans tout intervalle<fn xml:id="note-corrected-3">The original prints <q>iutervalle</q>, an apparent typo.</fn> contigu à <m>E^\Omega</m> il n'y a qu'une infinité dénombrable de points de <m>E^1</m>. A chacun de ces points correspond un nombre fini ou transfini, indice du premier dérivé ne contenant pas ce point. Il y a une infinité dénombrable de ces nombres, soit <m>\alpha</m> le plus grand d'entre eux, s'il y en a un plus grand que tous les autres et, s'il n'en est pas ainsi, soit <m>\alpha</m> le plus petit de ceux qui les surpassent. Le dérivé <m>E^\alpha</m> est identique à <m>E^\Omega</m>, donc&#xa0;:
         </p>
 
         <!-- Original: VII. (italic statement, p. 136) -->

@@ -14,4 +14,50 @@ decisions:
     verdict: fixed
     cause: punctuation
     note: "The mark after 'xy' is a semicolon on the page, not a colon. Read at 150 dpi only, because zoom was not available (Bash denied)."
+  - pdf_page: 118
+    where: 'p. 104, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''une infinite dénombrable'
+    corrected: 'd''une infinité dénombrable'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 110'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f(x) \gt \beta'
+    corrected: 'f(x) \lt \beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 127
+    where: 'p. 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\sigma''''_2</m>, <m>\Sigma''_2</m>'
+    corrected: '<m>\sigma''''_2</m>, <m>\Sigma''''_2</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 129
+    where: 'p. 115'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{-\infty}^{-\infty}'
+    corrected: '\sum_{-\infty}^{+\infty}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 142
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'l_{+\infty}</m> est de mesure'
+    corrected: 'e_{+\infty}</m> est de mesure'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There were two findings, both from reviewer claude, and both were right: a misprint ('fonctious') that had been silently corrected is now kept as printed with a comment, and a colon is now a semicolon. Only findings-claude.yml could be found; no other reviewer's findings file could be read."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

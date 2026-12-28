@@ -18,4 +18,41 @@ decisions:
     severity: minor
     verdict: fixed
     note: "'Enfermer' is printed upright like the rest of the footnote. Removed the <em>."
+  - pdf_page: 32
+    where: 'p. 18'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\delta_i</m>; est contenu'
+    corrected: '<m>\delta_k</m> est contenu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 35
+    where: 'p. 21'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ou pourrait trouver'
+    corrected: 'on pourrait trouver'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 38
+    where: 'p. 24'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>L</m> tende vers'
+    corrected: '<m>S</m> tende vers'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 40
+    where: 'p. 26'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'elles ne met pas'
+    corrected: 'elle ne met pas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One fix: an italic in the PDF 41 footnote that the page doesn't have. The S̲ on PDF 38 is printed as transcribed. The ≧ sign is confirmed and added to conventions.md as a new rule."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

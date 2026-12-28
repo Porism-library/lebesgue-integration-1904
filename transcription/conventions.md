@@ -20,3 +20,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **ξ**: ξ (the function ξ(x) of p. 55, cited on PDF 143) has stacked wavy strokes with a tail below the baseline. No ζ was found in the places checked. Write: `\xi`. (see PDF 143)
 - **script L (logarithm)**: A script capital L with a looped stem, used as the logarithm in 'cos ℒ|x|'. It is not the roman L. Write: `\mathcal{L}`. (see PDF 78)
 - **upper / lower integral**: The upper integral (par excès) has a bar over the integral, which runs from the sign across f(x) dx. The lower integral (par défaut) has the bar underneath. Write the standard Darboux forms. Write: `\overline{\int_a^b} f(x)\,dx, \underline{\int_a^b} f(x)\,dx`. (see PDF 47)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.
