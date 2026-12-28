@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints a period between x and α in f(x. α), a misprint for the comma used in the text around it. It is now kept as printed, with a comment, as the misprint rule requires; before, it had been silently changed to a comma."
+  - pdf_page: 105
+    where: 'p. 91'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'lesquelles <m>f(x)</m> est différent'
+    corrected: 'lesquelles <m>f''(x)</m> est différent'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 107
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'donc <m>F_1(x)</m>'
+    corrected: 'donc <m>F(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding, and it was right: the misprinted period in f(x. α) on PDF 101 is now kept as printed, with a comment. Nothing else was reported or needed changing."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

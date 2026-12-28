@@ -14,4 +14,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page really prints 'iutervalle' (turned n); the file already keeps it as printed with a comment."
+  - pdf_page: 144
+    where: 'p. 130'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Balzano-Weierstrass. Pour'
+    corrected: 'Bolzano-Weierstrass. Pour'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 149
+    where: 'p. 135'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\delta_i</m>'
+    corrected: '<m>\delta_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 150
+    where: 'p. 136'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'iutervalle'
+    corrected: 'intervalle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One fix: the misprint δ_i on PDF 149, which had been silently corrected to δ₁, is now kept as printed with a comment. The 'iutervalle' flag was rejected because the page prints it that way."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

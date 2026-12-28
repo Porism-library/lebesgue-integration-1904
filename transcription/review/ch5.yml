@@ -22,4 +22,41 @@ decisions:
     verdict: fixed
     cause: added
     note: "The page prints a capital A with no grave accent, as in the entry's other sentence-initial 'A ces questions', 'A cette remarque'; the added accent was removed."
+  - pdf_page: 81
+    where: 'p. 67, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'les défitions du'
+    corrected: 'les définitions du'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 84
+    where: 'p. 70, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f''(\xi) b - a'
+    corrected: 'f''(\xi)(b - a)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 74'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Lambda_d[f_1(x) - f_1(x)]'
+    corrected: '\Lambda_d[f_1(x) - f_2(x)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 96
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'problable'
+    corrected: 'probable'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One reviewer's three findings were checked on the scan: the period after 'édition' (PDF 79) and the unaccented capital A (PDF 80) were real and are fixed; the paragraph breaks inside footnotes cannot be expressed in a PreTeXt fn and are rejected."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

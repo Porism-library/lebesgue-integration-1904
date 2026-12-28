@@ -14,4 +14,32 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page plainly prints (α; β) with a semicolon (the neighbouring (α₁, β₁) has a comma); the transcription had normalised it to a comma. Kept as printed with an as-printed comment, replacing the old comment."
+  - pdf_page: 67
+    where: 'p. 53'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>a_1</m>, <m>x_1</m>'
+    corrected: '<m>a</m>, <m>x_1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 68
+    where: 'p. 54'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'dans <m>U</m>'
+    corrected: 'dans <m>u</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 73
+    where: 'p. 59'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\alpha_1</m>, <m>\alpha_2</m>, <m>\dots</m>, <m>\alpha_p</m>'
+    corrected: '<m>t_1</m>, <m>t_2</m>, <m>\dots</m>, <m>t_p</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding fixed: a misprinted semicolon in (α; β) on PDF 68 is now kept as printed. One rejected: the display on PDF 65 does end with a faint semicolon, as transcribed."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
