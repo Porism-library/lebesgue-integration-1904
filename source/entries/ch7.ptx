@@ -136,7 +136,7 @@
             De plus <m>\varphi(x)</m> et <m>\Phi(x)</m> diffèrent de <m>f(x)</m> de <m>\varepsilon</m> au plus, donc tendent uniformément vers <m>f(x)</m> quand <m>\varepsilon</m> tend vers zéro; il est facile d'en conclure que leurs intégrales tendent vers celle de <m>f(x)</m>.
         </p>
 
-        <p>
+        <p xml:id="ch7-page-102">
             En effet, si les limites inférieure et supérieure de <m>g(x)</m> sont <m>l</m> et <m>L</m>, d'après <xref ref="ch7-condition-3" text="custom">3</xref> et <xref ref="ch7-condition-4" text="custom">4</xref>, <m>\int_a^b g(x)\,dx</m> est comprise entre
             <md>
                 <mrow>\int_a^b l\,dx = l\int_a^b dx \qquad \text{et} \qquad \int_a^b L\,dx = L\int_a^b dx;</mrow>
