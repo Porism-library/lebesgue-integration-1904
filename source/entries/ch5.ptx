@@ -104,7 +104,7 @@
         </p>
 
         <p>
-            Soit <m>f(x)</m> une fonction continue<!-- Original: footnote 1, p. 67 --><fn>On peut aussi considérer le cas des fonctions discontinues, mais les définitions du texte nous suffiront.</fn><fn xml:id="ch5-corrected-1">The original prints <q>défitions</q>, an apparent typo.</fn>, prenons le rapport
+            Soit <m>f(x)</m> une fonction continue<!-- Original: footnote 1, p. 67 --><fn>On peut aussi considérer le cas des fonctions discontinues, mais les définitions du texte nous suffiront.</fn><fn xml:id="ch5-corrected-1">The original prints <q>défitions</q>, an apparent typo for <q>définitions</q>.</fn>, prenons le rapport
             <md>
                 <!-- The separator after f(x) is small and reads as a period or a comma (600 dpi, PDF 81); read as a comma, as in the other places where r[...] is written. -->
                 <mrow>r[f(x), x_0, x_0 + h] = \frac{f(x_0 + h) - f(x_0)}{h};</mrow>
@@ -187,7 +187,7 @@
 
         <!-- page 70 (PDF 84) -->
         <p>
-            Il existe pour les nombres dérivés une proposition analogue au théorème des accroissements finis<!-- Original: footnote 1, p. 70 --><fn>On sait que ce théorème s'énonce ainsi&#xa0;: Si une fonction <m>f(x)</m> est continue dans l'intervalle <m>(a, b)</m>, et admet une dérivée bien déterminée pour chaque valeur de <m>x</m> intérieure à <m>(a, b)</m>, il existe un nombre <m>\xi</m> de cet intervalle tel que <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display. --><m>f(b) - f(a) = f'(\xi)(b - a)</m>. Cet énoncé ne suppose pas que <m>f'(x)</m> soit bornée ou même finie, mais si <m>f'(x)</m> est infinie, ce doit être <m>+\infty</m>, ou <m>-\infty</m>, et non pas <m>\pm\infty</m>.</fn><fn xml:id="ch5-corrected-2">The original prints <m>b - a</m> without parentheses, an apparent misprint. It is the theorem of the mean.</fn>&#xa0;:
+            Il existe pour les nombres dérivés une proposition analogue au théorème des accroissements finis<!-- Original: footnote 1, p. 70 --><fn>On sait que ce théorème s'énonce ainsi&#xa0;: Si une fonction <m>f(x)</m> est continue dans l'intervalle <m>(a, b)</m>, et admet une dérivée bien déterminée pour chaque valeur de <m>x</m> intérieure à <m>(a, b)</m>, il existe un nombre <m>\xi</m> de cet intervalle tel que <!-- The original sets this formula on its own line inside the footnote; a footnote holds no display. --><m>f(b) - f(a) = f'(\xi)(b - a)</m>. Cet énoncé ne suppose pas que <m>f'(x)</m> soit bornée ou même finie, mais si <m>f'(x)</m> est infinie, ce doit être <m>+\infty</m>, ou <m>-\infty</m>, et non pas <m>\pm\infty</m>.</fn><fn xml:id="ch5-corrected-2">The original prints <m>b - a</m> without parentheses, an apparent misprint for <m>(b - a)</m>. It is the theorem of the mean.</fn>&#xa0;:
         </p>
 
         <!-- Original: unnumbered italic statement, p. 70 (PDF 84) -->
@@ -521,7 +521,7 @@
             <md>
                 <mrow>\lambda_d[-f_2(x)] = -\Lambda_d f_2(x),</mrow>
             </md>
-            comme on le voit en se reportant à la définition géométrique ou analytique des nombres dérivés. Cette définition fournit aussi l'inégalité<fn xml:id="ch5-corrected-3">The original prints <m>f_1(x) - f_1(x)</m>, an apparent misprint. The first member has the same difference.</fn>
+            comme on le voit en se reportant à la définition géométrique ou analytique des nombres dérivés. Cette définition fournit aussi l'inégalité<fn xml:id="ch5-corrected-3">The original prints <m>f_1(x) - f_1(x)</m>, an apparent misprint for <m>f_1(x) - f_2(x)</m>. The first member has the same difference.</fn>
             <md>
                 <mrow>\lambda_d[f_1(x) - f_2(x)] \leqq \Lambda_d f_1(x) + \lambda_d[-f_2(x)] \leqq \Lambda_d[f_1(x) - f_2(x)],</mrow>
             </md>
@@ -815,7 +815,7 @@
         </p>
 
         <p>
-            On a donc un procédé régulier de calcul permettant de reconnaître si <m>f</m> est ou non une dérivée exacte. Il est vrai qu'il faut rechercher si une certaine expression a ou non la limite connue <m>f(x)</m>; mais une dérivée étant par définition une limite, il est peu probable<fn xml:id="ch5-corrected-4">The original prints <q>problable</q>, an apparent typo.</fn> qu'on puisse remplacer le procédé de calcul indiqué par un autre dans lequel on n'emploierait pas les limites.
+            On a donc un procédé régulier de calcul permettant de reconnaître si <m>f</m> est ou non une dérivée exacte. Il est vrai qu'il faut rechercher si une certaine expression a ou non la limite connue <m>f(x)</m>; mais une dérivée étant par définition une limite, il est peu probable<fn xml:id="ch5-corrected-4">The original prints <q>problable</q>, an apparent typo for <q>probable</q>.</fn> qu'on puisse remplacer le procédé de calcul indiqué par un autre dans lequel on n'emploierait pas les limites.
         </p>
 
         <p>

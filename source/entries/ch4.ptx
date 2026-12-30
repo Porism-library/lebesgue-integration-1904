@@ -166,7 +166,7 @@
         </p>
 
         <p>
-            Pour calculer <m>V(x_0)</m>, j'emploie une division <m>a</m>, <m>x_1</m><fn xml:id="ch4-corrected-1">The original prints <m>a_1</m>, an apparent misprint. The next sentence begins the division at <m>a</m>.</fn>, <m>\dots</m>, <m>x_n</m>, <m>x_0</m>; la variation <m>v</m> correspondant à cette division est égale à celle correspondant à <m>a</m>, <m>x_1</m>, <m>\dots</m>, <m>x_n</m> plus <m>|f(x_0) - f(x_n)|</m>, <m>v</m> est donc au plus égale à
+            Pour calculer <m>V(x_0)</m>, j'emploie une division <m>a</m>, <m>x_1</m><fn xml:id="ch4-corrected-1">The original prints <m>a_1</m>, an apparent misprint for <m>a</m>. The next sentence begins the division at <m>a</m>.</fn>, <m>\dots</m>, <m>x_n</m>, <m>x_0</m>; la variation <m>v</m> correspondant à cette division est égale à celle correspondant à <m>a</m>, <m>x_1</m>, <m>\dots</m>, <m>x_n</m> plus <m>|f(x_0) - f(x_n)|</m>, <m>v</m> est donc au plus égale à
             <md>
                 <mrow>V(x_1) + |f(x_0) - f(x_n)| \leqq V(x_0 - 0) + |f(x_0) - f(x_n)|;</mrow>
             </md>
@@ -208,7 +208,7 @@
         </p>
 
         <p>
-            Soit <m>(\alpha, \beta)</m> un intervalle contigu à <m>E'</m>. Soient <m>\alpha_1</m> et <m>\beta_1</m> deux points situés dans <m>(\alpha, \beta)</m>; la contribution de <m>(\alpha_1, \beta_1)</m> dans <m>u</m><fn xml:id="ch4-corrected-2">The original prints <m>U</m>, an apparent misprint. The argument compares <m>u</m> and <m>v</m>.</fn> est au plus égale à celle qu'il fournit dans <m>V</m>, puisque <m>E</m> ne contient qu'un nombre fini de points dans <m>(\alpha_1, \beta_1)</m>. Faisons tendre les points <m>\alpha_1</m> et <m>\beta_1</m> vers <m>\alpha</m> et <m>\beta</m>, la proposition reste vraie et l'on trouve que <m>(\alpha, \beta)</m> fournit dans <m>V</m> une contribution au moins égale à celle qu'il donne dans <m>u</m>.
+            Soit <m>(\alpha, \beta)</m> un intervalle contigu à <m>E'</m>. Soient <m>\alpha_1</m> et <m>\beta_1</m> deux points situés dans <m>(\alpha, \beta)</m>; la contribution de <m>(\alpha_1, \beta_1)</m> dans <m>u</m><fn xml:id="ch4-corrected-2">The original prints <m>U</m>, an apparent misprint for <m>u</m>. The argument compares <m>u</m> and <m>v</m>.</fn> est au plus égale à celle qu'il fournit dans <m>V</m>, puisque <m>E</m> ne contient qu'un nombre fini de points dans <m>(\alpha_1, \beta_1)</m>. Faisons tendre les points <m>\alpha_1</m> et <m>\beta_1</m> vers <m>\alpha</m> et <m>\beta</m>, la proposition reste vraie et l'on trouve que <m>(\alpha, \beta)</m> fournit dans <m>V</m> une contribution au moins égale à celle qu'il donne dans <m>u</m>.
         </p>
 
         <p>
@@ -373,7 +373,7 @@
             <md>
                 <mrow>x = x(t), \qquad y = y(t), \qquad z = z(t).</mrow>
             </md>
-            Considérons un polygone <m>P</m> inscrit dans cette courbe et dont les sommets, dans l'ordre où ils se rencontrent sur <m>P</m>, correspondent à des valeurs croissantes de <m>t</m><!-- Original: footnote 1, p. 59 --><fn>Quand nous parlerons d'un polygone inscrit dans une courbe, nous supposerons toujours cette dernière condition remplie.</fn>, <m>a</m>, <m>t_1</m>, <m>t_2</m>, <m>\dots</m>, <m>t_p</m><fn xml:id="ch4-corrected-3">The original prints <m>\alpha_1, \alpha_2, \ldots, \alpha_p</m>, an apparent misprint. These are the values of <m>t</m> named in the next sentence.</fn>, <m>b</m>. On peut considérer <m>P</m> comme une courbe définie dans <m>(a, b)</m> à l'aide de fonctions <m>\xi(t)</m>, <m>\eta(t)</m>, <m>\zeta(t)</m> égales à <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> pour les valeurs <m>a</m>, <m>t_1</m>, <m>t_2</m>, <m>\dots</m>, <m>t_p</m>, <m>b</m> de <m>t</m>.
+            Considérons un polygone <m>P</m> inscrit dans cette courbe et dont les sommets, dans l'ordre où ils se rencontrent sur <m>P</m>, correspondent à des valeurs croissantes de <m>t</m><!-- Original: footnote 1, p. 59 --><fn>Quand nous parlerons d'un polygone inscrit dans une courbe, nous supposerons toujours cette dernière condition remplie.</fn>, <m>a</m>, <m>t_1</m>, <m>t_2</m>, <m>\dots</m>, <m>t_p</m><fn xml:id="ch4-corrected-3">The original prints <m>\alpha_1, \alpha_2, \ldots, \alpha_p</m>, an apparent misprint for <m>t_1, t_2, \ldots, t_p</m>. These are the values of <m>t</m> named in the next sentence.</fn>, <m>b</m>. On peut considérer <m>P</m> comme une courbe définie dans <m>(a, b)</m> à l'aide de fonctions <m>\xi(t)</m>, <m>\eta(t)</m>, <m>\zeta(t)</m> égales à <m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m> pour les valeurs <m>a</m>, <m>t_1</m>, <m>t_2</m>, <m>\dots</m>, <m>t_p</m>, <m>b</m> de <m>t</m>.
         </p>
 
         <p>
