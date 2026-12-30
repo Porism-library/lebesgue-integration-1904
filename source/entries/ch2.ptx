@@ -88,7 +88,7 @@
         </p>
 
         <p>
-            Nous allons voir que les nombres ainsi obtenus, <m>L</m>, <m>l</m>, <m>\omega</m>, sont aussi les limites des nombres <m>L'_i</m>, <m>l'_i</m>, <m>\omega'_i</m> correspondant à des intervalles <m>\delta'_i</m> contenant <m>A</m> et dont les deux extrémités tendent vers <m>A</m> quand <m>i</m> augmente indéfiniment; en d'autres termes, ils sont indépendants du choix des intervalles <m>\delta_i</m> et l'on peut supposer que ces intervalles ne sont pas contenus nécessairement les uns dans les autres. En effet, <m>i</m> étant choisi arbitrairement, si <m>j</m> est assez grand, <m>\delta'_j</m> est contenu dans <m>\delta_i</m>, si <m>k</m> est assez grand, <m>\delta_k</m> est contenu<fn xml:id="ch2-corrected-1">The original prints <m>\delta_i</m>;, an apparent misprint. The index <m>k</m> is the one just chosen.</fn> dans <m>\delta'_j</m>
+            Nous allons voir que les nombres ainsi obtenus, <m>L</m>, <m>l</m>, <m>\omega</m>, sont aussi les limites des nombres <m>L'_i</m>, <m>l'_i</m>, <m>\omega'_i</m> correspondant à des intervalles <m>\delta'_i</m> contenant <m>A</m> et dont les deux extrémités tendent vers <m>A</m> quand <m>i</m> augmente indéfiniment; en d'autres termes, ils sont indépendants du choix des intervalles <m>\delta_i</m> et l'on peut supposer que ces intervalles ne sont pas contenus nécessairement les uns dans les autres. En effet, <m>i</m> étant choisi arbitrairement, si <m>j</m> est assez grand, <m>\delta'_j</m> est contenu dans <m>\delta_i</m>, si <m>k</m> est assez grand, <m>\delta_k</m> est contenu<fn xml:id="ch2-corrected-1">The original prints <m>\delta_i</m>;, an apparent misprint for <m>\delta_k</m>. The index <m>k</m> is the one just chosen.</fn> dans <m>\delta'_j</m>
             <!-- page 19 (PDF 33) -->
             donc on a
             <md>
@@ -170,7 +170,7 @@
         </theorem>
 
         <p>
-            S'il en était autrement, on pourrait trouver<fn xml:id="ch2-corrected-2">The original prints <q>ou pourrait</q>, an apparent typo.</fn> des couples de points <m>a_p</m>, <m>b_p</m>, tels que <m>b_p - a_p</m> tende vers zéro et que l'on ait
+            S'il en était autrement, on pourrait trouver<fn xml:id="ch2-corrected-2">The original prints <q>ou pourrait</q>, an apparent typo for <q>on pourrait</q>.</fn> des couples de points <m>a_p</m>, <m>b_p</m>, tels que <m>b_p - a_p</m> tende vers zéro et que l'on ait
             <md>
                 <mrow>|f(b_p) - f(a_p)| \gt \omega + \varepsilon.</mrow>
             </md>
@@ -259,7 +259,7 @@
         </p>
 
         <p>
-            Pour que <m>S</m> tende vers<fn xml:id="ch2-corrected-3">The original prints <m>L</m>, an apparent misprint. The argument is about the sum <m>S</m>.</fn> une limite déterminée, il faut d'abord que <m>\overline{S} - \underline{S}</m> tende vers zéro; mais <m>\Sigma\,\delta_i\omega_i</m> tend vers <m>(b - a)\omega</m>, où <m>\omega</m> est l'oscillation moyenne de <m>f(x)</m>; donc, <em>pour que <m>f(x)</m> soit intégrable, il faut qu'elle soit à oscillation moyenne nulle</em>.
+            Pour que <m>S</m> tende vers<fn xml:id="ch2-corrected-3">The original prints <m>L</m>, an apparent misprint for <m>S</m>. The argument is about the sum <m>S</m>.</fn> une limite déterminée, il faut d'abord que <m>\overline{S} - \underline{S}</m> tende vers zéro; mais <m>\Sigma\,\delta_i\omega_i</m> tend vers <m>(b - a)\omega</m>, où <m>\omega</m> est l'oscillation moyenne de <m>f(x)</m>; donc, <em>pour que <m>f(x)</m> soit intégrable, il faut qu'elle soit à oscillation moyenne nulle</em>.
         </p>
 
         <p>
@@ -319,7 +319,7 @@
         </p>
 
         <p>
-            La forme donnée par Riemann à la condition d'intégrabilité montre bien que les fonctions continues sont intégrables, mais elle ne met pas<fn xml:id="ch2-corrected-4">The original prints <q>elles ne met</q>, an apparent typo.</fn> en évidence le rôle des points de discontinuité de la fonction. Paul du Bois-Reymond a mis ce rôle en évidence par une transformation de la condition d'intégrabilité. L'énoncé de du Bois-Reymond suppose connue la définition des <em>groupes intégrables</em>.
+            La forme donnée par Riemann à la condition d'intégrabilité montre bien que les fonctions continues sont intégrables, mais elle ne met pas<fn xml:id="ch2-corrected-4">The original prints <q>elles ne met</q>, an apparent typo for <q>elle ne met</q>.</fn> en évidence le rôle des points de discontinuité de la fonction. Paul du Bois-Reymond a mis ce rôle en évidence par une transformation de la condition d'intégrabilité. L'énoncé de du Bois-Reymond suppose connue la définition des <em>groupes intégrables</em>.
         </p>
 
         <p>

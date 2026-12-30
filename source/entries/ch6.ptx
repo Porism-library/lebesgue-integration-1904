@@ -262,7 +262,7 @@
         </p>
 
         <p>
-            Supposons que la dérivée d'une fonction <m>f(x)</m> soit toujours bien déterminée en grandeur et signe (on ne suppose pas qu'elle soit finie), alors si elle n'est pas toujours égale à un nombre donné <m>A</m>, l'ensemble des valeurs de <m>x</m> pour lesquelles <m>f'(x)</m> est différent<fn xml:id="ch6-corrected-1">The original prints <m>f(x)</m>, an apparent misprint. The proof that follows is about <m>f'(x)</m>.</fn> de <m>A</m> a la puissance du continu. En effet, ou bien <m>f'(x)</m> est constante et la propriété est démontrée, ou bien <m>f'(x)</m> prend deux valeurs <m>B</m> et <m>C</m>, et alors elle prend aussi toutes les valeurs comprises entre <m>B</m> et <m>C</m> qui sont toutes, sauf une peut-être, différentes de <m>A</m>. L'ensemble de ces valeurs de <m>f'(x)</m> différentes de <m>A</m> ayant la puissance du continu, il en est de même de l'ensemble des valeurs de <m>x</m> correspondantes.
+            Supposons que la dérivée d'une fonction <m>f(x)</m> soit toujours bien déterminée en grandeur et signe (on ne suppose pas qu'elle soit finie), alors si elle n'est pas toujours égale à un nombre donné <m>A</m>, l'ensemble des valeurs de <m>x</m> pour lesquelles <m>f'(x)</m> est différent<fn xml:id="ch6-corrected-1">The original prints <m>f(x)</m>, an apparent misprint for <m>f'(x)</m>. The proof that follows is about <m>f'(x)</m>.</fn> de <m>A</m> a la puissance du continu. En effet, ou bien <m>f'(x)</m> est constante et la propriété est démontrée, ou bien <m>f'(x)</m> prend deux valeurs <m>B</m> et <m>C</m>, et alors elle prend aussi toutes les valeurs comprises entre <m>B</m> et <m>C</m> qui sont toutes, sauf une peut-être, différentes de <m>A</m>. L'ensemble de ces valeurs de <m>f'(x)</m> différentes de <m>A</m> ayant la puissance du continu, il en est de même de l'ensemble des valeurs de <m>x</m> correspondantes.
         </p>
 
         <p>
@@ -320,7 +320,7 @@
                 <!-- The first vertical bar is broken in the print (PDF 107). -->
                 <mrow>|r[F(x), x_0, x_0 + h]| = \left|\frac{F(x_0 + h)}{h}\right| \leqq \frac{(x_0 + h - \alpha)^2}{|h|} \leqq |h|,</mrow>
             </md>
-            donc <m>F(x)</m><fn xml:id="ch6-corrected-2">The original prints <m>F_1(x)</m>, an apparent misprint. The function is <m>F</m> throughout.</fn> a une dérivée nulle en tous les points de <m>E</m>.
+            donc <m>F(x)</m><fn xml:id="ch6-corrected-2">The original prints <m>F_1(x)</m>, an apparent misprint for <m>F(x)</m>. The function is <m>F</m> throughout.</fn> a une dérivée nulle en tous les points de <m>E</m>.
         </p>
 
         <!-- page 94 (PDF 108) -->
